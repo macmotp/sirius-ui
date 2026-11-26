@@ -29,6 +29,8 @@ Open the URL printed by Vite, normally `http://127.0.0.1:5173`. Package source c
 | `packages/auth/src` | Auth layouts and controlled form templates |
 | `apps/auth/src` | Auth template previews with local form state |
 | `packages/website/src` | Website framing and reusable content sections |
+| `packages/hospitality/src` | Reusable room/stay presentation independent of public/admin shells |
+| `apps/hospitality/src` | Fictional B&B guest journey with app-owned stay/enquiry logic |
 | `apps/website/src` | Acme Studio website pages and original project artwork |
 | `docs/architecture.md` | Package boundaries and architectural decisions |
 

@@ -17,6 +17,7 @@ import DrawerShowcase from './components/DrawerShowcase.vue'
 import TooltipShowcase from './components/TooltipShowcase.vue'
 import BadgeShowcase from './components/BadgeShowcase.vue'
 import AvatarShowcase from './components/AvatarShowcase.vue'
+import ImageGalleryShowcase from './components/ImageGalleryShowcase.vue'
 import TableShowcase from './components/TableShowcase.vue'
 import AlertShowcase from './components/AlertShowcase.vue'
 import ToastShowcase from './components/ToastShowcase.vue'
@@ -65,8 +66,8 @@ export const showcaseGroups: ShowcaseGroup[] = [
   },
   {
     id: 'data-display', title: 'Data display',
-    description: 'Badges, avatars, tables, and pagination for server-provided data.',
-    components: [BadgeShowcase, AvatarShowcase, TableShowcase],
+    description: 'Badges, avatars, image galleries, tables, and pagination for server-provided data.',
+    components: [BadgeShowcase, AvatarShowcase, ImageGalleryShowcase, TableShowcase],
   },
   {
     id: 'feedback', title: 'Feedback',

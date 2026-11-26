@@ -9,6 +9,7 @@ These instructions apply throughout this repository. Read `readme.md`, `CONTRIBU
 - `packages/charts` owns optional SVG chart components. It depends only on the theme and Vue, and must not be imported by core primitives. Export chart APIs from `packages/charts/src/index.ts`.
 - `packages/dashboard` owns composed application shells built on `packages/vue`, with usage contracts in its own readme. Export its public APIs from `packages/dashboard/src/index.ts`.
 - `packages/auth` owns auth layouts and controlled form templates built on `packages/vue`. Its private preview app lives in `apps/auth`. Authentication requests and credential lifecycle belong to the consuming app.
+- `packages/hospitality` owns reusable room, amenity, stay-search, reservation-summary, and property-location presentation built on core/theme. Its private preview lives in `apps/hospitality`. Availability, inventory, rates, booking/enquiry requests, guest state, and future admin workflows belong to consuming apps. Use existing website/dashboard shells rather than duplicating them.
 - `packages/website` owns reusable website framing and content sections built on `packages/vue`. Its preview lives in `apps/website`. Page content, routing, media, and contact requests belong to the app.
 - `apps/dashboard` demonstrates dashboard shells with application-owned navigation, content and preferences. Keep composed layouts out of the primitive playground.
 - `apps/playground` demonstrates the packages. Application branding, appearance persistence, and demo state belong here, rather than in the library.

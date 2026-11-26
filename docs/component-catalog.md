@@ -30,6 +30,7 @@ Run `npm run dev` for the primitive examples and `npm run dev:dashboard` for Acm
 | --- | --- | --- | --- |
 | `SButton` | Action, anchor download, or router link | [Guide](../packages/vue/readme.md#sbutton) · [Source](../packages/vue/src/components/SButton.vue) | [Demo](../apps/playground/src/components/ButtonShowcase.vue) |
 | `SCopyButton` | Copy supplied text with pending, success, and error feedback | [Guide](../packages/vue/readme.md#scopybutton) · [Source](../packages/vue/src/components/SCopyButton.vue) | [Demo](../apps/playground/src/components/CopyShowcase.vue) |
+| `SImageGallery` | Featured or grid photos with a native modal viewer | [Guide](../packages/vue/readme.md#simagegallery) · [Source](../packages/vue/src/components/SImageGallery.vue) | [Playground](../apps/playground/src/components/ImageGalleryShowcase.vue) |
 | `SDropdown` | Keyboard-operated menu of discrete actions | [Guide](../packages/vue/readme.md#sdropdown) · [Source](../packages/vue/src/components/SDropdown.vue) | [Demo](../apps/playground/src/components/DropdownShowcase.vue) |
 | `STabs` | Switch between related panels in one view | [Guide](../packages/vue/readme.md#stabs) · [Source](../packages/vue/src/components/STabs.vue) | [Demo](../apps/playground/src/components/TabsShowcase.vue) |
 | `SBreadcrumbs` | Page hierarchy with linked ancestors | [Guide](../packages/vue/readme.md#sbreadcrumbs) · [Source](../packages/vue/src/components/SBreadcrumbs.vue) | [Demo](../apps/playground/src/components/BreadcrumbsShowcase.vue) |
@@ -152,3 +153,17 @@ For original studio compositions and section variations, see the [Sections showc
 | `SArticleCard` | Linked editorial preview with category, date, and author | [Guide](../packages/website/readme.md#sarticlecard) · [Source](../packages/website/src/components/SArticleCard.vue) | [Demo](../apps/website/src/components/StudioArticleGrid.vue) |
 
 The website showcase includes a category menu with shareable `#sections/<category>` targets, plus the original homepage, services/process, portfolio, pricing, FAQ, enquiry, team, journal, CTA, and footer compositions. See [navigation and extension rules](../packages/website/readme.md#navigating-and-extending-the-section-showcase). Use shared app compositions for Acme content and public components for reusable UI.
+
+## `@sirius-ui/hospitality` private preview
+
+Use this optional collection alongside the existing website or dashboard shell. It depends only on core/theme/Vue. Read [hospitality patterns](hospitality-patterns.md) and [component contracts](../packages/hospitality/readme.md). No availability, booking, or payment engine is included.
+
+| Export | Use for | Contract | Working example |
+| --- | --- | --- | --- |
+| `SRoomCard` | Individual-room or room-type preview with independent actions | [Guide](../packages/hospitality/readme.md#sroomcard) · [Source](../packages/hospitality/src/components/SRoomCard.vue) | [Room grid](../apps/hospitality/src/components/HouseRoomGrid.vue) |
+| `SAmenityList` | Semantic list of room/property facilities | [Guide](../packages/hospitality/readme.md#samenitylist) · [Source](../packages/hospitality/src/components/SAmenityList.vue) | [Homepage](../apps/hospitality/src/pages/HouseHome.vue) |
+| `SStaySearch` | Controlled date/guest input with basic range validation | [Guide](../packages/hospitality/readme.md#sstaysearch) · [Source](../packages/hospitality/src/components/SStaySearch.vue) | [Room search](../apps/hospitality/src/pages/HouseRooms.vue) |
+| `SReservationSummary` | App-formatted stay context, lines, and total | [Guide](../packages/hospitality/readme.md#sreservationsummary) · [Source](../packages/hospitality/src/components/SReservationSummary.vue) | [Summary wrapper](../apps/hospitality/src/components/HouseStaySummary.vue) |
+| `SPropertyLocation` | Property address/details with an optional provider-independent map slot | [Guide](../packages/hospitality/readme.md#spropertylocation) · [Source](../packages/hospitality/src/components/SPropertyLocation.vue) | [Location page](../apps/hospitality/src/pages/HouseLocation.vue) |
+
+Date-only helpers `stayDateValue` and `stayNights` are also exported. Their contract excludes property policies and inventory decisions. The Acme House preview is enquiry-led and uses explicitly illustrative local estimates, with no outbound booking requests.

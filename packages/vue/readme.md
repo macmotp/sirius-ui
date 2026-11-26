@@ -4,7 +4,7 @@ Release preparation targets `0.1.0-alpha.1`. After publication, install with `ya
 
 For agents using an installed package, start at `node_modules/@sirius-ui/vue/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
 
-Reusable Vue 3 components and composables styled with the SiriusUI theme. `SButton`, `SForm`, `SField`, `SInput`, `STextarea`, `SSelect`, `SCheckbox`, `SRadio`, `SSwitch`, `SGrid`, `SCard`, `SBadge`, `SAlert`, `SDialog`, `STagsInput`, `SCombobox`, `SDropdown`, `STabs`, `STooltip`, `SAvatar`, `SSkeleton`, `SDivider`, `SEmptyState`, `SDrawer`, `SAccordion`, `SBreadcrumbs`, `STable`, `SPagination`, `SToast`, `SToaster`, `SProgress`, `SPopover`, and `SFileUpload` are implemented.
+Reusable Vue 3 components and composables styled with the SiriusUI theme. `SButton`, `SForm`, `SField`, `SInput`, `STextarea`, `SSelect`, `SCheckbox`, `SRadio`, `SSwitch`, `SGrid`, `SCard`, `SBadge`, `SAlert`, `SDialog`, `STagsInput`, `SCombobox`, `SDropdown`, `STabs`, `STooltip`, `SAvatar`, `SSkeleton`, `SDivider`, `SEmptyState`, `SDrawer`, `SAccordion`, `SBreadcrumbs`, `STable`, `SPagination`, `SToast`, `SToaster`, `SProgress`, `SPopover`, `SFileUpload`, `SCopyButton`, and `SImageGallery` are implemented.
 
 The package exports ES modules, TypeScript declarations, and compiled CSS without Preflight.
 
@@ -1168,3 +1168,25 @@ A pending write blocks repeated activation. Changing text resets feedback and in
 Copying uses the browser's [Clipboard writeText API](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText), which requires a secure context and may be denied by the browser. Keep the source text selectable for manual copying. A mounted polite status announces results. The component writes only after a click and owns no model or persistence.
 
 See the Actions playground for editable values, code copying, and a disabled example. Public types are SCopyButtonProps and SCopyButtonState.
+
+
+## SImageGallery
+
+A responsive thumbnail list with a larger photo viewer, composed from SDialog. Import from `@sirius-ui/vue`; no gallery dependency or icon set is required.
+
+| API | Contract |
+| --- | --- |
+| `images` | Required readonly SImageGalleryItem array: unique `id`, `src`, meaningful `alt`, accessible `label`, optional `caption`, intrinsic `width`/`height` |
+| `variant` | `featured` (default): larger leading photo; `grid`: two columns from 40rem and three from 64rem. Both stack on narrow screens |
+| `label` / `description` | List name (default Photo gallery), optional viewer description |
+| `openLabel` / `previousLabel` / `nextLabel` / `closeLabel` | Defaults Open photo / Previous photo / Next photo / Close gallery |
+| `navigationLabel` / `emptyLabel` | Defaults Photo navigation / No photos to display. |
+| `formatPosition(position, total)` | Optional localized one-based position string; default Photo N of total |
+
+```vue
+<SImageGallery :images="photos" variant="grid" label="Property photographs" />
+```
+
+The app supplies records and owns filtering, media rights, URLs, and loading failures. Thumbnail images have empty alt because their buttons are named from each record’s label; the larger image uses the supplied meaningful alt. Empty collections announce a status. There are no custom slots, models, emitted events, uploads, automatic slide changes, or photo fetching APIs.
+
+Opening takes a shallow snapshot of the current records, so filtering/replacing the underlying list does not change the open viewer. Previous/next buttons stop at the collection boundaries. Closing and reopening picks up current props. The native modal inherits SDialog focus containment, Escape/backdrop dismissal and focus restoration; if the originating thumbnail was removed, focus falls back to the gallery list. Localize labels and the position formatter together. Supply short labels, meaningful image alternatives and real intrinsic dimensions. See the [playground example](../../apps/playground/src/components/ImageGalleryShowcase.vue) and [hospitality Gallery page](../../apps/hospitality/src/pages/HousePhotos.vue).

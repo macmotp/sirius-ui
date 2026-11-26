@@ -2,6 +2,8 @@ import './style.css'
 
 export { default as SButton } from './components/SButton.vue'
 export type { SButtonAs, SButtonColor, SButtonVariant, SButtonSize, SButtonProps } from './components/SButton.types'
+export { default as SImageGallery } from './components/SImageGallery.vue'
+export type { SImageGalleryItem, SImageGalleryProps } from './components/SImageGallery.types'
 export { default as SCopyButton } from './components/SCopyButton.vue'
 export type { SCopyButtonProps, SCopyButtonState } from './components/SCopyButton.types'
 

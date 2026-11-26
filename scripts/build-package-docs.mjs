@@ -8,6 +8,7 @@ const destination = resolve('dist/docs')
 const files = [
   'docs/agent-guide.md',
   'docs/website-patterns.md',
+  'docs/hospitality-patterns.md',
   'docs/component-catalog.md',
   'docs/dashboard-patterns.md',
   'docs/icons.md',
@@ -16,6 +17,7 @@ const files = [
   'packages/dashboard/readme.md',
   'packages/auth/readme.md',
   'packages/website/readme.md',
+  'packages/hospitality/readme.md',
   'packages/charts/readme.md',
   'packages/charts/bar-chart.md',
   'packages/charts/donut-chart.md',

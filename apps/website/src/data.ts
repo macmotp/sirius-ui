@@ -17,6 +17,7 @@ export const footerGroups: readonly SWebsiteNavGroup[] = [
     { id: 'sections', label: 'Website sections', href: '#sections' },
     { id: 'dashboard', label: 'Dashboard', href: 'http://127.0.0.1:5180' },
     { id: 'auth', label: 'Authentication', href: 'http://127.0.0.1:5190' },
+    { id: 'hospitality', label: 'Hospitality', href: 'http://127.0.0.1:5300' },
     { id: 'components', label: 'Component library', href: 'http://127.0.0.1:5173' },
   ] },
 ]
