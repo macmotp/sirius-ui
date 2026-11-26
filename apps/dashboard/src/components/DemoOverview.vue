@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ArrowUpRight, Check, Package, Users } from '../../../shared/icons'
-import { SMetricCard } from '@sirius-ui/dashboard'
-import { SBadge, SButton, SCard, SGrid } from '@sirius-ui/vue'
+import { SMetricCard } from '@macmotp/sirius-ui-dashboard'
+import { SBadge, SButton, SCard, SGrid } from '@macmotp/sirius-ui-vue'
 import DemoLineChartCard from './DemoLineChartCard.vue'
 import DemoOrdersPreview from './orders/DemoOrdersPreview.vue'
 import type { OrdersApi } from '../data/orders'

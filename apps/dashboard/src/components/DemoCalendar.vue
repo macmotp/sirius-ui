@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, shallowRef, useTemplateRef } from 'vue'
-import { SButton, SIcon } from '@sirius-ui/vue'
+import { SButton, SIcon } from '@macmotp/sirius-ui-vue'
 import DemoAddEvent from './calendar/DemoAddEvent.vue'
 import DemoCalendarMonth from './calendar/DemoCalendarMonth.vue'
 import DemoCalendarPicker from './calendar/DemoCalendarPicker.vue'

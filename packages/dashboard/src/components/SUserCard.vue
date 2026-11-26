@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SAvatar, SCard } from '@sirius-ui/vue'
+import { SAvatar, SCard } from '@macmotp/sirius-ui-vue'
 import type { SUserCardProps } from './SUserCard.types'
 
 withDefaults(defineProps<SUserCardProps>(), { layout: 'inline' })

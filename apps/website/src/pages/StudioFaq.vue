@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, shallowRef, useTemplateRef } from 'vue'
-import { SButton, SEmptyState, SField, SInput } from '@sirius-ui/vue'
-import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@sirius-ui/website'
+import { SButton, SEmptyState, SField, SInput } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@macmotp/sirius-ui-website'
 import { faqGroups } from '../content'
 import StudioFaqGroups from '../components/StudioFaqGroups.vue'
 const query = shallowRef('')

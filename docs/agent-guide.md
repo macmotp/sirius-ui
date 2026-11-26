@@ -11,7 +11,7 @@ This is the entry point for agents consuming SiriusUI. Use existing components a
 5. Consult the linked example when wiring data or handlers is unclear. Read source/types when the guide leaves an ambiguity. Do not load the entire architecture history to build a routine page.
 6. Implement the app’s data, routes, request lifecycle, permissions, copy, and assets around those components. Verify the resulting interaction in the consuming app.
 
-In an installed package, start at `node_modules/@sirius-ui/<package>/dist/docs/readme.md`. The bundled catalog, patterns, and package guides use local relative links; source/example links use the matching release tag. In a repository checkout, start with this file. New checkout changes do not become available in an existing release automatically.
+In an installed package, start at `node_modules/@macmotp/sirius-ui-<package>/dist/docs/readme.md`. The bundled catalog, patterns, and package guides use local relative links; source/example links use the matching release tag. In a repository checkout, start with this file. New checkout changes do not become available in an existing release automatically.
 
 ## Availability and authority
 

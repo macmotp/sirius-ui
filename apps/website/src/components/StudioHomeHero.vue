@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteHero } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero } from '@macmotp/sirius-ui-website'
 import StudioArtwork from './StudioArtwork.vue'
 import { projects } from '../data'
 withDefaults(defineProps<{ headingLevel?: 1 | 2 | 3 | 4; titleId?: string }>(), { headingLevel: 1 })

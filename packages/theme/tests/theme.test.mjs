@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { build } from 'vite'
 
 test('the plain CSS export works independently of Tailwind', async () => {
-  const css = await readFile(fileURLToPath(import.meta.resolve('@sirius-ui/theme')), 'utf8')
+  const css = await readFile(fileURLToPath(import.meta.resolve('@macmotp/sirius-ui-theme')), 'utf8')
 
   assert.match(css, /color-scheme: light/)
   assert.match(css, /color-scheme: dark/)
@@ -110,7 +110,7 @@ function resolveTokens(css, accent, background, mode) {
 }
 
 test('role foreground token pairs retain contrast and fixed status colors in both modes', async () => {
-  const css = await readFile(fileURLToPath(import.meta.resolve('@sirius-ui/theme')), 'utf8')
+  const css = await readFile(fileURLToPath(import.meta.resolve('@macmotp/sirius-ui-theme')), 'utf8')
   const tailwind = await readFile(fileURLToPath(import.meta.resolve('tailwindcss/theme.css')), 'utf8')
   const expectedPalette = (color, shade) => tailwind.match(new RegExp(`--color-${color}-${shade}: ([^;]+);`))[1]
   const roles = ['primary', 'warning', 'success', 'danger']

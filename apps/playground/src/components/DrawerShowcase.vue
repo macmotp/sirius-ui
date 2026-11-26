@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SDrawer, SButton, SCard, SBadge } from '@sirius-ui/vue'
+import { SDrawer, SButton, SCard, SBadge } from '@macmotp/sirius-ui-vue'
 const menu = ref(false)
 const details = ref(false)
 </script>

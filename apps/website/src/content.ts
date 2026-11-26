@@ -1,4 +1,4 @@
-import type { SAccordionItem } from '@sirius-ui/vue'
+import type { SAccordionItem } from '@macmotp/sirius-ui-vue'
 
 export const processSteps = [
   { title: 'Find the right question.', description: 'We listen, ask questions and agree what a good outcome looks like before exploring directions.' },

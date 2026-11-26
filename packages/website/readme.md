@@ -1,4 +1,4 @@
-# @sirius-ui/website
+# @macmotp/sirius-ui-website
 
 Website framing and content sections composed with SiriusUI. The private preview has Home, About, Projects, Project detail, Contact, Services, Service detail, Pricing, FAQ, Blog, and Article pages in `apps/website`, under the fictional Acme Studio brand.
 
@@ -6,12 +6,12 @@ For agents building an application, start with the [agent guide](../../docs/agen
 
 ## Setup
 
-Import public components from `@sirius-ui/website`. Import `@sirius-ui/vue/style.css` and `@sirius-ui/website/style.css` once in the consuming app entry. Compiled CSS includes semantic tokens and utilities without Preflight. Applications own resets, fonts, appearance, content, routes, and requests.
+Import public components from `@macmotp/sirius-ui-website`. Import `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-website/style.css` once in the consuming app entry. Compiled CSS includes semantic tokens and utilities without Preflight. Applications own resets, fonts, appearance, content, routes, and requests.
 
 ```vue
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteLayout, SWebsiteHeader, SWebsiteHero } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteLayout, SWebsiteHeader, SWebsiteHero } from '@macmotp/sirius-ui-website'
 const links = [{ id: 'home', label: 'Home', href: '/' }]
 </script>
 

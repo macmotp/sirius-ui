@@ -1,4 +1,4 @@
-import type { SWebsiteNavGroup, SWebsiteNavItem } from '@sirius-ui/website'
+import type { SWebsiteNavGroup, SWebsiteNavItem } from '@macmotp/sirius-ui-website'
 
 export const navigation: readonly SWebsiteNavItem[] = [
   { id: 'home', label: 'Home', href: '#home' },

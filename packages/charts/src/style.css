@@ -1,4 +1,4 @@
-@import '@sirius-ui/theme';
+@import '@macmotp/sirius-ui-theme';
 
 .sirius-line-chart { position: relative; margin: 0; min-width: 0; color: var(--sirius-content); font-family: var(--sirius-font-sans); }
 .sirius-line-chart__description { margin: 0 0 1rem; color: var(--sirius-content-muted); font-size: .875rem; line-height: 1.5; }

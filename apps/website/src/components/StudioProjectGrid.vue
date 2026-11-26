@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SGrid } from '@sirius-ui/vue'
-import { SProjectCard } from '@sirius-ui/website'
+import { SGrid } from '@macmotp/sirius-ui-vue'
+import { SProjectCard } from '@macmotp/sirius-ui-website'
 import StudioArtwork from './StudioArtwork.vue'
 import type { StudioProject } from '../data'
 withDefaults(defineProps<{ projects: readonly StudioProject[]; headingLevel?: 3 | 4 | 5 | 6 }>(), { headingLevel: 3 })

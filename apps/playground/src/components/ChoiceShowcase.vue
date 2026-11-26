@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue'
-import { SButton, SCheckbox, SForm, SRadio, SSelect, SSwitch } from '@sirius-ui/vue'
-import type { SChoiceSize } from '@sirius-ui/vue'
+import { SButton, SCheckbox, SForm, SRadio, SSelect, SSwitch } from '@macmotp/sirius-ui-vue'
+import type { SChoiceSize } from '@macmotp/sirius-ui-vue'
 
 const size = ref<SChoiceSize>('md')
 const disabled = ref(false)

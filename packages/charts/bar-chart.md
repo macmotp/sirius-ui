@@ -1,21 +1,21 @@
 # SBarChart API
 
-Optional SVG bar chart from `@sirius-ui/charts`. Use it to compare categories (sales by product/category, requests by endpoint, counts by status), or compare multiple series within each category. Vertical bars suit short category names; horizontal bars leave more room for longer names. The app owns sorting, units, category/series order, fetching and controls. This package is private workspace scaffolding, not yet published to npm.
+Optional SVG bar chart from `@macmotp/sirius-ui-charts`. Use it to compare categories (sales by product/category, requests by endpoint, counts by status), or compare multiple series within each category. Vertical bars suit short category names; horizontal bars leave more room for longer names. The app owns sorting, units, category/series order, fetching and controls. This package is private workspace scaffolding, not yet published to npm.
 
 ## Imports and examples
 
 ```ts
-import '@sirius-ui/charts/style.css' // once in the application entry
-import { SBarChart } from '@sirius-ui/charts'
-import type { SBarChartPoint, SBarChartSeries, SBarChartProps } from '@sirius-ui/charts'
+import '@macmotp/sirius-ui-charts/style.css' // once in the application entry
+import { SBarChart } from '@macmotp/sirius-ui-charts'
+import type { SBarChartPoint, SBarChartSeries, SBarChartProps } from '@macmotp/sirius-ui-charts'
 ```
 
 Single series:
 
 ```vue
 <script setup lang="ts">
-import { SBarChart } from '@sirius-ui/charts'
-import type { SBarChartPoint } from '@sirius-ui/charts'
+import { SBarChart } from '@macmotp/sirius-ui-charts'
+import type { SBarChartPoint } from '@macmotp/sirius-ui-charts'
 
 const data: readonly SBarChartPoint[] = [
   { label: 'Food & drink', value: 840 },
@@ -33,8 +33,8 @@ Grouped series and application colors:
 
 ```vue
 <script setup lang="ts">
-import { SBarChart } from '@sirius-ui/charts'
-import type { SBarChartSeries } from '@sirius-ui/charts'
+import { SBarChart } from '@macmotp/sirius-ui-charts'
+import type { SBarChartSeries } from '@macmotp/sirius-ui-charts'
 
 const series: readonly SBarChartSeries[] = [
   { id: 'online', label: 'Online', color: 'var(--sirius-primary-content)', data: [

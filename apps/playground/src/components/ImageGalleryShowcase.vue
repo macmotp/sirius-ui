@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SField, SImageGallery, SSelect } from '@sirius-ui/vue'
+import { SField, SImageGallery, SSelect } from '@macmotp/sirius-ui-vue'
 const variant = shallowRef<'featured' | 'grid'>('featured')
 function choose(value: string) { variant.value = value === 'grid' ? 'grid' : 'featured' }
 function illustration(label: string, background: string) {

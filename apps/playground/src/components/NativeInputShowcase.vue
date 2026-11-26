@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, reactive, shallowRef } from 'vue'
-import { SDateRange, SField, SForm, SInput } from '@sirius-ui/vue'
+import { SDateRange, SField, SForm, SInput } from '@macmotp/sirius-ui-vue'
 
-import type { SDateRangePreset } from '@sirius-ui/vue'
+import type { SDateRangePreset } from '@macmotp/sirius-ui-vue'
 
 const dates = shallowRef({ from: '', to: '' })
 const presets: readonly SDateRangePreset[] = [

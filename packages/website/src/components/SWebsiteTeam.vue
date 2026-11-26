@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, useId } from 'vue'
-import { SAvatar } from '@sirius-ui/vue'
+import { SAvatar } from '@macmotp/sirius-ui-vue'
 import type { SWebsiteTeamMember, SWebsiteTeamProps } from '../website.types'
 
 const props = withDefaults(defineProps<SWebsiteTeamProps>(), { variant: 'small-images', headingLevel: 2, linkAs: 'a' })

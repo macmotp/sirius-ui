@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SButton, SGrid, SIcon } from '@sirius-ui/vue'
-import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@sirius-ui/website'
+import { SButton, SGrid, SIcon } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@macmotp/sirius-ui-website'
 import StudioProjectGrid from '../components/StudioProjectGrid.vue'
 import { projects } from '../data'
 import type { StudioService } from '../data'

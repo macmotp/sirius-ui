@@ -2,8 +2,8 @@
 import PopoverShowcase from './PopoverShowcase.vue'
 import { ref } from 'vue'
 import { Copy, Info } from '../../../shared/icons'
-import { SBadge, SButton, SCard, SCheckbox, SGrid, SSelect, STooltip } from '@sirius-ui/vue'
-import type { STooltipPlacement } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SCheckbox, SGrid, SSelect, STooltip } from '@macmotp/sirius-ui-vue'
+import type { STooltipPlacement } from '@macmotp/sirius-ui-vue'
 
 const placement = ref<STooltipPlacement>('top')
 const disabled = ref(false)

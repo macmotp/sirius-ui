@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SField, SInput } from '@sirius-ui/vue'
+import { SField, SInput } from '@macmotp/sirius-ui-vue'
 
 defineProps<{
   label: string

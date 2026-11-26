@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteHero, SWebsiteSection } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero, SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioArticleGrid from '../components/StudioArticleGrid.vue'
 import StudioJournalArtwork from '../components/StudioJournalArtwork.vue'
 import { articles, articleDate } from '../content'

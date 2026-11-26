@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SSelect } from '@sirius-ui/vue'
+import { SSelect } from '@macmotp/sirius-ui-vue'
 import { useId } from 'vue'
 import { iconOptions, useDemoIconSelection } from './iconSets'
 const icons = useDemoIconSelection()

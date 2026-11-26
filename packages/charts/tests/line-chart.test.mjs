@@ -167,7 +167,7 @@ test('package keeps Vue external, has no chart-engine dependency and ships isola
     readFile(new URL('../package.json', import.meta.url), 'utf8'), readFile(new URL('../LICENSE', import.meta.url), 'utf8'), readFile(new URL('../../../LICENSE', import.meta.url), 'utf8'),
   ])
   assert.match(code, /from ["']vue["']/)
-  assert.deepEqual(Object.keys(JSON.parse(metadata).dependencies), ['@sirius-ui/theme'])
+  assert.deepEqual(Object.keys(JSON.parse(metadata).dependencies), ['@macmotp/sirius-ui-theme'])
   assert.match(css, /--sirius-primary-content/)
   assert.match(css, /focus-visible/)
   assert.doesNotMatch(css, /(?:^|[{}])[^{}]*\*[^{}]*\{[^{}]*box-sizing:border-box/)

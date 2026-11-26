@@ -34,7 +34,7 @@ These instructions apply throughout this repository. Read `readme.md`, `CONTRIBU
 - General corners default to 2xl; buttons, inputs, and selects use full rounding via `rounded-control`. Keep these defaults token-driven rather than styling native elements globally.
 - Light is the theme default. Explicit appearance uses `data-theme="light"` or `data-theme="dark"`. Applications own system preference detection and persistence.
 - Prefer semantic colors for nested appearance regions. The optional Tailwind `dark:` variant follows the document theme only.
-- Keep Vue external to library bundles and preserve CSS side-effect metadata and TypeScript declaration exports. Keep the compiled `@sirius-ui/vue/style.css` export usable without Tailwind or Preflight in the consuming app.
+- Keep Vue external to library bundles and preserve CSS side-effect metadata and TypeScript declaration exports. Keep the compiled `@macmotp/sirius-ui-vue/style.css` export usable without Tailwind or Preflight in the consuming app.
 - Introduce abstractions and dependencies when a real component needs them; do not scaffold speculative APIs or components.
 
 ## Accessibility and demos

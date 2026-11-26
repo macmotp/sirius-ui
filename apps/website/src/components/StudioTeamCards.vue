@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SAvatar, SGrid } from '@sirius-ui/vue'
+import { SAvatar, SGrid } from '@macmotp/sirius-ui-vue'
 withDefaults(defineProps<{ headingLevel?: 3 | 4 | 5 | 6 }>(), { headingLevel: 3 })
 const team = [
   { name: 'Alex Morgan', role: 'Strategy & creative direction', initials: 'AM' },

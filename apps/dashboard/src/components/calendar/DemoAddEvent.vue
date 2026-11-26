@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { reactive, shallowRef, useId } from 'vue'
-import { SButton, SDialog, SField, SForm, SInput, STextarea } from '@sirius-ui/vue'
+import { SButton, SDialog, SField, SForm, SInput, STextarea } from '@macmotp/sirius-ui-vue'
 import { Plus } from '../../../../shared/icons'
 import type { CalendarEventDraft } from '../../data/calendar'
 

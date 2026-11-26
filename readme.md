@@ -6,40 +6,40 @@ Start with the [agent guide](docs/agent-guide.md), then use the [component catal
 
 ## Installation
 
-The five libraries are prepared for the `0.1.0-alpha.1` release. These registry commands apply after publication under the `alpha` tag. Vue components require Vue `^3.5.0`.
+The five libraries are prepared for the `0.1.0-alpha.3` release. These registry commands apply after publication under the `alpha` tag. Vue components require Vue `^3.5.0`.
 
 ```sh
-yarn add @sirius-ui/vue@alpha
+yarn add @macmotp/sirius-ui-vue@alpha
 ```
 
 For dashboard layouts and composed cards, add the dashboard package. Charts are optional.
 
 ```sh
-yarn add @sirius-ui/dashboard@alpha
+yarn add @macmotp/sirius-ui-dashboard@alpha
 # Optional
-yarn add @sirius-ui/charts@alpha
+yarn add @macmotp/sirius-ui-charts@alpha
 ```
 
 For authentication layouts and controlled forms, add the auth package.
 
 ```sh
-yarn add @sirius-ui/auth@alpha
+yarn add @macmotp/sirius-ui-auth@alpha
 ```
 
 Import the styles for the packages you use once in your application entry.
 
 ```ts
-import '@sirius-ui/vue/style.css'
-import '@sirius-ui/dashboard/style.css'
-import '@sirius-ui/charts/style.css'
-import '@sirius-ui/auth/style.css'
+import '@macmotp/sirius-ui-vue/style.css'
+import '@macmotp/sirius-ui-dashboard/style.css'
+import '@macmotp/sirius-ui-charts/style.css'
+import '@macmotp/sirius-ui-auth/style.css'
 ```
 
 Compiled CSS includes theme tokens and component styles. Your application can use its own CSS or Tailwind to style slot content. The application owns resets, font loading, appearance, and its preferred icon set. See [icon configuration](docs/icons.md).
 
 ```vue
 <script setup lang="ts">
-import { SButton, SCard } from '@sirius-ui/vue'
+import { SButton, SCard } from '@macmotp/sirius-ui-vue'
 </script>
 
 <template>
@@ -52,21 +52,21 @@ import { SButton, SCard } from '@sirius-ui/vue'
 
 | Package | Purpose | Guide |
 | --- | --- | --- |
-| `@sirius-ui/theme` | CSS tokens and optional Tailwind 4 mappings | [Theme](packages/theme/readme.md) |
-| `@sirius-ui/vue` | Vue primitives, forms, overlays, and data display | [Vue](packages/vue/readme.md) |
-| `@sirius-ui/dashboard` | Dashboard shell, navigation, cards, lists, and timelines | [Dashboard](packages/dashboard/readme.md) |
-| `@sirius-ui/charts` | SVG line, bar, donut charts, and sparklines | [Charts](packages/charts/readme.md) |
-| `@sirius-ui/auth` | Auth layouts and controlled form templates | [Auth](packages/auth/readme.md) |
-| `@sirius-ui/hospitality` | Room cards, amenities, stay search, and reservation summaries, currently a private preview | [Hospitality](packages/hospitality/readme.md) |
-| `@sirius-ui/website` | Website framing and sections, currently a private preview | [Website](packages/website/readme.md) |
+| `@macmotp/sirius-ui-theme` | CSS tokens and optional Tailwind 4 mappings | [Theme](packages/theme/readme.md) |
+| `@macmotp/sirius-ui-vue` | Vue primitives, forms, overlays, and data display | [Vue](packages/vue/readme.md) |
+| `@macmotp/sirius-ui-dashboard` | Dashboard shell, navigation, cards, lists, and timelines | [Dashboard](packages/dashboard/readme.md) |
+| `@macmotp/sirius-ui-charts` | SVG line, bar, donut charts, and sparklines | [Charts](packages/charts/readme.md) |
+| `@macmotp/sirius-ui-auth` | Auth layouts and controlled form templates | [Auth](packages/auth/readme.md) |
+| `@macmotp/sirius-ui-hospitality` | Room cards, amenities, stay search, and reservation summaries, currently a private preview | [Hospitality](packages/hospitality/readme.md) |
+| `@macmotp/sirius-ui-website` | Website framing and sections, currently a private preview | [Website](packages/website/readme.md) |
 
-The theme is installed through the component packages' dependencies. Install `@sirius-ui/theme@alpha` directly if your application imports its CSS tokens or Tailwind entry.
+The theme is installed through the component packages' dependencies. Install `@macmotp/sirius-ui-theme@alpha` directly if your application imports its CSS tokens or Tailwind entry.
 
 ## Agent documentation
 
 The [agent guide](docs/agent-guide.md) defines how to translate generic requests into suitable page compositions, how components fit together, which adaptations belong in the app, and how to verify the result. Use [hospitality patterns](docs/hospitality-patterns.md) for property/guest journeys, [website patterns](docs/website-patterns.md) for public-facing pages and [dashboard patterns](docs/dashboard-patterns.md) for application shells.
 
-Each prepared library includes a documentation bundle at `node_modules/@sirius-ui/<package>/dist/docs/readme.md`. Follow that entry to the catalog and read the relevant contracts. The bundle contains all package guides, including the private website preview, so agents can choose components before adding an optional package. Check release availability and installed exports first; preview documentation does not make a private workspace installable from npm. Source and working-example links point to the corresponding Git release tag.
+Each prepared library includes a documentation bundle at `node_modules/@macmotp/sirius-ui-<package>/dist/docs/readme.md`. Follow that entry to the catalog and read the relevant contracts. The bundle contains all package guides, including the private website preview, so agents can choose components before adding an optional package. Check release availability and installed exports first; preview documentation does not make a private workspace installable from npm. Source and working-example links point to the corresponding Git release tag.
 
 ## Getting started
 

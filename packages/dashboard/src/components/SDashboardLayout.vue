@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, shallowRef, useId, useTemplateRef, watch } from 'vue'
-import { createSiriusIcon, SDrawer } from '@sirius-ui/vue'
+import { createSiriusIcon, SDrawer } from '@macmotp/sirius-ui-vue'
 import type { SDashboardLayoutProps, SDashboardNavigationSlot } from './SDashboardLayout.types'
 
 const Menu = createSiriusIcon('menu')

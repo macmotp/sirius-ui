@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SButton, SImageGallery } from '@sirius-ui/vue'
-import { SWebsiteCta, SWebsiteHero } from '@sirius-ui/website'
+import { SButton, SImageGallery } from '@macmotp/sirius-ui-vue'
+import { SWebsiteCta, SWebsiteHero } from '@macmotp/sirius-ui-website'
 import { photoCategories, photosForCategory, type PhotoCategory } from '../gallery'
 const category = shallowRef<PhotoCategory>('all')
 const categoryLabel = computed(() => photoCategories.find(option => option.id === category.value)?.label)

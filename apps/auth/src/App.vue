@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, shallowRef, watchEffect } from 'vue'
-import { SAuthLayout } from '@sirius-ui/auth'
-import { SButton, SSelect, SSwitch } from '@sirius-ui/vue'
+import { SAuthLayout } from '@macmotp/sirius-ui-auth'
+import { SButton, SSelect, SSwitch } from '@macmotp/sirius-ui-vue'
 import AuthDemoForm from './AuthDemoForm.vue'
 import { screens } from './screens'
 import type { AuthScreen, PreviewState } from './screens'

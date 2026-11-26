@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SIcon } from '@sirius-ui/vue'
+import { SIcon } from '@macmotp/sirius-ui-vue'
 const activity = [38, 64, 52, 78, 66, 90, 74]
 const tasks = [
   { title: 'Brand exploration', subtitle: 'Fieldwork', progress: 'Ready to review' },

@@ -119,7 +119,7 @@ test('the package keeps primitives and Vue external and exports compiled styles 
     readFile(new URL('../dist/style.css', import.meta.url), 'utf8'),
     readFile(new URL('../package.json', import.meta.url), 'utf8'),
   ])
-  assert.match(code, /from ["']@sirius-ui\/vue["']/)
+  assert.match(code, /from ["']@macmotp\/sirius-ui-vue["']/)
   assert.match(code, /from ["']vue["']/)
   assert.match(css, /--sirius-dashboard-sidebar-width/)
   assert.match(css, /--sirius-canvas/)

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useId } from 'vue'
-import { SButton, SInput } from '@sirius-ui/vue'
+import { SButton, SInput } from '@macmotp/sirius-ui-vue'
 import type { SWebsiteNewsletterDetail, SWebsiteNewsletterProps } from '../website.types'
 
 const props = withDefaults(defineProps<SWebsiteNewsletterProps>(), { variant: 'details', headingLevel: 2, emailLabel: 'Email address', placeholder: 'Enter your email', submitLabel: 'Subscribe', processing: false, disabled: false })

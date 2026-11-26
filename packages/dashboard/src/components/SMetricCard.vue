@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SBadge, SCard, SSkeleton } from '@sirius-ui/vue'
+import { SBadge, SCard, SSkeleton } from '@macmotp/sirius-ui-vue'
 import type { SMetricCardProps } from './SMetricCard.types'
 
 withDefaults(defineProps<SMetricCardProps>(), {

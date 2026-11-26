@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, shallowRef, useTemplateRef } from 'vue'
-import { SBadge, SButton, SCheckbox, SDropdown, STable } from '@sirius-ui/vue'
-import type { SDropdownItem, STableColumn } from '@sirius-ui/vue'
+import { SBadge, SButton, SCheckbox, SDropdown, STable } from '@macmotp/sirius-ui-vue'
+import type { SDropdownItem, STableColumn } from '@macmotp/sirius-ui-vue'
 
 interface Member { id: number; name: string; team: string; status: string }
 const root = useTemplateRef<HTMLDivElement>('root')

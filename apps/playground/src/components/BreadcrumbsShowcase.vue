@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { House } from '../../../shared/icons'
-import { SBreadcrumbs, SBadge, SCard } from '@sirius-ui/vue'
+import { SBreadcrumbs, SBadge, SCard } from '@macmotp/sirius-ui-vue'
 import DemoLink from './DemoLink.vue'
 
 const trail = [

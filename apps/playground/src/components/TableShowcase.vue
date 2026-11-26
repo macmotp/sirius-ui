@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, shallowRef } from 'vue'
-import { SBadge, SButton, SCheckbox, SPagination, STable } from '@sirius-ui/vue'
-import type { STableColumn, STableSort } from '@sirius-ui/vue'
+import { SBadge, SButton, SCheckbox, SPagination, STable } from '@macmotp/sirius-ui-vue'
+import type { STableColumn, STableSort } from '@macmotp/sirius-ui-vue'
 import { memberUrl, requestMembers } from '../demos/tableApi'
 import SelectionTableShowcase from './SelectionTableShowcase.vue'
 import LargePaginationShowcase from './LargePaginationShowcase.vue'

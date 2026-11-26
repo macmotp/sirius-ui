@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref } from 'vue'
 import { ChevronRight, Download, Plus } from '../../../shared/icons'
-import { SButton, SSelect } from '@sirius-ui/vue'
+import { SButton, SSelect } from '@macmotp/sirius-ui-vue'
 import DemoLink from './DemoLink.vue'
-import type { SButtonColor, SButtonSize, SButtonVariant } from '@sirius-ui/vue'
+import type { SButtonColor, SButtonSize, SButtonVariant } from '@macmotp/sirius-ui-vue'
 
 const exportUrl = 'data:text/csv;charset=utf-8,' + encodeURIComponent('name,status\nDemo workspace,Active\n')
 const inertiaExample = '<SButton :as="Link" href="/users" preserve-scroll>Users</SButton>'

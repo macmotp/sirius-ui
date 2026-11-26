@@ -2,7 +2,7 @@
 import DemoIconSelect from '../../shared/DemoIconSelect.vue'
 import { provideDemoIcons } from '../../shared/iconSets'
 import { onMounted, onUnmounted, ref, watchEffect } from 'vue'
-import { SSelect } from '@sirius-ui/vue'
+import { SSelect } from '@macmotp/sirius-ui-vue'
 import { showcaseGroups } from './showcaseGroups'
 
 provideDemoIcons()

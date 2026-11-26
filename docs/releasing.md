@@ -1,6 +1,6 @@
 # Preparing an alpha release
 
-The prepared release uses `0.1.0-alpha.1` for all five libraries, including Auth, with the `alpha` dist-tag. Each package has public access and the npm registry configured in `publishConfig`. The root and all demo apps remain private. The existing `v0.1.0-alpha.0` tag retains its original commit.
+The prepared release uses `0.1.0-alpha.3` for all five libraries, including Auth, with the `alpha` dist-tag. Each package has public access and the npm registry configured in `publishConfig`. The root and all demo apps remain private. Existing Git tags through `v0.1.0-alpha.2` retain their original commits. The new release tag is `v0.1.0-alpha.3`; the npm distribution tag remains `alpha`, not `latest`. Website and hospitality remain private workspace previews.
 
 ## Validate the release
 
@@ -17,28 +17,28 @@ The documentation bundle mirrors the catalog, patterns, icon configuration, and 
 
 ## Publish the prepared release
 
-Confirm the logged-in npm account can publish under `@sirius-ui`. Scope ownership is an account prerequisite. Record the verified release in a commit and push a `v0.1.0-alpha.1` Git tag for that commit before publishing.
+Confirm `npm whoami` reports `macmotp`. The packages use the personal `@macmotp` scope; no npm organization or account conversion is needed. Record the verified release in a commit and push a `v0.1.0-alpha.3` Git tag for that commit before publishing.
 
 After reviewing the pending changes on main, commit them and create the new annotated tag.
 
 ```sh
 git add .
 git diff --cached
-git commit -m "Add auth templates and prepare 0.1.0-alpha.1"
+git commit -m "Rename npm packages and prepare 0.1.0-alpha.3"
 git push origin main
-git tag -a v0.1.0-alpha.1 -m "SiriusUI 0.1.0-alpha.1"
-git push origin v0.1.0-alpha.1
+git tag -a v0.1.0-alpha.3 -m "SiriusUI 0.1.0-alpha.3"
+git push origin v0.1.0-alpha.3
 ```
 
 Publish each verified archive from the temporary directory printed by the package check, in dependency order. Replace the example directory below with the actual output directory.
 
 ```sh
 cd /tmp/sirius-packages-EXAMPLE
-npm publish ./sirius-ui-theme-0.1.0-alpha.1.tgz --access public --tag alpha
-npm publish ./sirius-ui-vue-0.1.0-alpha.1.tgz --access public --tag alpha
-npm publish ./sirius-ui-charts-0.1.0-alpha.1.tgz --access public --tag alpha
-npm publish ./sirius-ui-dashboard-0.1.0-alpha.1.tgz --access public --tag alpha
-npm publish ./sirius-ui-auth-0.1.0-alpha.1.tgz --access public --tag alpha
+npm publish ./macmotp-sirius-ui-theme-0.1.0-alpha.3.tgz --access public --tag alpha
+npm publish ./macmotp-sirius-ui-vue-0.1.0-alpha.3.tgz --access public --tag alpha
+npm publish ./macmotp-sirius-ui-charts-0.1.0-alpha.3.tgz --access public --tag alpha
+npm publish ./macmotp-sirius-ui-dashboard-0.1.0-alpha.3.tgz --access public --tag alpha
+npm publish ./macmotp-sirius-ui-auth-0.1.0-alpha.3.tgz --access public --tag alpha
 ```
 
 Publishing archives releases the bytes checked by the consumer test. Complete npm authentication as prompted. Verify each published version and its alpha tag, then install the alpha packages in the independent dashboard trial.
@@ -46,3 +46,12 @@ Publishing archives releases the bytes checked by the consumer test. Complete np
 For subsequent releases, update all five library versions and their exact internal dependency versions together. Update the demo dependency versions through Yarn, regenerate the lockfile, refresh release instructions and versioned README links, then repeat verification with a matching Git tag.
 
 [npm package metadata](https://docs.npmjs.com/cli/v11/configuring-npm/package-json/) and [npm pack](https://docs.npmjs.com/cli/v11/commands/npm-pack/) describe the manifest and archive controls used here.
+
+
+## Package-name migration
+
+The prepared names are `@macmotp/sirius-ui-theme`, `@macmotp/sirius-ui-vue`, `@macmotp/sirius-ui-charts`, `@macmotp/sirius-ui-dashboard`, and `@macmotp/sirius-ui-auth`. Private website/hospitality previews use the same naming pattern. All source imports, CSS entries, Vite aliases/externals, internal dependencies, examples and packed-consumer checks use these names. The repository URL and SiriusUI component/token names stay the same.
+
+After publication, install `@macmotp/sirius-ui-vue@alpha` and import components from `@macmotp/sirius-ui-vue`, with CSS from `@macmotp/sirius-ui-vue/style.css`. The theme Tailwind entry is `@macmotp/sirius-ui-theme/tailwind.css`. Private preview packages are not included in the publication commands.
+
+Verify a publication with `npm view @macmotp/sirius-ui-vue@0.1.0-alpha.3 version` and `npm dist-tag ls @macmotp/sirius-ui-vue`, repeating for each published package. The alpha tag should resolve to `0.1.0-alpha.3`. Publish/tag commands here are release instructions, not actions performed by updating the repository.

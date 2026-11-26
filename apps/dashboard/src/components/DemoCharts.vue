@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SLineChart } from '@sirius-ui/charts'
-import { SCard, SGrid, SSelect } from '@sirius-ui/vue'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import { SCard, SGrid, SSelect } from '@macmotp/sirius-ui-vue'
 import DemoLineChartCard from './DemoLineChartCard.vue'
 import DemoChartComparison from './DemoChartComparison.vue'
 import DemoBarCharts from './DemoBarCharts.vue'

@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { SButton, SCard, SGrid } from '@sirius-ui/vue'
-import { SPropertyLocation } from '@sirius-ui/hospitality'
-import { SWebsiteCta, SWebsiteHero, SWebsiteSection } from '@sirius-ui/website'
+import { SButton, SCard, SGrid } from '@macmotp/sirius-ui-vue'
+import { SPropertyLocation } from '@macmotp/sirius-ui-hospitality'
+import { SWebsiteCta, SWebsiteHero, SWebsiteSection } from '@macmotp/sirius-ui-website'
 import HouseMapPreview from '../components/HouseMapPreview.vue'
 const details = [
   { id: 'arrival', label: 'Before you arrive', value: 'Let the host know how you’re travelling and your expected arrival time, so the last part of the journey feels easy.' },

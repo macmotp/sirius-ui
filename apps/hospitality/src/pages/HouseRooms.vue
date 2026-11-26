@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SButton, SEmptyState } from '@sirius-ui/vue'
-import { SStaySearch } from '@sirius-ui/hospitality'
-import type { SStaySearchValue } from '@sirius-ui/hospitality'
-import { SWebsiteHero, SWebsiteSection } from '@sirius-ui/website'
+import { SButton, SEmptyState } from '@macmotp/sirius-ui-vue'
+import { SStaySearch } from '@macmotp/sirius-ui-hospitality'
+import type { SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
+import { SWebsiteHero, SWebsiteSection } from '@macmotp/sirius-ui-website'
 import HouseRoomGrid from '../components/HouseRoomGrid.vue'
 import type { HouseRoom } from '../data'
 import { guestLabel, stayDates, propertyToday } from '../stay'

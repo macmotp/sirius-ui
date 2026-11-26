@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SButton, SPagination } from '@sirius-ui/vue'
+import { SButton, SPagination } from '@macmotp/sirius-ui-vue'
 import { largePaginationResponse } from '../demos/largePagination'
 
 const response = shallowRef(largePaginationResponse(50))

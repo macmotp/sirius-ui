@@ -1,4 +1,4 @@
-import type { SLineChartPoint } from '@sirius-ui/charts'
+import type { SLineChartPoint } from '@macmotp/sirius-ui-charts'
 
 // Fixed illustrative daily SGD values; the application owns periods/aggregation.
 export const weeklySales: readonly SLineChartPoint[] = [420, 640, 580, 910, 720, 1060, 980].map((value, index) => ({ label: `${index + 1} Nov`, value }))

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, shallowRef, useTemplateRef } from 'vue'
-import { SButton, SField, SInput, SSelect } from '@sirius-ui/vue'
+import { SButton, SField, SInput, SSelect } from '@macmotp/sirius-ui-vue'
 import type { SStaySearchLabels, SStaySearchProps, SStaySearchValue } from '../hospitality.types'
 import { stayDateValue, stayNights } from '../stayDates'
 

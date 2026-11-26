@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { Building2 } from '../../../shared/icons'
-import { SAvatar, SBadge, SButton, SCard, SGrid } from '@sirius-ui/vue'
+import { SAvatar, SBadge, SButton, SCard, SGrid } from '@macmotp/sirius-ui-vue'
 
 // A local vector illustration keeps this demo self-contained.
 const portrait = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><rect width="128" height="128" fill="#99f6e4"/><circle cx="64" cy="46" r="23" fill="#134e4a"/><path d="M20 128c0-31 19-50 44-50s44 19 44 50" fill="#134e4a"/></svg>')}`

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
 import { reactive } from 'vue'
-import { SIcon } from '@sirius-ui/vue'
-import { SWebsiteNewsletter } from '@sirius-ui/website'
+import { SIcon } from '@macmotp/sirius-ui-vue'
+import { SWebsiteNewsletter } from '@macmotp/sirius-ui-website'
 
 const examples = [
   { id: 'details', name: 'Newsletter with subscriber benefits', summary: 'An invitation and sign-up form beside two reasons to subscribe.', title: 'A little inspiration, delivered.', description: 'Notes from the studio, fresh perspectives, and useful things we’ve found along the way. A small pause for your inbox.' },

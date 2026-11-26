@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SAvatar, SBadge, SButton, SDrawer } from '@sirius-ui/vue'
+import { SAvatar, SBadge, SButton, SDrawer } from '@macmotp/sirius-ui-vue'
 import { orderDate, orderMoney, statusColors, statusLabels } from '../../data/orders'
 import type { Order } from '../../data/orders'
 defineProps<{ order?: Order }>()

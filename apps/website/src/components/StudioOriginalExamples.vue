@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SWebsiteSection } from '@sirius-ui/website'
+import { SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioProjectGrid from './StudioProjectGrid.vue'
 import StudioPricingPlans from './StudioPricingPlans.vue'

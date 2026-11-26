@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-@import '@sirius-ui/theme/tailwind.css';
+@import '@macmotp/sirius-ui-theme/tailwind.css';
 @source '../../../packages/vue/src';
 
 /* Use the supplied SVG's transparency as a mask; bg-primary supplies its color. */

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SAvatar, SBadge, SButton, SCheckbox, SEmptyState, SSkeleton, STable } from '@sirius-ui/vue'
-import type { STableColumn, STableSort } from '@sirius-ui/vue'
+import { SAvatar, SBadge, SButton, SCheckbox, SEmptyState, SSkeleton, STable } from '@macmotp/sirius-ui-vue'
+import type { STableColumn, STableSort } from '@macmotp/sirius-ui-vue'
 import DemoOrderActions from './DemoOrderActions.vue'
 import { orderDate, orderMoney, orderQuantity, statusColors, statusLabels } from '../../data/orders'
 import type { Order } from '../../data/orders'

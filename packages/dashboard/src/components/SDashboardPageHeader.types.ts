@@ -1,5 +1,5 @@
 import type { Component } from 'vue'
-import type { SBreadcrumbsItem } from '@sirius-ui/vue'
+import type { SBreadcrumbsItem } from '@macmotp/sirius-ui-vue'
 
 export interface SDashboardPageHeaderProps {
   title: string

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SAvatar, SBadge, SCard, SField, SInput, STextarea } from '@sirius-ui/vue'
+import { SAvatar, SBadge, SCard, SField, SInput, STextarea } from '@macmotp/sirius-ui-vue'
 import { Mail } from '../../../../shared/icons'
 import type { ProfileSettings, SettingsErrors } from '../../composables/useDemoSettings'
 const profile = defineModel<ProfileSettings>({ required: true })

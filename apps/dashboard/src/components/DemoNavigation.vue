@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { CircleHelp, House, Settings2, Calendar, FileText, Package, ChartColumn } from '../../../shared/icons'
-import { SDashboardNav } from '@sirius-ui/dashboard'
-import type { SDashboardNavGroup, SDashboardNavItem } from '@sirius-ui/dashboard'
+import { SDashboardNav } from '@macmotp/sirius-ui-dashboard'
+import type { SDashboardNavGroup, SDashboardNavItem } from '@macmotp/sirius-ui-dashboard'
 
 import type { DemoPage } from '../data/demo'
 import { isPlainLinkClick } from '../data/demo'

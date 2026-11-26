@@ -1,5 +1,5 @@
-import { stayNights } from '@sirius-ui/hospitality'
-import type { SStaySearchValue } from '@sirius-ui/hospitality'
+import { stayNights } from '@macmotp/sirius-ui-hospitality'
+import type { SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
 import type { HouseRoom } from './data'
 import { stayPolicy } from './data'
 

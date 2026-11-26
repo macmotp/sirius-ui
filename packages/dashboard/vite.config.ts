@@ -13,7 +13,7 @@ export default defineConfig({
       cssFileName: 'style',
     },
     rollupOptions: {
-      external: (id) => /^(vue|@sirius-ui\/(theme|vue))(\/|$)/.test(id),
+      external: (id) => /^(vue|@macmotp\/sirius-ui-(theme|vue))(\/|$)/.test(id),
     },
   },
 })

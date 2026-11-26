@@ -1,7 +1,7 @@
 import { computed, onScopeDispose, readonly, shallowRef } from 'vue'
 import { defaultOrdersQuery, ordersQueryFromUrl } from '../data/orders'
 import type { OrdersApi, OrderFilters, OrdersPage, OrdersQuery } from '../data/orders'
-import type { STableSort } from '@sirius-ui/vue'
+import type { STableSort } from '@macmotp/sirius-ui-vue'
 
 export function useDemoOrders(api: OrdersApi, initialQuery: Partial<OrdersQuery> = {}) {
   const query = shallowRef<OrdersQuery>({ ...defaultOrdersQuery(), ...initialQuery })

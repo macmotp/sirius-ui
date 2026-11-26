@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SBadge, SCard, SField, SInput, SSelect } from '@sirius-ui/vue'
+import { SBadge, SCard, SField, SInput, SSelect } from '@macmotp/sirius-ui-vue'
 import { Building2, Clock } from '../../../../shared/icons'
 import { timezoneOptions, weekOptions } from '../../composables/useDemoSettings'
 import type { WorkspaceSettings, SettingsErrors } from '../../composables/useDemoSettings'

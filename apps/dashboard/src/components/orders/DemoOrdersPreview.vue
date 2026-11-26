@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SAlert, SBadge, SButton, SCard, SPagination, STable } from '@sirius-ui/vue'
-import type { STableColumn } from '@sirius-ui/vue'
+import { SAlert, SBadge, SButton, SCard, SPagination, STable } from '@macmotp/sirius-ui-vue'
+import type { STableColumn } from '@macmotp/sirius-ui-vue'
 import { ArrowUpRight } from '../../../../shared/icons'
 import { useDemoOrders } from '../../composables/useDemoOrders'
 import { orderMoney, statusColors, statusLabels } from '../../data/orders'

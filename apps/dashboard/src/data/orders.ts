@@ -1,5 +1,5 @@
-import { getDateRangeError } from '@sirius-ui/vue'
-import type { SPaginationData } from '@sirius-ui/vue'
+import { getDateRangeError } from '@macmotp/sirius-ui-vue'
+import type { SPaginationData } from '@macmotp/sirius-ui-vue'
 
 export type OrderStatus = 'processing' | 'fulfilled' | 'cancelled'
 export type OrderSort = 'id' | 'customer' | 'created_at' | 'total'

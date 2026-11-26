@@ -1,8 +1,8 @@
-# @sirius-ui/theme
+# @macmotp/sirius-ui-theme
 
-Release preparation targets `0.1.0-alpha.1`. After publication, install with `yarn add @sirius-ui/theme@alpha`.
+Release preparation targets `0.1.0-alpha.3`. After publication, install with `yarn add @macmotp/sirius-ui-theme@alpha`.
 
-For agents using an installed package, start at `node_modules/@sirius-ui/theme/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
+For agents using an installed package, start at `node_modules/@macmotp/sirius-ui-theme/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
 
 Shared CSS tokens with independent accent, neutral background, and appearance choices. Teal and mist are the defaults. The package does not add a reset, load fonts, or style native elements automatically.
 
@@ -12,7 +12,7 @@ With Tailwind CSS 4, import these files in the application's CSS entry processed
 
 ```css
 @import 'tailwindcss';
-@import '@sirius-ui/theme/tailwind.css';
+@import '@macmotp/sirius-ui-theme/tailwind.css';
 ```
 
 The first import includes Tailwind Preflight. For an application without a reset, use:
@@ -21,10 +21,10 @@ The first import includes Tailwind Preflight. For an application without a reset
 @layer theme, base, components, utilities;
 @import 'tailwindcss/theme.css' layer(theme);
 @import 'tailwindcss/utilities.css' layer(utilities);
-@import '@sirius-ui/theme/tailwind.css';
+@import '@macmotp/sirius-ui-theme/tailwind.css';
 ```
 
-Without Tailwind, import `@sirius-ui/theme` and use the `--sirius-` CSS variables directly.
+Without Tailwind, import `@macmotp/sirius-ui-theme` and use the `--sirius-` CSS variables directly.
 
 ## Default font
 
@@ -90,7 +90,7 @@ Every color role exposes the same token family. Replace `primary` below with `su
 | `--sirius-primary-soft` | `bg-primary-soft` | Shade 50 in light mode, shade 950 in dark mode |
 | `--sirius-primary-content` | `text-primary-content` | Readable foreground for soft backgrounds: shade 800 in light mode, shade 300 in dark mode |
 
-Use `text-on-*` on filled backgrounds and `text-*-content` on soft backgrounds. The role fill is intentionally bright; it is not the foreground for an alert on a pale surface. These role foreground/background pairs are contrast-tested in both appearances. Solid buttons separately use the white `--sirius-on-solid` token (`text-on-solid`); white on shade-400 fills has insufficient normal-text contrast. See [the button guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/packages/vue/readme.md#accessibility-and-loading) for that limitation.
+Use `text-on-*` on filled backgrounds and `text-*-content` on soft backgrounds. The role fill is intentionally bright; it is not the foreground for an alert on a pale surface. These role foreground/background pairs are contrast-tested in both appearances. Solid buttons separately use the white `--sirius-on-solid` token (`text-on-solid`); white on shade-400 fills has insufficient normal-text contrast. See [the button guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/packages/vue/readme.md#accessibility-and-loading) for that limitation.
 
 **Migration:** named themes and `data-sirius-theme` have been removed. Use `data-sirius-color` and `data-sirius-background` instead. Secondary and info tokens/utilities have been removed. For soft status backgrounds use `text-success-content`, `text-warning-content`, or `text-danger-content`, rather than the bright fill color as text. The `data-theme` appearance API is unchanged; old theme or brand preferences are not read.
 

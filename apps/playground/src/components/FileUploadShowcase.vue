@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SBadge, SButton, SCard, SCheckbox, SField, SFileUpload, SGrid } from '@sirius-ui/vue'
-import type { SFileUploadRejection } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SCheckbox, SField, SFileUpload, SGrid } from '@macmotp/sirius-ui-vue'
+import type { SFileUploadRejection } from '@macmotp/sirius-ui-vue'
 
 const files = shallowRef<File[]>([])
 const avatar = shallowRef<File[]>([])

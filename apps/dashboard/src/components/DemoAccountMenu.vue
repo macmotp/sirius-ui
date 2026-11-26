@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ChevronsUpDown, LogOut, Settings2, UserRound } from '../../../shared/icons'
-import { SAvatar, SBadge, SPopover } from '@sirius-ui/vue'
+import { SAvatar, SBadge, SPopover } from '@macmotp/sirius-ui-vue'
 import { demoUser, isPlainLinkClick } from '../data/demo'
 import type { DemoPage } from '../data/demo'
 withDefaults(defineProps<{ user?: typeof demoUser }>(), { user: () => demoUser })

@@ -1,6 +1,6 @@
 {
-  "name": "@sirius-ui/theme",
-  "version": "0.1.0-alpha.1",
+  "name": "@macmotp/sirius-ui-theme",
+  "version": "0.1.0-alpha.3",
   "license": "MIT",
   "type": "module",
   "files": [

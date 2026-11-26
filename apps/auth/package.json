@@ -1,5 +1,5 @@
 {
-  "name": "@sirius-ui/auth-demo",
+  "name": "@macmotp/sirius-ui-auth-demo",
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
@@ -11,9 +11,9 @@
     "typecheck": "vue-tsc --noEmit --project tsconfig.json"
   },
   "dependencies": {
-    "@sirius-ui/auth": "0.1.0-alpha.1",
-    "@sirius-ui/vue": "0.1.0-alpha.1",
-    "@sirius-ui/theme": "0.1.0-alpha.1",
+    "@macmotp/sirius-ui-auth": "0.1.0-alpha.3",
+    "@macmotp/sirius-ui-vue": "0.1.0-alpha.3",
+    "@macmotp/sirius-ui-theme": "0.1.0-alpha.3",
     "vue": "^3.5.44"
   }
 }

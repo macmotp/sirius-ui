@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SAvatar, SButton } from '@sirius-ui/vue'
-import { SWebsiteHero, SWebsiteSection } from '@sirius-ui/website'
+import { SAvatar, SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero, SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioJournalArtwork from '../components/StudioJournalArtwork.vue'
 import StudioArticleGrid from '../components/StudioArticleGrid.vue'
 import StudioCodeBlock from '../components/StudioCodeBlock.vue'

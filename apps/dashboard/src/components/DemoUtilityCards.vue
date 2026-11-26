@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { nextTick, shallowRef } from 'vue'
-import { SUtilityCard } from '@sirius-ui/dashboard'
-import { SAvatar, SBadge, SDialog, SPopover } from '@sirius-ui/vue'
+import { SUtilityCard } from '@macmotp/sirius-ui-dashboard'
+import { SAvatar, SBadge, SDialog, SPopover } from '@macmotp/sirius-ui-vue'
 import { Ellipsis } from '../../../shared/icons'
 import { orderDate, orderMoney } from '../data/orders'
 

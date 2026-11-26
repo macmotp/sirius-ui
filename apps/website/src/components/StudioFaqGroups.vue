@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, useId } from 'vue'
-import { SAccordion } from '@sirius-ui/vue'
+import { SAccordion } from '@macmotp/sirius-ui-vue'
 import type { FaqGroup } from '../content'
 const props = withDefaults(defineProps<{ groups: readonly FaqGroup[]; headingLevel?: 3 | 4 | 5 }>(), { headingLevel: 3 })
 const id = useId()

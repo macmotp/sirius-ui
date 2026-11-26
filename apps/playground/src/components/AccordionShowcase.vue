@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SAccordion, SBadge, SCheckbox } from '@sirius-ui/vue'
+import { SAccordion, SBadge, SCheckbox } from '@macmotp/sirius-ui-vue'
 const open = ref(['theme'])
 const multiple = ref(false)
 const items = [

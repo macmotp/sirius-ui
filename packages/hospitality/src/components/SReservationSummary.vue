@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useId } from 'vue'
-import { SCard } from '@sirius-ui/vue'
+import { SCard } from '@macmotp/sirius-ui-vue'
 import type { SReservationSummaryProps } from '../hospitality.types'
 withDefaults(defineProps<SReservationSummaryProps>(), { title: 'Your stay', totalLabel: 'Total', headingLevel: 2 })
 defineSlots<{ actions?(): unknown; footer?(): unknown }>()

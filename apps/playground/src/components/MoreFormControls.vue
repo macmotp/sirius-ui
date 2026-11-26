@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { SField, SForm, SSelect, STextarea } from '@sirius-ui/vue'
-import type { SSelectOption, STextareaResize, STextareaSize } from '@sirius-ui/vue'
+import { SField, SForm, SSelect, STextarea } from '@macmotp/sirius-ui-vue'
+import type { SSelectOption, STextareaResize, STextareaSize } from '@macmotp/sirius-ui-vue'
 
 const size = ref<STextareaSize>('md')
 const rows = ref(3)

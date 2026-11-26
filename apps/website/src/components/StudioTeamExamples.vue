@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioTeamCards from './StudioTeamCards.vue'
-import { SWebsiteSection, SWebsiteTeam } from '@sirius-ui/website'
+import { SWebsiteSection, SWebsiteTeam } from '@macmotp/sirius-ui-website'
 
 const members = [
   { id: 'alex', name: 'Alex Morgan', role: 'Creative direction' },

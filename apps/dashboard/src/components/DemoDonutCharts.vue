@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, reactive, shallowRef } from 'vue'
-import { SDonutChart } from '@sirius-ui/charts'
-import type { SDonutChartItem } from '@sirius-ui/charts'
-import { SCard, SGrid, SSelect } from '@sirius-ui/vue'
+import { SDonutChart } from '@macmotp/sirius-ui-charts'
+import type { SDonutChartItem } from '@macmotp/sirius-ui-charts'
+import { SCard, SGrid, SSelect } from '@macmotp/sirius-ui-vue'
 import { chartColors, chartColorOptions, salesMoney } from '../data/chartExamples'
 import type { ChartColor } from '../data/chartExamples'
 

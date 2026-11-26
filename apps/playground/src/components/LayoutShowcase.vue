@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { ArrowUpRight, Check } from '../../../shared/icons'
-import { SBadge, SButton, SCard, SCheckbox, SGrid, SSelect } from '@sirius-ui/vue'
-import type { SCardCorner, SGridColumns } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SCheckbox, SGrid, SSelect } from '@macmotp/sirius-ui-vue'
+import type { SCardCorner, SGridColumns } from '@macmotp/sirius-ui-vue'
 
 const columns = ref<SGridColumns>(3)
 const corners: SCardCorner[] = ['top-left', 'top-right', 'bottom-left', 'bottom-right']

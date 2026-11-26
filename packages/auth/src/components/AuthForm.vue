@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SAlert, SButton, SForm } from '@sirius-ui/vue'
+import { SAlert, SButton, SForm } from '@macmotp/sirius-ui-vue'
 import type { SAuthFormProps } from '../auth.types'
 
 const props = defineProps<SAuthFormProps & { submitDisabled?: boolean }>()

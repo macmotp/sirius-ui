@@ -1,10 +1,10 @@
-# @sirius-ui/charts
+# @macmotp/sirius-ui-charts
 
-Release preparation targets `0.1.0-alpha.1`. After publication, install with `yarn add @sirius-ui/charts@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
+Release preparation targets `0.1.0-alpha.3`. After publication, install with `yarn add @macmotp/sirius-ui-charts@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
 
-For agents using an installed package, start at `node_modules/@sirius-ui/charts/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
+For agents using an installed package, start at `node_modules/@macmotp/sirius-ui-charts/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
 
-Optional, lightweight Vue charts for SiriusUI: line, bar and donut charts with SVG rendering and plain token-based CSS. These cover trends, category comparisons and part-to-whole composition. There is no chart engine, icon library, Tailwind requirement, API client or dependency on @sirius-ui/vue. Vue is external; @sirius-ui/theme supplies runtime tokens. This package is prepared for an initial alpha release.
+Optional, lightweight Vue charts for SiriusUI: line, bar and donut charts with SVG rendering and plain token-based CSS. These cover trends, category comparisons and part-to-whole composition. There is no chart engine, icon library, Tailwind requirement, API client or dependency on @macmotp/sirius-ui-vue. Vue is external; @macmotp/sirius-ui-theme supplies runtime tokens. This package is prepared for an initial alpha release.
 
 - [SSparkline API](#ssparkline): a compact trend line for summary cards.
 - [SLineChart API](#slinechart-contract): ordered trends, straight/rounded lines and per-series patterns.
@@ -21,13 +21,13 @@ Optional, lightweight Vue charts for SiriusUI: line, bar and donut charts with S
 
 ```ts
 // Application entry: compiled tokens and scoped chart styles, no Preflight.
-import '@sirius-ui/charts/style.css'
+import '@macmotp/sirius-ui-charts/style.css'
 ```
 
 ```vue
 <script setup lang="ts">
-import { SLineChart } from '@sirius-ui/charts'
-import type { SLineChartPoint } from '@sirius-ui/charts'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import type { SLineChartPoint } from '@macmotp/sirius-ui-charts'
 
 const sales: readonly SLineChartPoint[] = [
   { label: 'Mon', value: 420 },
@@ -53,7 +53,7 @@ const compact = new Intl.NumberFormat('en-SG', { notation: 'compact', maximumFra
 
 ## SLineChart contract
 
-All exports come from `@sirius-ui/charts`: `SLineChart`, `SLineChartProps`, `SLineChartPoint`, `SLineChartSeries`, and `SLineChartPattern`. The component requires `title` and either `data` or `series` for a nonempty chart. Neither array is mutated. In Vue templates use kebab-case (`x-labels`, `include-zero`, `value-formatter`); TypeScript uses the camelCase names below.
+All exports come from `@macmotp/sirius-ui-charts`: `SLineChart`, `SLineChartProps`, `SLineChartPoint`, `SLineChartSeries`, and `SLineChartPattern`. The component requires `title` and either `data` or `series` for a nonempty chart. Neither array is mutated. In Vue templates use kebab-case (`x-labels`, `include-zero`, `value-formatter`); TypeScript uses the camelCase names below.
 
 | Prop | Type | Default | Behavior |
 | --- | --- | --- | --- |
@@ -123,8 +123,8 @@ Use series instead of data/seriesLabel. Each series has a stable unique id, a hu
 
 ```vue
 <script setup lang="ts">
-import { SLineChart } from '@sirius-ui/charts'
-import type { SLineChartSeries } from '@sirius-ui/charts'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import type { SLineChartSeries } from '@macmotp/sirius-ui-charts'
 
 const channels: readonly SLineChartSeries[] = [
   { id: 'online', label: 'Online', color: 'var(--sirius-primary-content)', pattern: 'solid', data: [{ label: 'Mon', value: 40 }, { label: 'Tue', value: 60 }, { label: 'Wed', value: 50 }] },
@@ -173,7 +173,7 @@ Use SSparkline for a compact trend inside a metric card or another summary. It d
 <SSparkline :data="[16, 21, 19, 27, 24, 33, 37]" label="Net sales generally rose over the past week" />
 ```
 
-Import `SSparkline` and `SSparklineProps` from `@sirius-ui/charts` and import the package stylesheet once in the app.
+Import `SSparkline` and `SSparklineProps` from `@macmotp/sirius-ui-charts` and import the package stylesheet once in the app.
 
 | Prop | Default | Behavior |
 | --- | --- | --- |

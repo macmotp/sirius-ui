@@ -1,18 +1,18 @@
-# @sirius-ui/auth
+# @macmotp/sirius-ui-auth
 
-Initial authentication templates for Vue 3.5, composed from Sirius primitives. Release preparation targets `0.1.0-alpha.1`. After publication, install with `yarn add @sirius-ui/auth@alpha`.
+Initial authentication templates for Vue 3.5, composed from Sirius primitives. Release preparation targets `0.1.0-alpha.3`. After publication, install with `yarn add @macmotp/sirius-ui-auth@alpha`.
 
-For installed agents, the catalog and package guides are bundled at `node_modules/@sirius-ui/auth/dist/docs/readme.md`.
+For installed agents, the catalog and package guides are bundled at `node_modules/@macmotp/sirius-ui-auth/dist/docs/readme.md`.
 
 ## Setup
 
-Import components from `@sirius-ui/auth` and load `@sirius-ui/vue/style.css` and `@sirius-ui/auth/style.css` once in your app entry. The compiled styles work without Tailwind. The app owns its font, reset, appearance, branding, routes, and authentication service.
+Import components from `@macmotp/sirius-ui-auth` and load `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-auth/style.css` once in your app entry. The compiled styles work without Tailwind. The app owns its font, reset, appearance, branding, routes, and authentication service.
 
 ```vue
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SAuthLayout, SLoginForm } from '@sirius-ui/auth'
-import type { SLoginValue } from '@sirius-ui/auth'
+import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
+import type { SLoginValue } from '@macmotp/sirius-ui-auth'
 
 defineProps<{
   processing?: boolean
@@ -123,4 +123,4 @@ For Inertia, pass its Link through `linkAs`. For Vue Router, supply an app adapt
 
 Run `npm run dev:auth` from the repo root, normally at http://127.0.0.1:5190. The separate `apps/auth` demo has seven screens, centered/split layouts, appearance and accent controls, and default/error/submitting/success previews. Local sample submissions complete after a short delay and clear credential fields. Password mismatch feedback is demonstrated on registration and reset.
 
-The package uses Vue and `@sirius-ui/vue` as external runtime imports and the shared theme. Root `npm run check` includes the library, demo, and behavior tests. The package builds declarations and agent documentation before packing, alongside the other Sirius libraries.
+The package uses Vue and `@macmotp/sirius-ui-vue` as external runtime imports and the shared theme. Root `npm run check` includes the library, demo, and behavior tests. The package builds declarations and agent documentation before packing, alongside the other Sirius libraries.

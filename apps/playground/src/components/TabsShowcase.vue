@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { Bell, ChartColumn, FileText, Settings } from '../../../shared/icons'
-import { SBadge, SButton, SCard, SCheckbox, SField, SInput, SSelect, STabs } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SCheckbox, SField, SInput, SSelect, STabs } from '@macmotp/sirius-ui-vue'
 
 const selected = ref('overview')
 const orientation = ref<'horizontal' | 'vertical'>('horizontal')

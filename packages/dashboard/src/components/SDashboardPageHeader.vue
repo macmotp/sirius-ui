@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SBreadcrumbs } from '@sirius-ui/vue'
+import { SBreadcrumbs } from '@macmotp/sirius-ui-vue'
 import type { SDashboardPageHeaderProps } from './SDashboardPageHeader.types'
 
 withDefaults(defineProps<SDashboardPageHeaderProps>(), { breadcrumbs: () => [], breadcrumbLabel: 'Breadcrumb', breadcrumbLinkAs: 'a' })

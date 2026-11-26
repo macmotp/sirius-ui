@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SWebsiteHero } from '@sirius-ui/website'
+import { SWebsiteHero } from '@macmotp/sirius-ui-website'
 import StudioEnquirySection from '../components/StudioEnquirySection.vue'
 </script>
 

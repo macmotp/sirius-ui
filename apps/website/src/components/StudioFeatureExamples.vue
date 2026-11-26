@@ -2,8 +2,8 @@
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioServices from './StudioServices.vue'
 import StudioProcessSteps from './StudioProcessSteps.vue'
-import { SIcon, type SIconName } from '@sirius-ui/vue'
-import { SWebsiteSection, SWebsiteFeatures, type SWebsiteFeature, type SWebsiteFeaturesProps } from '@sirius-ui/website'
+import { SIcon, type SIconName } from '@macmotp/sirius-ui-vue'
+import { SWebsiteSection, SWebsiteFeatures, type SWebsiteFeature, type SWebsiteFeaturesProps } from '@macmotp/sirius-ui-website'
 import StudioArtwork from './StudioArtwork.vue'
 import { projects } from '../data'
 

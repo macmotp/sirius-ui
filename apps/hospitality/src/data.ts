@@ -1,4 +1,4 @@
-import type { SAmenity, SStaySearchValue } from '@sirius-ui/hospitality'
+import type { SAmenity, SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
 
 export interface HouseRoom {
   id: string

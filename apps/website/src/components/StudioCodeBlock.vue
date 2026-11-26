@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SCopyButton } from '@sirius-ui/vue'
+import { SCopyButton } from '@macmotp/sirius-ui-vue'
 import type { StudioArticleCode } from '../content'
 defineProps<{ code: StudioArticleCode }>()
 </script>

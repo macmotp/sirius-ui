@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SWebsiteFooter } from '@sirius-ui/website'
+import { SWebsiteFooter } from '@macmotp/sirius-ui-website'
 import StudioBrand from './StudioBrand.vue'
 import { footerGroups } from '../data'
 withDefaults(defineProps<{ headingLevel?: 2 | 3 | 4 | 5 | 6 }>(), { headingLevel: 2 })

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SButton, SCheckbox, SDivider, SField, SInput } from '@sirius-ui/vue'
+import { SButton, SCheckbox, SDivider, SField, SInput } from '@macmotp/sirius-ui-vue'
 import AuthForm from './AuthForm.vue'
 import AuthPasswordField from './AuthPasswordField.vue'
 import type { SLoginFormProps, SLoginValue } from '../auth.types'

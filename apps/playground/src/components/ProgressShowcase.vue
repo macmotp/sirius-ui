@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SBadge, SButton, SCard, SProgress } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SProgress } from '@macmotp/sirius-ui-vue'
 
 const value = shallowRef(35)
 const message = shallowRef('Export demonstration ready.')

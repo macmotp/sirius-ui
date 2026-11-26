@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, watchEffect } from 'vue'
-import { SButton, SSelect, SSwitch } from '@sirius-ui/vue'
-import { SWebsiteLayout, SWebsiteHeader } from '@sirius-ui/website'
+import { SButton, SSelect, SSwitch } from '@macmotp/sirius-ui-vue'
+import { SWebsiteLayout, SWebsiteHeader } from '@macmotp/sirius-ui-website'
 import StudioBrand from './components/StudioBrand.vue'
 import StudioSiteFooter from './components/StudioSiteFooter.vue'
 import StudioHome from './pages/StudioHome.vue'

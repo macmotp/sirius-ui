@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioConversationCta from './StudioConversationCta.vue'
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteCta } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteCta } from '@macmotp/sirius-ui-website'
 
 const examples = [
   { id: 'simple', name: 'Left-aligned invitation', summary: 'A clear invitation with a headline and two actions.', title: 'Your next good idea deserves a place to start.', description: undefined, eyebrow: undefined },

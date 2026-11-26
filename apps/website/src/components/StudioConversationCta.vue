@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteCta } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteCta } from '@macmotp/sirius-ui-website'
 withDefaults(defineProps<{ headingLevel?: 2 | 3 | 4 }>(), { headingLevel: 2 })
 </script>
 

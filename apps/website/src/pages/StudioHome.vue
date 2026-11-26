@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteSection } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioHomeHero from '../components/StudioHomeHero.vue'
 import StudioConversationCta from '../components/StudioConversationCta.vue'
 import StudioProjectGrid from '../components/StudioProjectGrid.vue'

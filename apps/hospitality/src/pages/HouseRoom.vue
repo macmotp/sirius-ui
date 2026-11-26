@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SButton } from '@sirius-ui/vue'
-import { SAmenityList } from '@sirius-ui/hospitality'
-import type { SStaySearchValue } from '@sirius-ui/hospitality'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SAmenityList } from '@macmotp/sirius-ui-hospitality'
+import type { SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
 import HouseGallery from '../components/HouseGallery.vue'
 import HouseStaySummary from '../components/HouseStaySummary.vue'
 import type { HouseRoom } from '../data'

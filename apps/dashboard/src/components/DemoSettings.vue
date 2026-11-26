@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, useId, useTemplateRef } from 'vue'
-import { SAlert, SButton, SForm, STabs } from '@sirius-ui/vue'
+import { SAlert, SButton, SForm, STabs } from '@macmotp/sirius-ui-vue'
 import { Bell, Building2, Check, Settings2, UserRound } from '../../../shared/icons'
 import DemoAppearance from './DemoAppearance.vue'
 import DemoProfileSettings from './settings/DemoProfileSettings.vue'

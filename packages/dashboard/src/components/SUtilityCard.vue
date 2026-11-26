@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SCard } from '@sirius-ui/vue'
+import { SCard } from '@macmotp/sirius-ui-vue'
 import type { SUtilityCardProps, SUtilityCardRow } from './SUtilityCard.types'
 
 defineProps<SUtilityCardProps>()

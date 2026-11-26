@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteCta, SWebsiteHero, SWebsiteSection } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteCta, SWebsiteHero, SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioProjectGrid from '../components/StudioProjectGrid.vue'
 import { projects } from '../data'
 const categories = ['All work', 'Brand', 'Digital', 'Editorial'] as const

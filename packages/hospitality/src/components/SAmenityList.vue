@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SIcon } from '@sirius-ui/vue'
+import { SIcon } from '@macmotp/sirius-ui-vue'
 import type { SAmenity, SAmenityListProps } from '../hospitality.types'
 withDefaults(defineProps<SAmenityListProps>(), { columns: 1 })
 defineSlots<{ icon?(props: { amenity: SAmenity }): unknown }>()

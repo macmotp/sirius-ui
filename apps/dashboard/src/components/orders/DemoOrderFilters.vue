@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SButton, SDateRange, SField, SForm, SInput, SSelect } from '@sirius-ui/vue'
-import type { SDateRangePreset } from '@sirius-ui/vue'
+import { SButton, SDateRange, SField, SForm, SInput, SSelect } from '@macmotp/sirius-ui-vue'
+import type { SDateRangePreset } from '@macmotp/sirius-ui-vue'
 import { Search } from '../../../../shared/icons'
 import { filterError, statusOptions } from '../../data/orders'
 import type { OrderFilters } from '../../data/orders'

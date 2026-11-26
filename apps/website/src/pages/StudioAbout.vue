@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SButton, SGrid } from '@sirius-ui/vue'
-import { SWebsiteCta, SWebsiteHero, SWebsiteSection } from '@sirius-ui/website'
+import { SButton, SGrid } from '@macmotp/sirius-ui-vue'
+import { SWebsiteCta, SWebsiteHero, SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioServices from '../components/StudioServices.vue'
 import StudioTeamCards from '../components/StudioTeamCards.vue'
 const values = [

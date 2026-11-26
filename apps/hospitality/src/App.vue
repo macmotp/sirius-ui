@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, watchEffect } from 'vue'
-import { SButton, SSelect, SSwitch } from '@sirius-ui/vue'
-import { SWebsiteFooter, SWebsiteHeader, SWebsiteLayout } from '@sirius-ui/website'
-import type { SStaySearchValue } from '@sirius-ui/hospitality'
+import { SButton, SSelect, SSwitch } from '@macmotp/sirius-ui-vue'
+import { SWebsiteFooter, SWebsiteHeader, SWebsiteLayout } from '@macmotp/sirius-ui-website'
+import type { SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
 import HouseBrand from './components/HouseBrand.vue'
 import HouseHome from './pages/HouseHome.vue'
 import HouseRooms from './pages/HouseRooms.vue'

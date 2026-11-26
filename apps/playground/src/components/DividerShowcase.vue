@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SBadge, SCard, SDivider } from '@sirius-ui/vue'
+import { SBadge, SCard, SDivider } from '@macmotp/sirius-ui-vue'
 </script>
 
 <template>

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioHomeHero from './StudioHomeHero.vue'
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteHero } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero } from '@macmotp/sirius-ui-website'
 import StudioArtwork from './StudioArtwork.vue'
 import StudioMobilePreview from './StudioMobilePreview.vue'
 import StudioImageTiles from './StudioImageTiles.vue'

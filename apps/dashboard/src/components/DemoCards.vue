@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SSparkline } from '@sirius-ui/charts'
-import { SMetricCard, SUserCard } from '@sirius-ui/dashboard'
-import type { SMetricCardProps } from '@sirius-ui/dashboard'
-import { SBadge, SButton, SCard, SGrid, SProgress, SSwitch } from '@sirius-ui/vue'
+import { SSparkline } from '@macmotp/sirius-ui-charts'
+import { SMetricCard, SUserCard } from '@macmotp/sirius-ui-dashboard'
+import type { SMetricCardProps } from '@macmotp/sirius-ui-dashboard'
+import { SBadge, SButton, SCard, SGrid, SProgress, SSwitch } from '@macmotp/sirius-ui-vue'
 import { Activity, Check, Cloud, Mail, Package, Phone } from '../../../shared/icons'
 import { salesMoney } from '../data/chartExamples'
 import DemoUtilityCards from './DemoUtilityCards.vue'

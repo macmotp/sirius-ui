@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SButton, SGrid } from '@sirius-ui/vue'
-import { SAmenityList, SRoomCard } from '@sirius-ui/hospitality'
+import { SButton, SGrid } from '@macmotp/sirius-ui-vue'
+import { SAmenityList, SRoomCard } from '@macmotp/sirius-ui-hospitality'
 import type { HouseRoom } from '../data'
 import { money } from '../stay'
 defineProps<{ rooms: readonly HouseRoom[] }>()

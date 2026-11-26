@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SAvatar, SBadge, SButton, SCard, SCheckbox, SGrid, SSkeleton } from '@sirius-ui/vue'
+import { SAvatar, SBadge, SButton, SCard, SCheckbox, SGrid, SSkeleton } from '@macmotp/sirius-ui-vue'
 
 const loading = shallowRef(true)
 const animated = shallowRef(true)

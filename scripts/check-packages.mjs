@@ -23,12 +23,13 @@ function exportTargets(value) {
 for (const name of packages) {
   const location = join(root, 'packages', name)
   const manifest = JSON.parse(await readFile(join(location, 'package.json'), 'utf8'))
+  assert.equal(manifest.name, `@macmotp/sirius-ui-${name}`)
   assert.equal(manifest.private, undefined)
   assert.equal(manifest.publishConfig.access, 'public')
   assert.equal(manifest.publishConfig.tag, 'alpha')
   assert.equal(await readFile(join(location, 'LICENSE'), 'utf8'), license)
   for (const [dependency, version] of Object.entries(manifest.dependencies ?? {})) {
-    if (dependency.startsWith('@sirius-ui/')) assert.equal(version, manifest.version)
+    if (dependency.startsWith('@macmotp/sirius-ui-')) assert.equal(version, manifest.version)
   }
   const result = JSON.parse(execFileSync('npm', [
     'pack', '--ignore-scripts', '--json', '--pack-destination', directory, '--cache', join(directory, 'npm-cache'),
@@ -53,27 +54,27 @@ for (const name of ['vue', '@vue/server-renderer', 'typescript', 'vue-tsc', 'vit
 await writeFile(join(directory, 'package.json'), JSON.stringify({
   name: 'sirius-package-consumer', private: true, type: 'module', dependencies,
   // Resolve unpublished internal versions to the actual archives under test.
-  resolutions: Object.fromEntries(Object.entries(dependencies).filter(([name]) => name.startsWith('@sirius-ui/'))),
+  resolutions: Object.fromEntries(Object.entries(dependencies).filter(([name]) => name.startsWith('@macmotp/sirius-ui-'))),
 }, null, 2))
 run('yarn', ['install', '--non-interactive', '--ignore-scripts', '--no-progress', ...(offline ? ['--offline'] : [])])
 await mkdir(join(directory, 'src'))
 await writeFile(join(directory, 'index.html'), '<div id="app"></div><script type="module" src="/src/main.ts"></script>')
 await writeFile(join(directory, 'src/main.ts'), `import { createApp } from 'vue'
-import '@sirius-ui/vue/style.css'
-import '@sirius-ui/dashboard/style.css'
-import '@sirius-ui/charts/style.css'
-import '@sirius-ui/auth/style.css'
+import '@macmotp/sirius-ui-vue/style.css'
+import '@macmotp/sirius-ui-dashboard/style.css'
+import '@macmotp/sirius-ui-charts/style.css'
+import '@macmotp/sirius-ui-auth/style.css'
 import App from './App.vue'
 createApp(App).mount('#app')
 `)
 await writeFile(join(directory, 'src/App.vue'), `<script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SButton, SCard, SField, SInput, STable, SPagination } from '@sirius-ui/vue'
-import type { STableColumn, SPaginationData } from '@sirius-ui/vue'
-import { SDashboardLayout, SMetricCard } from '@sirius-ui/dashboard'
-import { SLineChart } from '@sirius-ui/charts'
-import { SAuthLayout, SLoginForm } from '@sirius-ui/auth'
-import type { SLoginValue } from '@sirius-ui/auth'
+import { SButton, SCard, SField, SInput, STable, SPagination } from '@macmotp/sirius-ui-vue'
+import type { STableColumn, SPaginationData } from '@macmotp/sirius-ui-vue'
+import { SDashboardLayout, SMetricCard } from '@macmotp/sirius-ui-dashboard'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
+import type { SLoginValue } from '@macmotp/sirius-ui-auth'
 const showAuth = shallowRef(true)
 const credentials = shallowRef<SLoginValue>({ email: '', password: '', remember: false })
 const title = shallowRef('')
@@ -112,10 +113,10 @@ run(join(directory, 'node_modules/.bin/vite'), ['build'])
 await writeFile(join(directory, 'render.mjs'), `import assert from 'node:assert/strict'
 import { h } from 'vue'
 import { renderToString } from '@vue/server-renderer'
-import { SButton } from '@sirius-ui/vue'
-import { SMetricCard } from '@sirius-ui/dashboard'
-import { SLineChart } from '@sirius-ui/charts'
-import { SAuthLayout, SLoginForm } from '@sirius-ui/auth'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SMetricCard } from '@macmotp/sirius-ui-dashboard'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
 assert.match(await renderToString(h(SButton, {}, () => 'Ready')), /Ready/)
 assert.match(await renderToString(h(SMetricCard, { label: 'Orders', value: '1' })), /Orders/)
 assert.match(await renderToString(h(SLineChart, { title: 'Orders over time', data: [{ label: 'Mon', value: 1 }] })), /Orders over time/)
@@ -139,5 +140,5 @@ async function checkDocs(directory) {
     }
   }
 }
-for (const name of packages) await checkDocs(join(directory, 'node_modules/@sirius-ui', name, 'dist/docs'))
+for (const name of packages) await checkDocs(join(directory, 'node_modules/@macmotp', `sirius-ui-${name}`, 'dist/docs'))
 console.log(`Packed consumer passed type checks, production build, SSR, and documentation links. Archives and consumer are in ${directory}`)

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SAvatar, SIcon } from '@sirius-ui/vue'
+import { SAvatar, SIcon } from '@macmotp/sirius-ui-vue'
 import type { SPeopleListProps } from './SPeopleList.types'
 
 withDefaults(defineProps<SPeopleListProps>(), {

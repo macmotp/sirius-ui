@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { SAccordion, SButton, STable } from '@sirius-ui/vue'
-import type { STableColumn } from '@sirius-ui/vue'
-import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@sirius-ui/website'
+import { SAccordion, SButton, STable } from '@macmotp/sirius-ui-vue'
+import type { STableColumn } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@macmotp/sirius-ui-website'
 import { faqGroups } from '../content'
 import StudioPricingPlans from '../components/StudioPricingPlans.vue'
 const comparison = [

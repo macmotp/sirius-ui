@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useId } from 'vue'
-import { SAvatar } from '@sirius-ui/vue'
+import { SAvatar } from '@macmotp/sirius-ui-vue'
 import type { SWebsiteTestimonial, SWebsiteTestimonialsProps } from '../website.types'
 
 withDefaults(defineProps<SWebsiteTestimonialsProps>(), { variant: 'simple', headingLevel: 2 })

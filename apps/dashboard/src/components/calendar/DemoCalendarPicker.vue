@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, shallowRef, watch } from 'vue'
-import { SButton, SIcon } from '@sirius-ui/vue'
+import { SButton, SIcon } from '@macmotp/sirius-ui-vue'
 import { calendarDateFormat, calendarMonthFormat, calendarWeekdays, dateKey, monthStart, monthWeeks, moveDate } from '../../data/calendar'
 
 const props = defineProps<{ selected: Date; today: string }>()

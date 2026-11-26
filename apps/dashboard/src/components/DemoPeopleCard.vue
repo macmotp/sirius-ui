@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SPeopleList } from '@sirius-ui/dashboard'
-import type { SPeopleListItem } from '@sirius-ui/dashboard'
+import { SPeopleList } from '@macmotp/sirius-ui-dashboard'
+import type { SPeopleListItem } from '@macmotp/sirius-ui-dashboard'
 import type { demoUser } from '../data/demo'
 
 const props = defineProps<{ account: typeof demoUser }>()

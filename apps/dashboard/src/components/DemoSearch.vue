@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef, useId, watch } from 'vue'
 import { ArrowUpRight, Search } from '../../../shared/icons'
-import { SDialog, SInput } from '@sirius-ui/vue'
+import { SDialog, SInput } from '@macmotp/sirius-ui-vue'
 import { isPlainLinkClick } from '../data/demo'
 import type { DemoDestination } from '../data/demo'
 const emit = defineEmits<{ navigate: [page: DemoDestination] }>()

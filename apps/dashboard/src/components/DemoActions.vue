@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Ellipsis, Download, Plus, UserPlus } from '../../../shared/icons'
-import { SPopover } from '@sirius-ui/vue'
+import { SPopover } from '@macmotp/sirius-ui-vue'
 const emit = defineEmits<{ notice: [message: string] }>()
 const actions = [
   { label: 'Create a task', icon: Plus, message: 'Example task created. No business data was changed.' },

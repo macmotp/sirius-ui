@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, useTemplateRef } from 'vue'
-import { SButton } from '@sirius-ui/vue'
+import { SButton } from '@macmotp/sirius-ui-vue'
 import DemoCalendarEvents from './DemoCalendarEvents.vue'
 import type { CalendarDay, CalendarEvent } from '../../data/calendar'
 

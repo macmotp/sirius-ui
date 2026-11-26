@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioArticleGrid from './StudioArticleGrid.vue'
-import { SWebsiteSection, SWebsiteBlog } from '@sirius-ui/website'
+import { SWebsiteSection, SWebsiteBlog } from '@macmotp/sirius-ui-website'
 import StudioJournalArtwork from './StudioJournalArtwork.vue'
 import { articles, articleDate } from '../content'
 

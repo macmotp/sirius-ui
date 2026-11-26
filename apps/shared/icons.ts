@@ -1,5 +1,5 @@
 // Demo-owned adapters: neither icon library is a dependency of Sirius core.
-import { createSiriusIcon } from '@sirius-ui/vue'
+import { createSiriusIcon } from '@macmotp/sirius-ui-vue'
 export const Activity = createSiriusIcon('appActivity')
 export const Archive = createSiriusIcon('appArchive')
 export const ArrowUpRight = createSiriusIcon('appArrowUpRight')

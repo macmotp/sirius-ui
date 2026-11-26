@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, reactive, shallowRef } from 'vue'
-import { SLineChart } from '@sirius-ui/charts'
-import type { SLineChartPattern, SLineChartSeries } from '@sirius-ui/charts'
-import { SCard, SSelect } from '@sirius-ui/vue'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import type { SLineChartPattern, SLineChartSeries } from '@macmotp/sirius-ui-charts'
+import { SCard, SSelect } from '@macmotp/sirius-ui-vue'
 import { chartColors as colors, chartColorOptions as colorOptions, weeklySales } from '../data/chartExamples'
 import type { ChartColor } from '../data/chartExamples'
 

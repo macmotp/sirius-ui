@@ -8,9 +8,9 @@ export default defineConfig({
   resolve: {
     alias: [
       // Resolve workspace sources for live updates without rebuilding packages.
-      { find: '@sirius-ui/theme/tailwind.css', replacement: fileURLToPath(new URL('../../packages/theme/src/tailwind.css', import.meta.url)) },
-      { find: '@sirius-ui/theme', replacement: fileURLToPath(new URL('../../packages/theme/src/index.css', import.meta.url)) },
-      { find: '@sirius-ui/vue', replacement: fileURLToPath(new URL('../../packages/vue/src/index.ts', import.meta.url)) },
+      { find: '@macmotp/sirius-ui-theme/tailwind.css', replacement: fileURLToPath(new URL('../../packages/theme/src/tailwind.css', import.meta.url)) },
+      { find: '@macmotp/sirius-ui-theme', replacement: fileURLToPath(new URL('../../packages/theme/src/index.css', import.meta.url)) },
+      { find: '@macmotp/sirius-ui-vue', replacement: fileURLToPath(new URL('../../packages/vue/src/index.ts', import.meta.url)) },
     ],
     dedupe: ['vue'],
   },

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SButton, SGrid } from '@sirius-ui/vue'
-import { SPricingCard } from '@sirius-ui/website'
+import { SButton, SGrid } from '@macmotp/sirius-ui-vue'
+import { SPricingCard } from '@macmotp/sirius-ui-website'
 withDefaults(defineProps<{ headingLevel?: 3 | 4 | 5 | 6 }>(), { headingLevel: 3 })
 const yearly = shallowRef(false)
 const money = new Intl.NumberFormat('en-SG', { style: 'currency', currency: 'SGD', maximumFractionDigits: 0 })

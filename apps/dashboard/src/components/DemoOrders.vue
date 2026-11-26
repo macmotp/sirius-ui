@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, shallowRef, useId, useTemplateRef } from 'vue'
-import { SAlert, SBadge, SButton, SDialog, SDrawer, SDropdown, SPagination, SSelect } from '@sirius-ui/vue'
-import type { SDropdownItem } from '@sirius-ui/vue'
+import { SAlert, SBadge, SButton, SDialog, SDrawer, SDropdown, SPagination, SSelect } from '@macmotp/sirius-ui-vue'
+import type { SDropdownItem } from '@macmotp/sirius-ui-vue'
 import { Check, Download, Package, Settings2 } from '../../../shared/icons'
 import { useDemoOrders } from '../composables/useDemoOrders'
 import { useOrderSelection } from '../composables/useOrderSelection'

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Check, CircleAlert, Clock, Sparkles } from '../../../shared/icons'
-import { SBadge, SCard, SGrid } from '@sirius-ui/vue'
-import type { SBadgeColor, SBadgeVariant } from '@sirius-ui/vue'
+import { SBadge, SCard, SGrid } from '@macmotp/sirius-ui-vue'
+import type { SBadgeColor, SBadgeVariant } from '@macmotp/sirius-ui-vue'
 
 const colors: SBadgeColor[] = ['primary', 'success', 'warning', 'danger']
 const variants: SBadgeVariant[] = ['soft', 'solid', 'outline']

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { nextTick, reactive, shallowRef, useTemplateRef } from 'vue'
-import { SButton, SField, SForm, SInput, STextarea } from '@sirius-ui/vue'
+import { SButton, SField, SForm, SInput, STextarea } from '@macmotp/sirius-ui-vue'
 
 const root = useTemplateRef<HTMLElement>('root')
 const draft = reactive({ firstName: '', lastName: '', email: '', phone: '', message: '' })

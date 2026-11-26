@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, shallowRef, useId, watch } from 'vue'
-import { SButton, SDrawer, SIcon } from '@sirius-ui/vue'
+import { SButton, SDrawer, SIcon } from '@macmotp/sirius-ui-vue'
 import WebsiteLinks from './WebsiteLinks.vue'
 import type { SWebsiteHeaderProps, SWebsiteNavItem } from '../website.types'
 

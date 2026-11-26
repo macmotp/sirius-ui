@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
 import { Settings2 } from '../../../shared/icons'
-import { SButton, SCard, SPopover, SSwitch } from '@sirius-ui/vue'
+import { SButton, SCard, SPopover, SSwitch } from '@macmotp/sirius-ui-vue'
 
 const open = shallowRef(false)
 const email = shallowRef(true)

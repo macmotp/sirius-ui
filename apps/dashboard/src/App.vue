@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { provideDemoIcons } from '../../shared/iconSets'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useId, watchEffect } from 'vue'
-import { SDashboardLayout } from '@sirius-ui/dashboard'
-import { SAvatar, SBadge, SCard, SToaster, useToasts } from '@sirius-ui/vue'
+import { SDashboardLayout } from '@macmotp/sirius-ui-dashboard'
+import { SAvatar, SBadge, SCard, SToaster, useToasts } from '@macmotp/sirius-ui-vue'
 import DemoNavigation from './components/DemoNavigation.vue'
 import DemoSettings from './components/DemoSettings.vue'
 import { useDemoSettings } from './composables/useDemoSettings'

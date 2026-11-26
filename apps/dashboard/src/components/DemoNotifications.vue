@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef, useId } from 'vue'
 import { Bell } from '../../../shared/icons'
-import { SBadge, SButton, SDrawer } from '@sirius-ui/vue'
+import { SBadge, SButton, SDrawer } from '@macmotp/sirius-ui-vue'
 import { isPlainLinkClick } from '../data/demo'
 import type { DemoDestination } from '../data/demo'
 const emit = defineEmits<{ navigate: [page: DemoDestination] }>()

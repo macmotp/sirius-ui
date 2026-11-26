@@ -1,4 +1,4 @@
-import type { SPaginationLink, STableSort } from '@sirius-ui/vue'
+import type { SPaginationLink, STableSort } from '@macmotp/sirius-ui-vue'
 
 export interface DemoMember { id: number; name: string; email: string; team: string; status: string }
 // Only this demo service owns the complete dataset. Replace it with fetch in an app.

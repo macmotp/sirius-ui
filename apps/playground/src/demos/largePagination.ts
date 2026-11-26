@@ -1,4 +1,4 @@
-import type { SPaginationData, SPaginationLink } from '@sirius-ui/vue'
+import type { SPaginationData, SPaginationLink } from '@macmotp/sirius-ui-vue'
 
 // Demo server fixture: builds the link window a backend would return.
 // This is never used by SPagination itself or to slice any client-side records.

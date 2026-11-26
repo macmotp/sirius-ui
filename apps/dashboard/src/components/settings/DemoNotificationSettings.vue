@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SBadge, SCard, SSwitch } from '@sirius-ui/vue'
+import { SBadge, SCard, SSwitch } from '@macmotp/sirius-ui-vue'
 import { Bell, Mail } from '../../../../shared/icons'
 import type { NotificationSettings } from '../../composables/useDemoSettings'
 const notifications = defineModel<NotificationSettings>({ required: true })

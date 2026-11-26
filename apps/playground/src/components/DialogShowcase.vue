@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { nextTick, ref } from 'vue'
-import { SAlert, SBadge, SButton, SCard, SCheckbox, SDialog, SField, SForm, SGrid, SInput, SSelect, STextarea } from '@sirius-ui/vue'
-import type { SDialogDismissReason, SDialogSize } from '@sirius-ui/vue'
+import { SAlert, SBadge, SButton, SCard, SCheckbox, SDialog, SField, SForm, SGrid, SInput, SSelect, STextarea } from '@macmotp/sirius-ui-vue'
+import type { SDialogDismissReason, SDialogSize } from '@macmotp/sirius-ui-vue'
 
 const preview = ref(false)
 const size = ref<SDialogSize>('md')

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SAvatar } from '@sirius-ui/vue'
+import { SAvatar } from '@macmotp/sirius-ui-vue'
 import type { SArticleCardProps } from '../website.types'
 withDefaults(defineProps<SArticleCardProps>(), { imageAlt: '', linkAs: 'a', variant: 'default', headingLevel: 3 })
 defineSlots<{ media?(): unknown }>()

@@ -1,4 +1,4 @@
-import type { SBadgeColor } from '@sirius-ui/vue'
+import type { SBadgeColor } from '@macmotp/sirius-ui-vue'
 
 export type CalendarView = 'day' | 'week' | 'month'
 export interface CalendarEvent {

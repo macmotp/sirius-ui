@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SButton } from '@sirius-ui/vue'
+import { SButton } from '@macmotp/sirius-ui-vue'
 
 const interaction = shallowRef('Ready to try the theme.')
 const notifications = shallowRef(true)

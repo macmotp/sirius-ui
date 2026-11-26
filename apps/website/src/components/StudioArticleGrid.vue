@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SGrid } from '@sirius-ui/vue'
-import { SArticleCard } from '@sirius-ui/website'
+import { SGrid } from '@macmotp/sirius-ui-vue'
+import { SArticleCard } from '@macmotp/sirius-ui-website'
 import StudioJournalArtwork from './StudioJournalArtwork.vue'
 import { articleDate } from '../content'
 import type { StudioArticle } from '../content'

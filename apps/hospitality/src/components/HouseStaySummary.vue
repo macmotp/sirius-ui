@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SButton } from '@sirius-ui/vue'
-import { SReservationSummary } from '@sirius-ui/hospitality'
-import type { SStaySearchValue } from '@sirius-ui/hospitality'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SReservationSummary } from '@macmotp/sirius-ui-hospitality'
+import type { SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
 import type { HouseRoom } from '../data'
 import { estimateStay, guestLabel, stayDates } from '../stay'
 const props = defineProps<{ room: HouseRoom; stay: SStaySearchValue; enquiry?: boolean }>()

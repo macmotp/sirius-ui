@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
+import { SButton } from '@macmotp/sirius-ui-vue'
 import AuthForm from './AuthForm.vue'
 import type { SEmailVerificationProps } from '../auth.types'
 

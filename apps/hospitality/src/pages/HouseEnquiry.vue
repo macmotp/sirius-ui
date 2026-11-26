@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, shallowRef, useTemplateRef } from 'vue'
-import { SAlert, SButton, SField, SForm, SInput, STextarea } from '@sirius-ui/vue'
-import type { SStaySearchValue } from '@sirius-ui/hospitality'
+import { SAlert, SButton, SField, SForm, SInput, STextarea } from '@macmotp/sirius-ui-vue'
+import type { SStaySearchValue } from '@macmotp/sirius-ui-hospitality'
 import HouseStaySummary from '../components/HouseStaySummary.vue'
 import type { HouseRoom } from '../data'
 import type { EnquiryDraft } from '../enquiry.types'

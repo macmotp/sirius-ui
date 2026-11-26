@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SGrid } from '@sirius-ui/vue'
+import { SGrid } from '@macmotp/sirius-ui-vue'
 import { processSteps } from '../content'
 withDefaults(defineProps<{ headingLevel?: 3 | 4 | 5 | 6 }>(), { headingLevel: 3 })
 </script>

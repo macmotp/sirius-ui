@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SWebsiteSection } from '@sirius-ui/website'
+import { SWebsiteSection } from '@macmotp/sirius-ui-website'
 import StudioEnquiryForm from './StudioEnquiryForm.vue'
 withDefaults(defineProps<{ headingLevel?: 2 | 3 | 4; compact?: boolean }>(), { headingLevel: 2, compact: false })
 </script>

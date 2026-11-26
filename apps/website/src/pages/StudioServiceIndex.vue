@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
-import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@sirius-ui/website'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import { SWebsiteHero, SWebsiteSection, SWebsiteCta } from '@macmotp/sirius-ui-website'
 import StudioServices from '../components/StudioServices.vue'
 import StudioProcessSteps from '../components/StudioProcessSteps.vue'
 </script>

@@ -1,4 +1,4 @@
-import type { SImageGalleryItem } from '@sirius-ui/vue'
+import type { SImageGalleryItem } from '@macmotp/sirius-ui-vue'
 import { rooms } from './data'
 export const photoCategories = [
   { id: 'all', label: 'All photos' }, { id: 'rooms', label: 'Our rooms' }, { id: 'house', label: 'At the house' }, { id: 'outdoors', label: 'Outside, slowly' },

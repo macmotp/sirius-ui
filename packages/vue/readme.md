@@ -1,8 +1,8 @@
-# @sirius-ui/vue
+# @macmotp/sirius-ui-vue
 
-Release preparation targets `0.1.0-alpha.1`. After publication, install with `yarn add @sirius-ui/vue@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
+Release preparation targets `0.1.0-alpha.3`. After publication, install with `yarn add @macmotp/sirius-ui-vue@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
 
-For agents using an installed package, start at `node_modules/@sirius-ui/vue/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
+For agents using an installed package, start at `node_modules/@macmotp/sirius-ui-vue/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
 
 Reusable Vue 3 components and composables styled with the SiriusUI theme. `SButton`, `SForm`, `SField`, `SInput`, `STextarea`, `SSelect`, `SCheckbox`, `SRadio`, `SSwitch`, `SGrid`, `SCard`, `SBadge`, `SAlert`, `SDialog`, `STagsInput`, `SCombobox`, `SDropdown`, `STabs`, `STooltip`, `SAvatar`, `SSkeleton`, `SDivider`, `SEmptyState`, `SDrawer`, `SAccordion`, `SBreadcrumbs`, `STable`, `SPagination`, `SToast`, `SToaster`, `SProgress`, `SPopover`, `SFileUpload`, `SCopyButton`, and `SImageGallery` are implemented.
 
@@ -14,8 +14,8 @@ Consuming applications import components and their CSS:
 
 ```vue
 <script setup lang="ts">
-import { SButton } from '@sirius-ui/vue'
-import '@sirius-ui/vue/style.css'
+import { SButton } from '@macmotp/sirius-ui-vue'
+import '@macmotp/sirius-ui-vue/style.css'
 </script>
 
 <template>
@@ -23,7 +23,7 @@ import '@sirius-ui/vue/style.css'
 </template>
 ```
 
-The CSS export includes shared tokens and component utilities without a reset. Applications do not need Tailwind to use the compiled CSS. Applications own InterVariable font loading, palette selection, and appearance; see [the theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/packages/theme/readme.md).
+The CSS export includes shared tokens and component utilities without a reset. Applications do not need Tailwind to use the compiled CSS. Applications own InterVariable font loading, palette selection, and appearance; see [the theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/packages/theme/readme.md).
 
 The playground loads workspace sources and their CSS directly. The library build extracts the stylesheet into `dist/style.css`; consuming applications must import the CSS export explicitly. Vue remains a peer dependency and is excluded from the bundle.
 
@@ -80,7 +80,7 @@ Native attributes such as `id`, `name`, `value`, `form`, `aria-label`, and `aria
 ```vue
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3'
-import { SButton } from '@sirius-ui/vue'
+import { SButton } from '@macmotp/sirius-ui-vue'
 </script>
 
 <template>
@@ -127,8 +127,8 @@ Public types: `SButtonAs`, `SButtonProps`, `SButtonColor`, `SButtonVariant`, and
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SButton, SField, SForm, SInput } from '@sirius-ui/vue'
-import '@sirius-ui/vue/style.css'
+import { SButton, SField, SForm, SInput } from '@macmotp/sirius-ui-vue'
+import '@macmotp/sirius-ui-vue/style.css'
 
 const name = ref('')
 const email = ref('')
@@ -228,7 +228,7 @@ There is no native `currency` type. For a decimal amount, use `type="number" inp
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SField, SInput } from '@sirius-ui/vue'
+import { SField, SInput } from '@macmotp/sirius-ui-vue'
 
 const date = ref('2026-10-28')
 const time = ref('09:30')
@@ -285,7 +285,7 @@ Public types: `SSelectProps`, `SSelectSize`, `SSelectOption`.
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SField, SForm, SSelect, STextarea } from '@sirius-ui/vue'
+import { SField, SForm, SSelect, STextarea } from '@macmotp/sirius-ui-vue'
 
 const department = ref('')
 const notes = ref('')
@@ -308,7 +308,7 @@ const options = [
 </template>
 ```
 
-Both controls consume SField's `control` attributes; bind them to preserve label and hint/error associations. Invalid styling (including SField's `aria-invalid`) takes priority over valid styling. They share the fixed green-500 and red-500 rings, including on focus. Neither component initiates requests or validates values itself. Import `@sirius-ui/vue/style.css` once as described above.
+Both controls consume SField's `control` attributes; bind them to preserve label and hint/error associations. Invalid styling (including SField's `aria-invalid`) takes priority over valid styling. They share the fixed green-500 and red-500 rings, including on focus. Neither component initiates requests or validates values itself. Import `@macmotp/sirius-ui-vue/style.css` once as described above.
 
 ### SDateRange
 
@@ -317,8 +317,8 @@ Use this core form control for date-only filters, reporting periods, or a pair o
 ```vue
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SDateRange } from '@sirius-ui/vue'
-import type { SDateRangePreset, SDateRangeValue } from '@sirius-ui/vue'
+import { SDateRange } from '@macmotp/sirius-ui-vue'
+import type { SDateRangePreset, SDateRangeValue } from '@macmotp/sirius-ui-vue'
 
 const range = shallowRef<SDateRangeValue>({ from: '', to: '' })
 const presets: SDateRangePreset[] = [
@@ -361,7 +361,7 @@ Native choice inputs with theme-aware fills, visible keyboard focus, three sizes
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SCheckbox, SRadio, SSwitch } from '@sirius-ui/vue'
+import { SCheckbox, SRadio, SSwitch } from '@macmotp/sirius-ui-vue'
 
 const accepted = ref(false)
 const delivery = ref('standard')
@@ -445,7 +445,7 @@ npm run check
 
 The first command serves the playground with live updates. The second checks workspace types, builds the packages and playground, and runs theme and component tests.
 
-See [the contributor guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/CONTRIBUTING.md), [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/docs/architecture.md), and [theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/packages/theme/readme.md).
+See [the contributor guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/CONTRIBUTING.md), [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/docs/architecture.md), and [theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/packages/theme/readme.md).
 
 
 ## SGrid
@@ -491,7 +491,7 @@ A non-interactive inline label for statuses and counts. Props: `color` (`primary
 ```vue
 <script setup lang="ts">
 import { Check, Sparkles } from '@lucide/vue'
-import { SBadge } from '@sirius-ui/vue'
+import { SBadge } from '@macmotp/sirius-ui-vue'
 </script>
 
 <template>
@@ -511,7 +511,7 @@ Inline feedback using the four theme colors. `color` is `primary` (default), `su
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SAlert, SButton } from '@sirius-ui/vue'
+import { SAlert, SButton } from '@macmotp/sirius-ui-vue'
 const visible = ref(true)
 </script>
 
@@ -555,7 +555,7 @@ A native modal `<dialog>` opened with `showModal()`. The browser supplies the to
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { SButton, SDialog } from '@sirius-ui/vue'
+import { SButton, SDialog } from '@macmotp/sirius-ui-vue'
 const open = ref(false)
 </script>
 
@@ -645,7 +645,7 @@ An action menu with an SButton trigger, keyboard navigation, native links, and o
 ```vue
 <script setup lang="ts">
 import { Pencil, Archive } from '@lucide/vue'
-import { SDropdown } from '@sirius-ui/vue'
+import { SDropdown } from '@macmotp/sirius-ui-vue'
 const items = [
   { id: 'edit', label: 'Edit details', icon: Pencil },
   { id: 'browse', label: 'Browse projects', href: '/projects' },
@@ -681,7 +681,7 @@ Related local views with a string model, native tab buttons, and associated pane
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { STabs } from '@sirius-ui/vue'
+import { STabs } from '@macmotp/sirius-ui-vue'
 const selected = ref('overview')
 const items = [
   { value: 'overview', label: 'Overview' },
@@ -831,14 +831,14 @@ Items have a unique string `value`, `label`, optional `content` and `disabled`. 
 
 ## Internal Vue conventions
 
-Components use Vue 3.5 template refs and shallow refs for primitive local state. Dialog and drawer share an internal native-modal lifecycle composable; their public props, events, slots and styles are unchanged. Lifecycle regression tests cover independent instances, reopening during exit and pending-timer cleanup on unmount. See [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/docs/architecture.md) and the installed Vue workflow for implementation guidance.
+Components use Vue 3.5 template refs and shallow refs for primitive local state. Dialog and drawer share an internal native-modal lifecycle composable; their public props, events, slots and styles are unchanged. Lifecycle regression tests cover independent instances, reopening during exit and pending-timer cleanup on unmount. See [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/docs/architecture.md) and the installed Vue workflow for implementation guidance.
 
 ## SBreadcrumbs
 
 ```vue
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3'
-import { SBreadcrumbs } from '@sirius-ui/vue'
+import { SBreadcrumbs } from '@macmotp/sirius-ui-vue'
 const trail = [
   { value: 'home', label: 'Home', href: '/' },
   { value: 'users', label: 'Users', href: '/users', linkProps: { preserveScroll: true } },
@@ -861,8 +861,8 @@ These components are independent views of server-owned data. STable receives onl
 ```vue
 <script setup lang="ts">
 import { onBeforeUnmount, shallowRef } from 'vue'
-import { SPagination, STable } from '@sirius-ui/vue'
-import type { SPaginationData, STableColumn } from '@sirius-ui/vue'
+import { SPagination, STable } from '@macmotp/sirius-ui-vue'
+import type { SPaginationData, STableColumn } from '@macmotp/sirius-ui-vue'
 
 interface Member { id: number; name: string; email: string }
 type Response = SPaginationData & { data: Member[] }
@@ -944,8 +944,8 @@ Previous/next URL precedence: explicit top-level `prev_page_url` / `next_page_ur
 ```vue
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3'
-import { SPagination } from '@sirius-ui/vue'
-defineProps<{ members: import('@sirius-ui/vue').SPaginationData }>()
+import { SPagination } from '@macmotp/sirius-ui-vue'
+defineProps<{ members: import('@macmotp/sirius-ui-vue').SPaginationData }>()
 </script>
 <template>
   <SPagination :pagination="members" :link-as="Link" :link-props="{ preserveScroll: true, preserveState: true }" />
@@ -998,7 +998,7 @@ STable establishes a containing block inside its keyboard-scrollable region so p
 
 ```vue
 <script setup lang="ts">
-import { SButton, SToaster, useToasts } from '@sirius-ui/vue'
+import { SButton, SToaster, useToasts } from '@macmotp/sirius-ui-vue'
 
 // One collection per app/provider/feature scope; do not create a new one per consumer.
 const { items, notify, dismiss, clear } = useToasts()
@@ -1093,7 +1093,7 @@ A native file picker and drop area with removable selected files. `v-model` is a
 ```vue
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SFileUpload } from '@sirius-ui/vue'
+import { SFileUpload } from '@macmotp/sirius-ui-vue'
 const files = shallowRef<File[]>([])
 
 function formData() {
@@ -1132,7 +1132,7 @@ This frontend control can be used with a Laravel upload endpoint. Replacing a me
 
 ## Configurable icons
 
-The shared packages have no icon-library dependency. Use `createSiriusIcons` for app-wide mappings or `provideSiriusIcons` for reactive subtree overrides, with dependency-free control glyphs as fallbacks. Both playgrounds demonstrate Lucide and Heroicons; choose Icon set in the primitive header or dashboard Settings. See [icon configuration](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/docs/icons.md) for the complete semantic map, adapter examples, accessibility contract and installer guidance.
+The shared packages have no icon-library dependency. Use `createSiriusIcons` for app-wide mappings or `provideSiriusIcons` for reactive subtree overrides, with dependency-free control glyphs as fallbacks. Both playgrounds demonstrate Lucide and Heroicons; choose Icon set in the primitive header or dashboard Settings. See [icon configuration](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/docs/icons.md) for the complete semantic map, adapter examples, accessibility contract and installer guidance.
 
 ## SCopyButton
 
@@ -1140,7 +1140,7 @@ Copies a supplied string on user activation. It composes SButton and the configu
 
 ```vue
 <script setup lang="ts">
-import { SCopyButton } from '@sirius-ui/vue'
+import { SCopyButton } from '@macmotp/sirius-ui-vue'
 const code = 'const greeting = "Hello"\nconsole.log(greeting)\n'
 </script>
 
@@ -1172,7 +1172,7 @@ See the Actions playground for editable values, code copying, and a disabled exa
 
 ## SImageGallery
 
-A responsive thumbnail list with a larger photo viewer, composed from SDialog. Import from `@sirius-ui/vue`; no gallery dependency or icon set is required.
+A responsive thumbnail list with a larger photo viewer, composed from SDialog. Import from `@macmotp/sirius-ui-vue`; no gallery dependency or icon set is required.
 
 | API | Contract |
 | --- | --- |

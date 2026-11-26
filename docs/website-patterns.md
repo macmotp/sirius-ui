@@ -50,12 +50,12 @@ These outlines are adaptable. Use the user’s requested content, routes, brand 
 
 ## Minimal page composition
 
-The consuming app supplies real navigation destinations and any router adapter. This complete presentation component illustrates the layout/heading/slot wiring; replace its copy and routes with the project’s own values. Import `@sirius-ui/vue/style.css` and `@sirius-ui/website/style.css` once in the app entry, not in every page.
+The consuming app supplies real navigation destinations and any router adapter. This complete presentation component illustrates the layout/heading/slot wiring; replace its copy and routes with the project’s own values. Import `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-website/style.css` once in the app entry, not in every page.
 
 ```vue
 <script setup lang="ts">
-import { SButton, SIcon } from '@sirius-ui/vue'
-import { SWebsiteLayout, SWebsiteHeader, SWebsiteHero, SWebsiteFeatures, SWebsiteCta, SWebsiteFooter } from '@sirius-ui/website'
+import { SButton, SIcon } from '@macmotp/sirius-ui-vue'
+import { SWebsiteLayout, SWebsiteHeader, SWebsiteHero, SWebsiteFeatures, SWebsiteCta, SWebsiteFooter } from '@macmotp/sirius-ui-website'
 
 const navigation = [
   { id: 'features', label: 'Features', href: '/features' },
@@ -114,7 +114,7 @@ SWebsiteNewsletter emits a trimmed address and disables its controls when proces
 ```vue
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SWebsiteNewsletter } from '@sirius-ui/website'
+import { SWebsiteNewsletter } from '@macmotp/sirius-ui-website'
 
 const props = defineProps<{ subscribe: (email: string) => Promise<void> }>()
 const email = shallowRef('')

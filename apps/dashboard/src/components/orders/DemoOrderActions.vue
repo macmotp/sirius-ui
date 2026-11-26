@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { nextTick } from 'vue'
-import { SPopover } from '@sirius-ui/vue'
+import { SPopover } from '@macmotp/sirius-ui-vue'
 import { Check, Ellipsis, FileText } from '../../../../shared/icons'
 import type { Order } from '../../data/orders'
 const props = defineProps<{ order: Order; disabled: boolean }>()

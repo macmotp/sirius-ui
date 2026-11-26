@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SBadge, SButton, SCard, SField, SSwitch } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SField, SSwitch } from '@macmotp/sirius-ui-vue'
 import { Check, Package, Settings2, Users } from '../../../shared/icons'
 import DemoIconSelect from '../../../shared/DemoIconSelect.vue'
 import DemoPaletteSelect from './DemoPaletteSelect.vue'

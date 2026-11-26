@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SButton, SField, SInput } from '@sirius-ui/vue'
+import { SButton, SField, SInput } from '@macmotp/sirius-ui-vue'
 import AuthForm from './AuthForm.vue'
 import AuthPasswordField from './AuthPasswordField.vue'
 import type { SResetPasswordFormProps, SResetPasswordValue } from '../auth.types'

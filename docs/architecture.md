@@ -6,11 +6,11 @@ SiriusUI provides a shared foundation for multiple applications while allowing e
 
 | Workspace | Owns | Depends on |
 | --- | --- | --- |
-| `@sirius-ui/theme` | CSS palettes, semantic tokens, appearance definitions, optional Tailwind mapping | No runtime framework |
-| `@sirius-ui/vue` | Reusable components, composables, and typed public exports | Theme and Lucide; Vue as a peer dependency |
-| `@sirius-ui/dashboard` | Composed dashboard shells and mobile navigation frame | Vue primitives and theme; Vue as a peer dependency |
-| `@sirius-ui/dashboard-demo` | Example application navigation, pages, branding and preferences | Dashboard shell and primitives |
-| `@sirius-ui/playground` | Demonstrations, branding examples, appearance controls, local demo state | Theme and Vue workspaces |
+| `@macmotp/sirius-ui-theme` | CSS palettes, semantic tokens, appearance definitions, optional Tailwind mapping | No runtime framework |
+| `@macmotp/sirius-ui-vue` | Reusable components, composables, and typed public exports | Theme and Lucide; Vue as a peer dependency |
+| `@macmotp/sirius-ui-dashboard` | Composed dashboard shells and mobile navigation frame | Vue primitives and theme; Vue as a peer dependency |
+| `@macmotp/sirius-ui-dashboard-demo` | Example application navigation, pages, branding and preferences | Dashboard shell and primitives |
+| `@macmotp/sirius-ui-playground` | Demonstrations, branding examples, appearance controls, local demo state | Theme and Vue workspaces |
 
 The theme never imports Vue. Shared components do not own routing, authentication, API clients, or application state. Application-specific dashboard pages and ecommerce templates remain in consuming applications. Shared dashboard framing lives in the dashboard package; business data and routing remain app-owned.
 
@@ -25,7 +25,7 @@ The theme never imports Vue. Shared components do not own routing, authenticatio
 - The light canvas and navigation are white; dark canvas uses neutral 700. Card surfaces use selected neutral 200 at 10% in light mode and 600 at 80% in dark mode. Decorative lines/rings use neutral 400 at 15%; cards opt into a 1px inset ring. Native border-based controls can use `line-strong`; shared inputs use the separate control ring tokens.
 - Bright shade-400 fills are not alert text colors.
 - The general radius defaults to 2xl (1.5rem); the control radius defaults to full (9999px). Components opt in with `rounded` and `rounded-control`, without automatic element styling.
-- `@sirius-ui/theme` exposes plain CSS. `@sirius-ui/theme/tailwind.css` adds Tailwind CSS 4 mappings through `@theme inline`.
+- `@macmotp/sirius-ui-theme` exposes plain CSS. `@macmotp/sirius-ui-theme/tailwind.css` adds Tailwind CSS 4 mappings through `@theme inline`.
 - Theme defaults use low-specificity selectors in the `theme` cascade layer so applications can override them.
 - Light is the default. A `data-theme` attribute selects light or dark. Applications decide how to detect, store, and restore preferences.
 - Semantic colors support explicitly themed subtrees. Tailwind `dark:` follows the document appearance; it is not the mechanism for nested semantic colors.
@@ -43,7 +43,7 @@ Vue components request semantic icons through app-scoped mappings and use small 
 
 The repository uses workspaces with a root Yarn Classic lockfile. Root npm scripts orchestrate workspace commands. Install once at the root.
 
-The theme build copies its CSS entries into `dist`. Tailwind directives in the optional mapping are processed by the consuming application's Tailwind pipeline. The Vue library uses Vite library mode for ES modules and `vue-tsc` for declarations; Vue is excluded from its bundle. The library exports compiled component utilities and theme tokens through `@sirius-ui/vue/style.css`, with no Preflight. Components use static utility maps so every variant can be compiled without runtime class construction.
+The theme build copies its CSS entries into `dist`. Tailwind directives in the optional mapping are processed by the consuming application's Tailwind pipeline. The Vue library uses Vite library mode for ES modules and `vue-tsc` for declarations; Vue is excluded from its bundle. The library exports compiled component utilities and theme tokens through `@macmotp/sirius-ui-vue/style.css`, with no Preflight. Components use static utility maps so every variant can be compiled without runtime class construction.
 
 The playground aliases workspace imports to source for live updates and a single Vue instance. This validates source integration; the separate theme integration tests validate built CSS exports. `npm run check:packages` builds and packs the five libraries, installs their archives in an isolated consumer, and checks public imports, declarations, CSS, SSR, and bundled documentation links.
 
@@ -120,7 +120,7 @@ SDashboardLayout lives in packages/dashboard, which depends on primitives withou
 
 The brand/navigation/footer slots provide an explicit mobile context and close callback. Apps own links, active/permission state and slot content. Navigation may render in both desktop and mobile contexts during a drawer lifecycle; explicit IDs must be unique and business state remains app-owned. The separate apps/dashboard demo displays one fictional Acme business with the Sirius logo and local fixtures through that API. It contains no real-project branding or business switcher. New shell variants should arise from consuming-project requirements rather than adding every possible layout option to the first component.
 
-The root check builds packages in dependency order (theme, vue, dashboard) before consumer type checks, then builds both apps and runs package tests. This lets new workspaces resolve generated declaration exports on a clean checkout. Dashboard ESM keeps Vue and @sirius-ui/vue external, and exports compiled CSS without Preflight. The five libraries use aligned alpha versions and exact internal dependencies. The root and demos remain private. Each library builds before packing and includes the agent guides in dist/docs.
+The root check builds packages in dependency order (theme, vue, dashboard) before consumer type checks, then builds both apps and runs package tests. This lets new workspaces resolve generated declaration exports on a clean checkout. Dashboard ESM keeps Vue and @macmotp/sirius-ui-vue external, and exports compiled CSS without Preflight. The five libraries use aligned alpha versions and exact internal dependencies. The root and demos remain private. Each library builds before packing and includes the agent guides in dist/docs.
 
 
 SDashboardNav owns grouped link presentation, unique group labels, disabled adapter unmounting, current-link semantics and badge rendering. It renders inside the shell's existing nav landmark, owns no route state, and emits the original click event without preventing navigation. The Acme demo retains its own navigation data and hash-routing policy. SDashboardPageHeader composes a single page h1, optional metadata, SBreadcrumbs and wrapping actions; consuming pages own spacing and action effects. Both live in packages/dashboard and are used by the separate Acme demo. Planned settings, filtered-table, chat, timeline and chart pages will use these contracts; they are not bundled as speculative library components.
@@ -166,7 +166,7 @@ SDashboardLayout uses shared contentGutters and contentFrame class constants for
 
 ## Optional SVG charts package
 
-packages/charts is a fourth, optional library alongside theme, vue and dashboard. It owns SLineChart, SBarChart and SDonutChart and depends only on the framework-independent theme plus external Vue. Core primitives and dashboard shells must not import it. Build libraries before app type checks so its declaration export exists on clean installs. It emits scoped plain CSS/tokens without Tailwind/Preflight; consumers import @sirius-ui/charts/style.css once. No chart engine or icon dependency is introduced.
+packages/charts is a fourth, optional library alongside theme, vue and dashboard. It owns SLineChart, SBarChart and SDonutChart and depends only on the framework-independent theme plus external Vue. Core primitives and dashboard shells must not import it. Build libraries before app type checks so its declaration export exists on clean installs. It emits scoped plain CSS/tokens without Tailwind/Preflight; consumers import @macmotp/sirius-ui-charts/style.css once. No chart engine or icon dependency is introduced.
 
 SLineChart owns single/multiple-series SVG presentation and inspection. Pure chartData aligns series by categorical label and collects the shared numeric domain; no sorting or aggregation occurs. Pure lineLayout computes finite linear scales, gap-preserving segments, rounded ticks and width-dependent labels; useChartWidth owns observation/fallback listener lifetimes as the plot ref mounts/replaces. Component state contains only focus/inspection. Ordered categorical data, aggregation, periods, units, fetching and business summaries stay with the app. The floating inspection tooltip, hidden live status, one keyboard stop and native full-data disclosure complement the named SVG.
 
@@ -202,7 +202,7 @@ DemoCalendar owns the selected date and view. It uses UTC date-only values for a
 
 `packages/auth` composes the Vue primitives into an auth layout and seven controlled templates. `SAuthLayout` owns the single page heading, centered/split placement, and optional brand/aside/footer slots. Forms own field presentation and native control behavior. An internal AuthForm shares processing guards and feedback, while AuthPasswordField owns reveal state. Models emit replacement values and submit events carry snapshots. The two-factor template switches between code and recovery modes and emits only the active credential.
 
-`apps/auth` owns page navigation, demonstration submissions, transient credentials, preview states, and appearance. Authentication providers, routes, requests, reset tokens, session policy, and validation remain application/backend responsibilities. The auth library joins the other four packages in the aligned `0.1.0-alpha.1` release preparation. Its demo remains private. Existing release tags retain their original commits.
+`apps/auth` owns page navigation, demonstration submissions, transient credentials, preview states, and appearance. Authentication providers, routes, requests, reset tokens, session policy, and validation remain application/backend responsibilities. The auth library joins the other four packages in the aligned `0.1.0-alpha.3` release preparation. Its demo remains private. Existing release tags retain their original commits.
 
 ## Website templates
 

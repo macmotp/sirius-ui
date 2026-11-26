@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { SCard, SCopyButton, SField, SInput } from '@sirius-ui/vue'
+import { SCard, SCopyButton, SField, SInput } from '@macmotp/sirius-ui-vue'
 const text = shallowRef('studio@acme.example')
-const sample = 'yarn add @sirius-ui/vue@alpha'
+const sample = 'yarn add @macmotp/sirius-ui-vue@alpha'
 </script>
 
 <template>

@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue'
-import { STimeline } from '@sirius-ui/dashboard'
-import type { STimelineItem } from '@sirius-ui/dashboard'
-import { SAvatar, SBadge, SButton, SCard, SField, SForm, SGrid, SIcon, STextarea } from '@sirius-ui/vue'
-import type { SBadgeColor } from '@sirius-ui/vue'
+import { STimeline } from '@macmotp/sirius-ui-dashboard'
+import type { STimelineItem } from '@macmotp/sirius-ui-dashboard'
+import { SAvatar, SBadge, SButton, SCard, SField, SForm, SGrid, SIcon, STextarea } from '@macmotp/sirius-ui-vue'
+import type { SBadgeColor } from '@macmotp/sirius-ui-vue'
 import type { demoUser } from '../data/demo'
 
 const props = defineProps<{ account: typeof demoUser }>()

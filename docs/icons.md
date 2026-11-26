@@ -8,7 +8,7 @@ Install only the icon library the consuming application chooses. Use named impor
 
 ```ts
 import { createApp } from 'vue'
-import { createSiriusIcons } from '@sirius-ui/vue'
+import { createSiriusIcons } from '@macmotp/sirius-ui-vue'
 import { X, Check, ChevronDown, LoaderCircle } from '@lucide/vue'
 import App from './App.vue'
 
@@ -30,7 +30,7 @@ Heroicons exports bare render functions, whose default functional fallthrough fo
 import { defineComponent } from 'vue'
 import type { FunctionalComponent } from 'vue'
 import { XMarkIcon } from '@heroicons/vue/24/outline'
-import { createSiriusIcons } from '@sirius-ui/vue'
+import { createSiriusIcons } from '@macmotp/sirius-ui-vue'
 
 function heroicon(icon: FunctionalComponent) {
   return defineComponent({ render() {
@@ -76,7 +76,7 @@ Call `provideSiriusIcons(mapOrRefOrGetter)` during a parent component's setup. I
 ```vue
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SIcon, provideSiriusIcons } from '@sirius-ui/vue'
+import { SIcon, provideSiriusIcons } from '@macmotp/sirius-ui-vue'
 import { lucideIcons, heroiconsIcons } from './icons' // Your application mappings.
 
 const iconSet = shallowRef('lucide')

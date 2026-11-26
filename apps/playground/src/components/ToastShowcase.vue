@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { nextTick, shallowRef, useTemplateRef } from 'vue'
-import { SBadge, SButton, SCard, SSelect, SToast, SToaster, useToasts } from '@sirius-ui/vue'
-import type { SToasterProps } from '@sirius-ui/vue'
+import { SBadge, SButton, SCard, SSelect, SToast, SToaster, useToasts } from '@macmotp/sirius-ui-vue'
+import type { SToasterProps } from '@macmotp/sirius-ui-vue'
 
 const { items, notify, dismiss, clear } = useToasts()
 const position = shallowRef<NonNullable<SToasterProps['position']>>('bottom-right')

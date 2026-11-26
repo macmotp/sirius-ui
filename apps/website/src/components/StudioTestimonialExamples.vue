@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
-import { SWebsiteTestimonials } from '@sirius-ui/website'
+import { SWebsiteTestimonials } from '@macmotp/sirius-ui-website'
 
 const testimonials = [
   { id: 'maya', quote: 'They helped us find the thread that made our idea feel like us. Every conversation made the direction clearer, and every detail had a reason to be there.', name: 'Maya Chen', role: 'Co-founder', company: 'Fieldwork' },

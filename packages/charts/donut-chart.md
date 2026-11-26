@@ -6,13 +6,13 @@ Use SDonutChart for **parts of one whole**: sales share by channel, order-status
 
 ```ts
 // Application entry, once:
-import '@sirius-ui/charts/style.css'
+import '@macmotp/sirius-ui-charts/style.css'
 ```
 
 ```vue
 <script setup lang="ts">
-import { SDonutChart } from '@sirius-ui/charts'
-import type { SDonutChartItem, SDonutChartProps } from '@sirius-ui/charts'
+import { SDonutChart } from '@macmotp/sirius-ui-charts'
+import type { SDonutChartItem, SDonutChartProps } from '@macmotp/sirius-ui-charts'
 
 const channels: readonly SDonutChartItem[] = [
   { id: 'online', label: 'Online', value: 3120, color: 'var(--sirius-primary-content)' },

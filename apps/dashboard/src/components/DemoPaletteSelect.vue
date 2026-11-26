@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SCombobox } from '@sirius-ui/vue'
-import type { SComboboxOption } from '@sirius-ui/vue'
+import { SCombobox } from '@macmotp/sirius-ui-vue'
+import type { SComboboxOption } from '@macmotp/sirius-ui-vue'
 defineProps<{ options: SComboboxOption[]; kind: 'primary' | 'background' }>()
 const model = defineModel<string>({ required: true })
 </script>

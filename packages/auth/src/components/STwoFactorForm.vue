@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SButton, SField, SInput } from '@sirius-ui/vue'
+import { SButton, SField, SInput } from '@macmotp/sirius-ui-vue'
 import AuthForm from './AuthForm.vue'
 import type { STwoFactorFormProps, STwoFactorSubmission, STwoFactorValue } from '../auth.types'
 

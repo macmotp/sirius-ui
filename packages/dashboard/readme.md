@@ -1,10 +1,10 @@
-# @sirius-ui/dashboard
+# @macmotp/sirius-ui-dashboard
 
-Release preparation targets `0.1.0-alpha.1`. After publication, install with `yarn add @sirius-ui/dashboard@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
+Release preparation targets `0.1.0-alpha.3`. After publication, install with `yarn add @macmotp/sirius-ui-dashboard@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
 
-For agents using an installed package, start at `node_modules/@sirius-ui/dashboard/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
+For agents using an installed package, start at `node_modules/@macmotp/sirius-ui-dashboard/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
 
-Agent usage guide for Sirius dashboard composition: `SDashboardLayout`, `SDashboardNav`, `SDashboardPageHeader`, `SMetricCard`, and `SUserCard`. `SDashboardLayout` composes `@sirius-ui/vue` primitives and the shared theme. Use it for a desktop navigation rail, sticky header and page content, with a native modal SDrawer navigation panel below 64rem. The original shell was built from functional requirements without importing a purchased template.
+Agent usage guide for Sirius dashboard composition: `SDashboardLayout`, `SDashboardNav`, `SDashboardPageHeader`, `SMetricCard`, and `SUserCard`. `SDashboardLayout` composes `@macmotp/sirius-ui-vue` primitives and the shared theme. Use it for a desktop navigation rail, sticky header and page content, with a native modal SDrawer navigation panel below 64rem. The original shell was built from functional requirements without importing a purchased template.
 
 ## Start here
 
@@ -15,15 +15,15 @@ Agent usage guide for Sirius dashboard composition: `SDashboardLayout`, `SDashbo
 5. Mount one shell per page. It provides the main landmark; page content should provide its h1 and avoid a nested main landmark.
 
 ```ts
-import '@sirius-ui/vue/style.css'
-import '@sirius-ui/dashboard/style.css'
+import '@macmotp/sirius-ui-vue/style.css'
+import '@macmotp/sirius-ui-dashboard/style.css'
 ```
 
 Compiled styles include semantic tokens and utilities without Preflight. The consuming app does not need Tailwind to use the shell. Applications own resets, font loading and appearance selection (`data-theme`, `data-sirius-color`, `data-sirius-background`). Navigation/page slots own their styling; utility classes in your custom slot content need the application's Tailwind build or your own CSS.
 
 ```vue
 <script setup lang="ts">
-import { SDashboardLayout } from '@sirius-ui/dashboard'
+import { SDashboardLayout } from '@macmotp/sirius-ui-dashboard'
 
 const links = [
   { label: 'Overview', href: '/dashboard' },
@@ -104,8 +104,8 @@ Use this inside SDashboardLayout's navigation slot. It renders grouped lists of 
 
 ```vue
 <script setup lang="ts">
-import { SDashboardNav } from '@sirius-ui/dashboard'
-import type { SDashboardNavGroup } from '@sirius-ui/dashboard'
+import { SDashboardNav } from '@macmotp/sirius-ui-dashboard'
+import type { SDashboardNavGroup } from '@macmotp/sirius-ui-dashboard'
 
 const groups: SDashboardNavGroup[] = [
   { id: 'workspace', label: 'Workspace', items: [
@@ -177,7 +177,7 @@ Use a metric card for one summary value and its context. It composes the core SC
 
 ```vue
 <script setup lang="ts">
-import { SMetricCard } from '@sirius-ui/dashboard'
+import { SMetricCard } from '@macmotp/sirius-ui-dashboard'
 </script>
 
 <template>
@@ -296,7 +296,7 @@ Public types are `STimelineItem` and `STimelineProps`. The timeline presents rec
 
 ## Acme page examples
 
-See [dashboard patterns](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/docs/dashboard-patterns.md) for the Acme page compositions and [the component catalog](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/docs/component-catalog.md) for public imports and examples.
+See [dashboard patterns](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/docs/dashboard-patterns.md) for the Acme page compositions and [the component catalog](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/docs/component-catalog.md) for public imports and examples.
 
 
 ## Acme account and header examples
@@ -309,7 +309,7 @@ DemoAppearance is a controlled settings view. Its primary and background pickers
 
 ## Configurable icons
 
-The shared packages have no icon-library dependency. Use `createSiriusIcons` for app-wide mappings or `provideSiriusIcons` for reactive subtree overrides, with dependency-free control glyphs as fallbacks. Both playgrounds demonstrate Lucide and Heroicons; choose Icon set in the primitive header or dashboard Settings. See [icon configuration](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.1/docs/icons.md) for the complete semantic map, adapter examples, accessibility contract and installer guidance.
+The shared packages have no icon-library dependency. Use `createSiriusIcons` for app-wide mappings or `provideSiriusIcons` for reactive subtree overrides, with dependency-free control glyphs as fallbacks. Both playgrounds demonstrate Lucide and Heroicons; choose Icon set in the primitive header or dashboard Settings. See [icon configuration](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.3/docs/icons.md) for the complete semantic map, adapter examples, accessibility contract and installer guidance.
 
 ## Settings page composition
 
@@ -365,7 +365,7 @@ The shell header and main content share horizontal gutters (20px below 640px, 32
 
 ## Optional charts
 
-The dashboard app explicitly imports @sirius-ui/charts; this dashboard package has no charts dependency. Charts is enabled in Page examples and search, with #charts as its route. DemoLineChartCard owns fixed 7/14-day illustrative sales datasets, period selection and total calculation, and composes SLineChart inside SCard. Overview reuses that application-local card with Open Charts navigation. DemoCharts adds gaps/negative/zero data and a request-state selector. DemoChartComparison owns line-series color/pattern settings; DemoBarCharts shows horizontal/vertical grouped bars with single/two/three-series selection and independent series colors. These use an application-owned light/dark palette from chartExamples and app CSS. DemoDonutCharts adds configurable sales-share slices/ring thickness and an order-status mix with single-slice, all-zero, loading and error examples. Chart drawing, keyboard/pointer inspection, scaling and data-table fallback belong to packages/charts; data fetching and aggregation remain app-owned. See ../charts/readme.md for the chart contract.
+The dashboard app explicitly imports @macmotp/sirius-ui-charts; this dashboard package has no charts dependency. Charts is enabled in Page examples and search, with #charts as its route. DemoLineChartCard owns fixed 7/14-day illustrative sales datasets, period selection and total calculation, and composes SLineChart inside SCard. Overview reuses that application-local card with Open Charts navigation. DemoCharts adds gaps/negative/zero data and a request-state selector. DemoChartComparison owns line-series color/pattern settings; DemoBarCharts shows horizontal/vertical grouped bars with single/two/three-series selection and independent series colors. These use an application-owned light/dark palette from chartExamples and app CSS. DemoDonutCharts adds configurable sales-share slices/ring thickness and an order-status mix with single-slice, all-zero, loading and error examples. Chart drawing, keyboard/pointer inspection, scaling and data-table fallback belong to packages/charts; data fetching and aggregation remain app-owned. See ../charts/readme.md for the chart contract.
 
 
 ## Calendar page

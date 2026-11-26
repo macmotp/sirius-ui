@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useId } from 'vue'
-import { SBadge, SIcon } from '@sirius-ui/vue'
+import { SBadge, SIcon } from '@macmotp/sirius-ui-vue'
 import type { SPricingCardProps } from '../website.types'
 
 withDefaults(defineProps<SPricingCardProps>(), { headingLevel: 3 })

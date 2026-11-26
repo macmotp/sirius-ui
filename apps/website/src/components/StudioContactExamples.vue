@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioEnquirySection from './StudioEnquirySection.vue'
-import { SWebsiteContact } from '@sirius-ui/website'
+import { SWebsiteContact } from '@macmotp/sirius-ui-website'
 import StudioContactForm from './StudioContactForm.vue'
 
 const details = [

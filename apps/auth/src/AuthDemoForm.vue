@@ -3,8 +3,8 @@ import { computed, onBeforeUnmount, ref, shallowRef } from 'vue'
 import {
   SLoginForm, SRegisterForm, SForgotPasswordForm, SResetPasswordForm,
   STwoFactorForm, SConfirmPasswordForm, SEmailVerification,
-} from '@sirius-ui/auth'
-import type { SLoginValue, SRegisterValue, SForgotPasswordValue, SResetPasswordValue, STwoFactorValue, SConfirmPasswordValue } from '@sirius-ui/auth'
+} from '@macmotp/sirius-ui-auth'
+import type { SLoginValue, SRegisterValue, SForgotPasswordValue, SResetPasswordValue, STwoFactorValue, SConfirmPasswordValue } from '@macmotp/sirius-ui-auth'
 import type { AuthScreen, PreviewState } from './screens'
 
 const props = defineProps<{ screen: AuthScreen; state: PreviewState }>()

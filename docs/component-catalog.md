@@ -9,20 +9,20 @@ Use this catalog to choose public exports and find their contracts and working e
 
 ## Setup
 
-The packages are prepared for `0.1.0-alpha.1`. After publication, use the `alpha` tag to install them. See [installation](../readme.md#installation) for package selection and CSS setup. In an installed package, this catalog and its linked guides are available under `dist/docs`. Repository example links target the matching release tag.
+The packages are prepared for `0.1.0-alpha.3`. After publication, use the `alpha` tag to install them. See [installation](../readme.md#installation) for package selection and CSS setup. In an installed package, this catalog and its linked guides are available under `dist/docs`. Repository example links target the matching release tag.
 
 | Using | Styles to import once in the app entry |
 | --- | --- |
-| Vue primitives | `@sirius-ui/vue/style.css` |
-| Dashboard components | `@sirius-ui/vue/style.css` and `@sirius-ui/dashboard/style.css` |
-| Optional charts | `@sirius-ui/charts/style.css` |
-| Theme tokens alone | `@sirius-ui/theme` |
+| Vue primitives | `@macmotp/sirius-ui-vue/style.css` |
+| Dashboard components | `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-dashboard/style.css` |
+| Optional charts | `@macmotp/sirius-ui-charts/style.css` |
+| Theme tokens alone | `@macmotp/sirius-ui-theme` |
 
 The compiled component CSS works with Vue 3.5 without Tailwind. Use your app's CSS or the [Tailwind 4 token mapping](../packages/theme/readme.md#setup) to style custom content. The application sets `data-theme`, `data-sirius-color`, and `data-sirius-background`. For icon libraries, configure the app's preferred set through [semantic icon mappings](icons.md).
 
 Run `npm run dev` for the primitive examples and `npm run dev:dashboard` for Acme.
 
-## `@sirius-ui/vue`
+## `@macmotp/sirius-ui-vue`
 
 ### Actions, navigation, and overlays
 
@@ -86,7 +86,7 @@ The Vue entry also exports these helpers.
 | `provideSiriusIcons` | Override icon mappings for descendants | [Scoped overrides](icons.md#reactive-and-scoped-overrides) |
 | `createSiriusIcon` | Create a component for a named icon to pass in props or item records | [Scoped overrides](icons.md#reactive-and-scoped-overrides) |
 
-## `@sirius-ui/dashboard`
+## `@macmotp/sirius-ui-dashboard`
 
 | Export | Use for | Contract | Working example |
 | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ The Vue entry also exports these helpers.
 
 Use a single page title. If the shell header already renders the page's `h1`, page sections start at `h2`. Use `SDashboardPageHeader` when the title belongs in the page body.
 
-## `@sirius-ui/charts`
+## `@macmotp/sirius-ui-charts`
 
 | Export | Use for | Contract | Working example |
 | --- | --- | --- | --- |
@@ -112,9 +112,9 @@ Use a single page title. If the shell header already renders the page's `h1`, pa
 
 Chart inputs are ordered application data. Supply titles, units, and consistent formatters. For a small trend in a dashboard card, supply `SSparkline` through `SMetricCard`'s `chart` slot. Import charts explicitly in the consuming app.
 
-## `@sirius-ui/auth`
+## `@macmotp/sirius-ui-auth`
 
-Use these controlled templates for authentication pages. Import from `@sirius-ui/auth` and load its stylesheet alongside the core Vue stylesheet. See the [shared form contract](../packages/auth/readme.md#shared-form-contract) for processing, feedback, and model ownership.
+Use these controlled templates for authentication pages. Import from `@macmotp/sirius-ui-auth` and load its stylesheet alongside the core Vue stylesheet. See the [shared form contract](../packages/auth/readme.md#shared-form-contract) for processing, feedback, and model ownership.
 
 | Export | Use for | Contract | Working example |
 | --- | --- | --- | --- |
@@ -127,9 +127,9 @@ Use these controlled templates for authentication pages. Import from `@sirius-ui
 | `STwoFactorForm` | Submit an authenticator code or a recovery code | [Guide](../packages/auth/readme.md#stwofactorform) · [Source](../packages/auth/src/components/STwoFactorForm.vue) | [Demo](../apps/auth/src/AuthDemoForm.vue) |
 | `SEmailVerification` | Verification instructions, resend, and sign-out actions | [Guide](../packages/auth/readme.md#semailverification) · [Source](../packages/auth/src/components/SEmailVerification.vue) | [Demo](../apps/auth/src/AuthDemoForm.vue) |
 
-## `@sirius-ui/website` private preview
+## `@macmotp/sirius-ui-website` private preview
 
-Use website sections for public-facing pages. Import from `@sirius-ui/website` and load `@sirius-ui/website/style.css` alongside the core Vue stylesheet. The [website guide](../packages/website/readme.md) describes the private preview's component and app boundaries.
+Use website sections for public-facing pages. Import from `@macmotp/sirius-ui-website` and load `@macmotp/sirius-ui-website/style.css` alongside the core Vue stylesheet. The [website guide](../packages/website/readme.md) describes the private preview's component and app boundaries.
 
 For original studio compositions and section variations, see the [Sections showcase](../apps/website/src/pages/StudioSections.vue) and its [hero examples](../apps/website/src/components/StudioHeroExamples.vue), [feature examples](../apps/website/src/components/StudioFeatureExamples.vue), [CTA examples](../apps/website/src/components/StudioCtaExamples.vue), [newsletter examples](../apps/website/src/components/StudioNewsletterExamples.vue), [stats examples](../apps/website/src/components/StudioStatsExamples.vue), [testimonial examples](../apps/website/src/components/StudioTestimonialExamples.vue), [blog examples](../apps/website/src/components/StudioBlogExamples.vue), [contact examples](../apps/website/src/components/StudioContactExamples.vue), [team examples](../apps/website/src/components/StudioTeamExamples.vue), and [footer example](../apps/website/src/components/StudioFooterExamples.vue).
 
@@ -154,7 +154,7 @@ For original studio compositions and section variations, see the [Sections showc
 
 The website showcase includes a category menu with shareable `#sections/<category>` targets, plus the original homepage, services/process, portfolio, pricing, FAQ, enquiry, team, journal, CTA, and footer compositions. See [navigation and extension rules](../packages/website/readme.md#navigating-and-extending-the-section-showcase). Use shared app compositions for Acme content and public components for reusable UI.
 
-## `@sirius-ui/hospitality` private preview
+## `@macmotp/sirius-ui-hospitality` private preview
 
 Use this optional collection alongside the existing website or dashboard shell. It depends only on core/theme/Vue. Read [hospitality patterns](hospitality-patterns.md) and [component contracts](../packages/hospitality/readme.md). No availability, booking, or payment engine is included.
 

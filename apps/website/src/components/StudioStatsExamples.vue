@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import StudioSectionExample from './StudioSectionExample.vue'
-import { SWebsiteStats } from '@sirius-ui/website'
+import { SWebsiteStats } from '@macmotp/sirius-ui-website'
 
 const trackRecord = [
   { id: 'projects', label: 'Projects brought to life', value: '120+' },

@@ -1,7 +1,7 @@
 @layer theme, base, components, utilities;
 @import 'tailwindcss/theme.css' layer(theme);
 @import 'tailwindcss/utilities.css' layer(utilities) source(none);
-@import '@sirius-ui/theme/tailwind.css';
+@import '@macmotp/sirius-ui-theme/tailwind.css';
 
 @source inline('ring-1 ring-inset ring-line bg-canvas bg-surface text-content text-content-muted bg-primary text-on-primary hover:bg-primary-hover border-line rounded-md p-4 shadow-sm dark:bg-surface-muted');
 @source inline('bg-warning text-on-warning bg-success text-on-success bg-danger text-on-danger text-warning-content text-success-content text-danger-content rounded rounded-2xl rounded-full rounded-control');

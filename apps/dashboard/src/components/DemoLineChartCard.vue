@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
-import { SLineChart } from '@sirius-ui/charts'
-import { SButton, SCard, SSelect } from '@sirius-ui/vue'
+import { SLineChart } from '@macmotp/sirius-ui-charts'
+import { SButton, SCard, SSelect } from '@macmotp/sirius-ui-vue'
 import { ArrowUpRight } from '../../../shared/icons'
 import { fortnightSales, salesAxis, salesMoney, weeklySales } from '../data/chartExamples'
 defineProps<{ preview?: boolean }>()

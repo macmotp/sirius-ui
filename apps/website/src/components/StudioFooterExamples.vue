@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SWebsiteFooter, type SWebsiteNavItem } from '@sirius-ui/website'
+import { SWebsiteFooter, type SWebsiteNavItem } from '@macmotp/sirius-ui-website'
 import StudioSocialIcon from './StudioSocialIcon.vue'
 import StudioSectionExample from './StudioSectionExample.vue'
 import StudioSiteFooter from './StudioSiteFooter.vue'
