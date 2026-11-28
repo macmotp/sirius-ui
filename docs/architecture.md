@@ -7,7 +7,7 @@ SiriusUI provides a shared foundation for multiple applications while allowing e
 | Workspace | Owns | Depends on |
 | --- | --- | --- |
 | `@macmotp/sirius-ui-theme` | CSS palettes, semantic tokens, appearance definitions, optional Tailwind mapping | No runtime framework |
-| `@macmotp/sirius-ui-vue` | Reusable components, composables, and typed public exports | Theme and Lucide; Vue as a peer dependency |
+| `@macmotp/sirius-ui-vue` | Reusable components, composables, and typed public exports | Theme; Vue as a peer dependency |
 | `@macmotp/sirius-ui-dashboard` | Composed dashboard shells and mobile navigation frame | Vue primitives and theme; Vue as a peer dependency |
 | `@macmotp/sirius-ui-dashboard-demo` | Example application navigation, pages, branding and preferences | Dashboard shell and primitives |
 | `@macmotp/sirius-ui-playground` | Demonstrations, branding examples, appearance controls, local demo state | Theme and Vue workspaces |

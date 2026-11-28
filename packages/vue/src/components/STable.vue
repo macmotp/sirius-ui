@@ -41,7 +41,7 @@ function requestSort(column: STableColumn<T>) {
               :key="column.key"
               scope="col"
               :aria-sort="column.sortable ? sort?.key === column.key ? sort.direction === 'asc' ? 'ascending' : 'descending' : 'none' : undefined"
-              class="border-b border-solid border-line px-5 py-3 font-semibold"
+              class="border-x-0 border-t-0 border-b border-solid border-line px-5 py-3 font-semibold"
               :class="alignment[column.align ?? 'start']"
             >
               <button
@@ -61,7 +61,7 @@ function requestSort(column: STableColumn<T>) {
         </thead>
         <tbody>
           <tr v-for="(entry, index) in displayRows" :key="entry.key" class="hover:bg-surface-hover">
-            <td v-for="{ column, value } in entry.cells" :key="column.key" class="border-b border-solid border-line px-5 py-4" :class="alignment[column.align ?? 'start']">
+            <td v-for="{ column, value } in entry.cells" :key="column.key" class="border-x-0 border-t-0 border-b border-solid border-line px-5 py-4" :class="alignment[column.align ?? 'start']">
               <slot name="cell" :row="entry.row" :column="column" :value="value" :index="index" :loading="loading">{{ value }}</slot>
             </td>
           </tr>

@@ -102,7 +102,7 @@ Disabled or loading links render a `span` with `role="link"`, `aria-disabled="tr
 
 ### Icons
 
-SiriusUI uses Lucide (`@lucide/vue`) for built-in icons. The loading spinner uses `LoaderCircle`; the playground demonstrates `Plus` and `ChevronRight`. Icons are imported individually so unused icons are excluded from builds. Leading and trailing slots also accept SVG components from Heroicons or another library without changing the button API.
+The loading spinner uses the semantic `loading` icon. Configure it with `createSiriusIcons` or `provideSiriusIcons`, or use the built-in fallback glyph. Supply decorative icons through the `leading` and `trailing` slots. The library does not require an icon package.
 
 ### Accessibility and loading
 
@@ -266,7 +266,7 @@ Public types: `STextareaProps`, `STextareaSize`, `STextareaResize`.
 
 ### SSelect
 
-A native **single-select** with full control rounding and the same input styling, size scale, focus colors, and validation states. Its decorative Lucide chevron does not intercept clicks. Browser and operating-system behavior determine the popup menu's rendering and keyboard interactions.
+A native **single-select** with full control rounding and the same input styling, size scale, focus colors, and validation states. Its decorative `chevronDown` icon does not intercept clicks. Browser and operating-system behavior determine the popup menu's rendering and keyboard interactions.
 
 | Prop | Values | Default |
 | --- | --- | --- |
@@ -526,7 +526,7 @@ const visible = ref(true)
 | Prop | Default | Purpose |
 | --- | --- | --- |
 | `title` | Unset | Optional title text; the title slot overrides it |
-| `icon` | `true` | Show the color's Lucide icon or custom icon slot |
+| `icon` | `true` | Show the color's semantic icon or custom icon slot |
 | `dismissible` | `false` | Show a native button that closes the alert |
 | `dismissLabel` | `Dismiss alert` | Accessible dismiss button name; localize as needed |
 | `role` | `status` | Polite status announcement; choose `alert` explicitly for urgent messages |
@@ -754,7 +754,7 @@ A passive image/initials/icon representation using the accent's soft fill and fo
 <SAvatar src="/avatars/alex.jpg" alt="" />
 ```
 
-Initials use the first letters of the first and last name, or one letter for a single-word name. Explicit initials override this and are limited to two Unicode code points before uppercasing. Missing initials use a decorative Lucide UserRound icon. The `fallback({ initials })` slot replaces the fallback with non-interactive content.
+Initials use the first letters of the first and last name, or one letter for a single-word name. Explicit initials override this and are limited to two Unicode code points before uppercasing. Missing initials use the decorative `user` icon. The `fallback({ initials })` slot replaces the fallback with non-interactive content.
 
 Fallback content remains visible while an image loads and returns if loading fails. A changed src resets load/error state and retries; removing src shows the fallback. Original native `load` and `error` Events are emitted. No image URLs are fetched by the component outside the normal native image element.
 
@@ -792,7 +792,7 @@ Vertical separators stretch within a flex/grid row with a minimum height of 1.5r
 
 ## SEmptyState
 
-A layout for empty content with a descriptive heading and optional actions. Props: `title` (default “Nothing here yet”), `description`, `icon` (Vue component, default Lucide Inbox; false hides it), and `headingLevel` (2–6, default 3). It supplies spacing and text styles without an automatic card background or live-region role.
+A layout for empty content with a descriptive heading and optional actions. Props: `title` (default “Nothing here yet”), `description`, `icon` (Vue component, defaults to the semantic `inbox` icon; false hides it), and `headingLevel` (2–6, default 3). It supplies spacing and text styles without an automatic card background or live-region role.
 
 ```vue
 <SEmptyState title="No projects yet" description="Create a project to get started." :icon="Folder">

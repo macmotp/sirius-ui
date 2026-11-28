@@ -24,6 +24,26 @@ Use this pattern when a server owns filtering, sorting, and pagination. Start wi
 
 Follow the [Orders page](../apps/dashboard/src/components/DemoOrders.vue), [table wrapper](../apps/dashboard/src/components/orders/DemoOrdersTable.vue), [filter form](../apps/dashboard/src/components/orders/DemoOrderFilters.vue), [request controller](../apps/dashboard/src/composables/useDemoOrders.ts), and [selection controller](../apps/dashboard/src/composables/useOrderSelection.ts). The [Overview table card](../apps/dashboard/src/components/orders/DemoOrdersPreview.vue) shows the same request pattern with fewer columns and its own page size. The [100-page example](../apps/playground/src/components/LargePaginationShowcase.vue) demonstrates compact server-supplied links.
 
+## Dashboard action hierarchy
+
+Use one solid primary action per action group, such as **Apply filters** in the filter drawer or **Save changes** in settings. Use outline or ghost for secondary actions such as opening filters, cancelling, or discarding edits. Keep Save and Discard disabled while the form matches the saved values. See the [button accessibility contract](../packages/vue/readme.md#accessibility-and-loading) when choosing solid colors.
+
+Place compact period selectors next to the overview title or date summary. `SSelect` fills its container, so constrain its width for toolbar use. The parent can wrap at narrow widths. For apps using the compiled CSS without Tailwind, a style on the select wrapper works directly.
+
+```vue
+<SDashboardPageHeader title="Overview" :description="dateSummary">
+  <template #actions>
+    <SSelect
+      v-model="period"
+      :options="periodOptions"
+      aria-label="Sales reporting period"
+      size="sm"
+      style="inline-size: 10rem; max-inline-size: 100%"
+    />
+  </template>
+</SDashboardPageHeader>
+```
+
 ## Other page compositions
 
 | Page | Composition | App responsibility | Reference |
