@@ -2,7 +2,7 @@
 
 Website framing and content sections composed with SiriusUI. The private preview has Home, About, Projects, Project detail, Contact, Services, Service detail, Pricing, FAQ, Blog, and Article pages in `apps/website`, under the fictional Acme Studio brand.
 
-For agents building an application, start with the [agent guide](../../docs/agent-guide.md) and [website patterns](../../docs/website-patterns.md). This package is a private source-workspace preview at version 0.0.0; do not assume registry availability. Component contracts below describe this checkout.
+For agents building an application, start with the [agent guide](../../docs/agent-guide.md) and [website patterns](../../docs/website-patterns.md). Website joins npm at `0.1.0-alpha.5`. Once the release is live, install with `npm install @macmotp/sirius-ui-website@alpha`.
 
 ## Setup
 

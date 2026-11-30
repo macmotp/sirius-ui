@@ -6,7 +6,7 @@ This is the entry point for agents consuming SiriusUI. Use existing components a
 
 1. Check the consuming app’s dependencies, installed package versions, framework, router, theme entry, and existing icon configuration. Use that project’s instructions and conventions.
 2. Translate the request into a surface, primary visitor/user action, and a small content outline using the rules below.
-3. Open the [component catalog](component-catalog.md) and select public exports by task.
+3. Pick the owning collection from the [package map](package-map.md), then use the [component catalog](component-catalog.md) to select public exports by task.
 4. Read the relevant package contracts, then the matching [dashboard patterns](dashboard-patterns.md) or [website patterns](website-patterns.md). For auth, use the [auth guide](../packages/auth/readme.md); for property/guest journeys, use [hospitality patterns](hospitality-patterns.md). Read the matching recipe rather than every showcase example.
 5. Consult the linked example when wiring data or handlers is unclear. Read source/types when the guide leaves an ambiguity. Do not load the entire architecture history to build a routine page.
 6. Implement the app’s data, routes, request lifecycle, permissions, copy, and assets around those components. Verify the resulting interaction in the consuming app.
@@ -16,8 +16,7 @@ In an installed package, start at `node_modules/@macmotp/sirius-ui-<package>/dis
 ## Availability and authority
 
 - Read package.json and the installed declarations before using an export. The catalog describes this checkout; installed releases can contain fewer components or different contracts.
-- Theme, Vue, charts, dashboard, and auth are prepared as aligned alpha libraries. This does not establish that a particular version has been published to a registry. Check availability before giving installation commands.
-- Website and hospitality remain private `0.0.0` workspace previews. Use these from a source checkout or a project-approved local integration until they are released. Do not assume npm installations exist for these previews.
+- Theme, Vue, Charts, Dashboard, Auth, Website, and Hospitality share the same alpha release. Website and Hospitality join the npm alpha channel at `0.1.0-alpha.5`. Check the registry and installed exports for the version you are using.
 - Import named exports and styles from public package entries. Treat `apps/*` and `apps/shared` as application examples, not installable libraries or supported deep imports.
 - A template name in the showcase is a composition, not necessarily a public export. For example, FAQ sections use SWebsiteSection with SAccordion; portfolio grids use SGrid with SProjectCard.
 - If a contract and implementation disagree, inspect the matching installed source/types or ask for the missing requirement. Do not guess a prop, event, slot, or component name.
@@ -35,8 +34,8 @@ Treat requests such as “build me a personal website” as requests to build an
 | Blog or publication | Website | Header + SWebsiteBlog or an article-card collection + app-owned article pages + footer. A newsletter is optional |
 | Admin panel or customer workspace | Dashboard, with Vue primitives | SDashboardLayout + navigation + task-specific cards/forms/tables. Add charts only when the request includes useful quantitative data |
 | Login, recovery, or registration | Auth, with Vue primitives | SAuthLayout + the matching controlled auth form. The app/backend provides the authentication flow |
-| Property website or stay enquiry | Hospitality + website, with core controls | Use the [hospitality patterns](hospitality-patterns.md) for room cards, stay search, and summaries. The app/backend owns inventory, rates, and enquiry/booking state; the initial preview does not confirm bookings |
-| Store or another domain application | Available website/dashboard/core components | Use existing shells and primitives for presentation; model domain flows in the app. Do not invent a public ecommerce package or claim a booking engine exists |
+| Property website or stay enquiry | Hospitality + website, with core controls | Use the [hospitality patterns](hospitality-patterns.md) for room cards, stay search, and summaries. Reuse Website for FAQ, policies, and general contact. The app/backend owns inventory, rates, and enquiry/booking state; the initial preview does not confirm bookings |
+| Storefront | Core + Website for public framing | Ecommerce is a planned separate collection. Compose the catalog and cart in the app until it ships |
 | Public website plus private account area | Website and dashboard/auth on separate routes | Select one appropriate shell per route and share theme, branding, and app services |
 
 A request’s label is a clue, not a fixed page specification. A photographer’s personal site may emphasize work; a writer’s may emphasize articles; a consultant’s may emphasize services. Follow supplied requirements and actual content. Do not turn every personal site into the Acme agency demo or every application into a dashboard.

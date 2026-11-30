@@ -1,6 +1,6 @@
 # SiriusUI website patterns
 
-Use this guide with the [agent entry point](agent-guide.md), [catalog](component-catalog.md#sirius-uiwebsite-private-preview), and [website contracts](../packages/website/readme.md). Website is currently a private workspace preview, not a promised registry dependency. These patterns describe public APIs in this checkout; verify the version available to the consuming app first.
+Use this guide with the [agent entry point](agent-guide.md), [catalog](component-catalog.md#macmotpsirius-ui-website), and [website contracts](../packages/website/readme.md). Website joins the npm alpha channel at `0.1.0-alpha.5`.
 
 ## Choose a section
 

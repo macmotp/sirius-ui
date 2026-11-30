@@ -7,6 +7,7 @@ const manifest = JSON.parse(await readFile(resolve('package.json'), 'utf8'))
 const destination = resolve('dist/docs')
 const files = [
   'docs/agent-guide.md',
+  'docs/package-map.md',
   'docs/website-patterns.md',
   'docs/hospitality-patterns.md',
   'docs/component-catalog.md',
@@ -47,7 +48,7 @@ for (const file of files) {
 
 await writeFile(resolve(destination, 'readme.md'), `# SiriusUI ${manifest.version}
 
-Start with the [agent guide](docs/agent-guide.md), choose public exports from the [component catalog](docs/component-catalog.md), then read only the relevant contracts. Use [dashboard patterns](docs/dashboard-patterns.md) or [website patterns](docs/website-patterns.md) when composing a page.
+Choose a collection from the [package map](docs/package-map.md), follow the [agent guide](docs/agent-guide.md), choose public exports from the [component catalog](docs/component-catalog.md), then read only the relevant contracts. Use [dashboard patterns](docs/dashboard-patterns.md) or [website patterns](docs/website-patterns.md) when composing a page.
 
 For generic requests, map the user’s intent to the appropriate collection and a minimal page composition. Follow the agent guide’s composition rules; adapt app-owned content and supported variants while preserving chosen component internals. Reuse public exports and preserve their defaults, models, events, slots, and keyboard and focus behavior unless the task calls for a change. Keep project-specific routes, requests, permissions, and state in the consuming app. Configure the app's preferred icon set through [icon mappings](docs/icons.md).
 

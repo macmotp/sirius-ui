@@ -1,6 +1,6 @@
 {
   "name": "@macmotp/sirius-ui-charts",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.5",
   "license": "MIT",
   "type": "module",
   "files": [
@@ -24,7 +24,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@macmotp/sirius-ui-theme": "0.1.0-alpha.3"
+    "@macmotp/sirius-ui-theme": "0.1.0-alpha.5"
   },
   "peerDependencies": {
     "vue": "^3.5.0"

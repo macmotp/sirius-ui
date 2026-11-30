@@ -7,8 +7,9 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const directory = await mkdtemp(join(tmpdir(), 'sirius-packages-'))
-const packages = ['theme', 'vue', 'charts', 'dashboard', 'auth']
+const packages = ['theme', 'vue', 'charts', 'dashboard', 'auth', 'website', 'hospitality']
 const dependencies = {}
+const { version: releaseVersion } = JSON.parse(await readFile(join(root, 'packages/theme/package.json'), 'utf8'))
 const license = await readFile(join(root, 'LICENSE'), 'utf8')
 const offline = process.argv.includes('--offline')
 
@@ -24,6 +25,7 @@ for (const name of packages) {
   const location = join(root, 'packages', name)
   const manifest = JSON.parse(await readFile(join(location, 'package.json'), 'utf8'))
   assert.equal(manifest.name, `@macmotp/sirius-ui-${name}`)
+  assert.equal(manifest.version, releaseVersion, name)
   assert.equal(manifest.private, undefined)
   assert.equal(manifest.publishConfig.access, 'public')
   assert.equal(manifest.publishConfig.tag, 'alpha')
@@ -38,6 +40,7 @@ for (const name of packages) {
   assert.ok(paths.includes('LICENSE'))
   assert.ok(paths.includes('readme.md'))
   assert.ok(paths.includes('dist/docs/docs/component-catalog.md'))
+  assert.ok(paths.includes('dist/docs/docs/package-map.md'))
   assert.ok(paths.includes('dist/docs/packages/vue/readme.md'))
   assert.ok(paths.every(path => path === 'package.json' || path === 'LICENSE' || path.endsWith('.md') || path.startsWith('dist/')))
   for (const target of exportTargets(manifest.exports)) assert.ok(paths.includes(target.slice(2)), `${name} missing ${target}`)
@@ -64,6 +67,8 @@ import '@macmotp/sirius-ui-vue/style.css'
 import '@macmotp/sirius-ui-dashboard/style.css'
 import '@macmotp/sirius-ui-charts/style.css'
 import '@macmotp/sirius-ui-auth/style.css'
+import '@macmotp/sirius-ui-website/style.css'
+import '@macmotp/sirius-ui-hospitality/style.css'
 import App from './App.vue'
 createApp(App).mount('#app')
 `)
@@ -74,17 +79,23 @@ import type { STableColumn, SPaginationData } from '@macmotp/sirius-ui-vue'
 import { SDashboardLayout, SMetricCard } from '@macmotp/sirius-ui-dashboard'
 import { SLineChart } from '@macmotp/sirius-ui-charts'
 import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
+import { SWebsiteLayout, SWebsiteHero } from '@macmotp/sirius-ui-website'
+import { SRoomCard } from '@macmotp/sirius-ui-hospitality'
 import type { SLoginValue } from '@macmotp/sirius-ui-auth'
-const showAuth = shallowRef(true)
+const surface = shallowRef<'auth' | 'website' | 'dashboard'>('website')
 const credentials = shallowRef<SLoginValue>({ email: '', password: '', remember: false })
 const title = shallowRef('')
 const columns: STableColumn<{ id: number }>[] = [{ key: 'id', label: 'Order' }]
 const pagination: SPaginationData = { current_page: 1, last_page: 1, total: 1 }
 </script>
 <template>
-  <SAuthLayout v-if="showAuth" title="Welcome back">
+  <SAuthLayout v-if="surface === 'auth'" title="Welcome back">
     <SLoginForm v-model="credentials" />
   </SAuthLayout>
+  <SWebsiteLayout v-else-if="surface === 'website'" main-labelledby="stay-title">
+    <SWebsiteHero title="Acme House" title-id="stay-title" />
+    <SRoomCard title="Garden room" href="/rooms/garden" />
+  </SWebsiteLayout>
   <SDashboardLayout v-else main-labelledby="page-title">
     <template #brand>Acme</template>
     <template #navigation><a href="/">Overview</a></template>
@@ -117,6 +128,14 @@ import { SButton } from '@macmotp/sirius-ui-vue'
 import { SMetricCard } from '@macmotp/sirius-ui-dashboard'
 import { SLineChart } from '@macmotp/sirius-ui-charts'
 import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
+import { SWebsiteLayout, SWebsiteHero } from '@macmotp/sirius-ui-website'
+import { SRoomCard } from '@macmotp/sirius-ui-hospitality'
+assert.match(await renderToString(h(SWebsiteLayout, { mainLabelledby: 'stay-title' }, {
+  default: () => [
+    h(SWebsiteHero, { title: 'Acme House', titleId: 'stay-title' }),
+    h(SRoomCard, { title: 'Garden room', href: '/rooms/garden' }),
+  ],
+})), /href="[/]rooms[/]garden"/)
 assert.match(await renderToString(h(SButton, {}, () => 'Ready')), /Ready/)
 assert.match(await renderToString(h(SMetricCard, { label: 'Orders', value: '1' })), /Orders/)
 assert.match(await renderToString(h(SLineChart, { title: 'Orders over time', data: [{ label: 'Mon', value: 1 }] })), /Orders over time/)

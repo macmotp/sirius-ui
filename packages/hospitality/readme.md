@@ -1,6 +1,6 @@
 # @macmotp/sirius-ui-hospitality
 
-Private source-workspace preview. Reusable presentation for individual-room B&Bs and room-type hotel inventories. Depends on Vue, core Sirius components, and the theme; it does not depend on the website or dashboard package. Consuming apps combine these components with either shell.
+Reusable presentation for individual-room B&Bs and room-type hotel inventories. Depends on Vue, core Sirius components, and the theme; it does not depend on the website or dashboard package. Consuming apps combine these components with either shell.
 
 The application/backend owns availability, room inventory, rate rules, minimum stays, payments, booking/enquiry status, permissions, and persistence. This package does not make reservations or imply that a displayed room is available.
 
@@ -8,7 +8,7 @@ The application/backend owns availability, room inventory, rate rules, minimum s
 
 Import named exports from `@macmotp/sirius-ui-hospitality`. Import `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-hospitality/style.css` once in the app entry. Add website/dashboard styles only when the app uses those collections. Compiled styles include theme tokens and component utilities without Preflight. The app owns resets, font loading, appearance, and its icon mapping.
 
-This package is private at 0.0.0. Use a source-workspace integration until it is released; do not assume registry availability. The public preview runs with `npm run dev:hospitality` at http://127.0.0.1:5300. See [hospitality patterns](../../docs/hospitality-patterns.md) and the [agent guide](../../docs/agent-guide.md) before composing an app.
+Hospitality joins npm at `0.1.0-alpha.5`. Once the release is live, install with `npm install @macmotp/sirius-ui-hospitality@alpha`. The public preview runs with `npm run dev:hospitality` at http://127.0.0.1:5300. See [hospitality patterns](../../docs/hospitality-patterns.md) and the [agent guide](../../docs/agent-guide.md) before composing an app.
 
 ## SRoomCard
 

@@ -1,6 +1,6 @@
 # @macmotp/sirius-ui-auth
 
-Initial authentication templates for Vue 3.5, composed from Sirius primitives. Release preparation targets `0.1.0-alpha.3`. After publication, install with `yarn add @macmotp/sirius-ui-auth@alpha`.
+Initial authentication templates for Vue 3.5, composed from Sirius primitives. Release preparation targets `0.1.0-alpha.5`. After publication, install with `yarn add @macmotp/sirius-ui-auth@alpha`.
 
 For installed agents, the catalog and package guides are bundled at `node_modules/@macmotp/sirius-ui-auth/dist/docs/readme.md`.
 

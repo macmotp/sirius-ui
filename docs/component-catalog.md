@@ -9,7 +9,7 @@ Use this catalog to choose public exports and find their contracts and working e
 
 ## Setup
 
-The packages are prepared for `0.1.0-alpha.3`. After publication, use the `alpha` tag to install them. See [installation](../readme.md#installation) for package selection and CSS setup. In an installed package, this catalog and its linked guides are available under `dist/docs`. Repository example links target the matching release tag.
+Published packages use the `alpha` tag. See the [package map](package-map.md) to choose a library or template collection and check availability. See [installation](../readme.md#installation) for package selection and CSS setup. In an installed package, this catalog and its linked guides are available under `dist/docs`. Repository example links target the matching release tag.
 
 | Using | Styles to import once in the app entry |
 | --- | --- |
@@ -127,9 +127,9 @@ Use these controlled templates for authentication pages. Import from `@macmotp/s
 | `STwoFactorForm` | Submit an authenticator code or a recovery code | [Guide](../packages/auth/readme.md#stwofactorform) · [Source](../packages/auth/src/components/STwoFactorForm.vue) | [Demo](../apps/auth/src/AuthDemoForm.vue) |
 | `SEmailVerification` | Verification instructions, resend, and sign-out actions | [Guide](../packages/auth/readme.md#semailverification) · [Source](../packages/auth/src/components/SEmailVerification.vue) | [Demo](../apps/auth/src/AuthDemoForm.vue) |
 
-## `@macmotp/sirius-ui-website` private preview
+## `@macmotp/sirius-ui-website`
 
-Use website sections for public-facing pages. Import from `@macmotp/sirius-ui-website` and load `@macmotp/sirius-ui-website/style.css` alongside the core Vue stylesheet. The [website guide](../packages/website/readme.md) describes the private preview's component and app boundaries.
+Use website sections for public-facing pages. Import from `@macmotp/sirius-ui-website` and load `@macmotp/sirius-ui-website/style.css` alongside the core Vue stylesheet. The [website guide](../packages/website/readme.md) describes the component and app boundaries.
 
 For original studio compositions and section variations, see the [Sections showcase](../apps/website/src/pages/StudioSections.vue) and its [hero examples](../apps/website/src/components/StudioHeroExamples.vue), [feature examples](../apps/website/src/components/StudioFeatureExamples.vue), [CTA examples](../apps/website/src/components/StudioCtaExamples.vue), [newsletter examples](../apps/website/src/components/StudioNewsletterExamples.vue), [stats examples](../apps/website/src/components/StudioStatsExamples.vue), [testimonial examples](../apps/website/src/components/StudioTestimonialExamples.vue), [blog examples](../apps/website/src/components/StudioBlogExamples.vue), [contact examples](../apps/website/src/components/StudioContactExamples.vue), [team examples](../apps/website/src/components/StudioTeamExamples.vue), and [footer example](../apps/website/src/components/StudioFooterExamples.vue).
 
@@ -154,7 +154,7 @@ For original studio compositions and section variations, see the [Sections showc
 
 The website showcase includes a category menu with shareable `#sections/<category>` targets, plus the original homepage, services/process, portfolio, pricing, FAQ, enquiry, team, journal, CTA, and footer compositions. See [navigation and extension rules](../packages/website/readme.md#navigating-and-extending-the-section-showcase). Use shared app compositions for Acme content and public components for reusable UI.
 
-## `@macmotp/sirius-ui-hospitality` private preview
+## `@macmotp/sirius-ui-hospitality`
 
 Use this optional collection alongside the existing website or dashboard shell. It depends only on core/theme/Vue. Read [hospitality patterns](hospitality-patterns.md) and [component contracts](../packages/hospitality/readme.md). No availability, booking, or payment engine is included.
 

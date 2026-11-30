@@ -1,6 +1,6 @@
 # Preparing an alpha release
 
-The prepared release uses `0.1.0-alpha.3` for all five libraries, including Auth, with the `alpha` dist-tag. Each package has public access and the npm registry configured in `publishConfig`. The root and all demo apps remain private. Existing Git tags through `v0.1.0-alpha.2` retain their original commits. The new release tag is `v0.1.0-alpha.3`; the npm distribution tag remains `alpha`, not `latest`. Website and hospitality remain private workspace previews.
+The prepared release uses `0.1.0-alpha.5` for all seven libraries, including the first public Website and Hospitality releases, with the `alpha` dist-tag. Each package has public access and the npm registry configured in `publishConfig`. The root and all demo apps remain private. Existing Git tags through `v0.1.0-alpha.4` retain their original commits. The new release tag is `v0.1.0-alpha.5`; the npm distribution tag remains `alpha`, not `latest`.
 
 ## Validate the release
 
@@ -17,41 +17,42 @@ The documentation bundle mirrors the catalog, patterns, icon configuration, and 
 
 ## Publish the prepared release
 
-Confirm `npm whoami` reports `macmotp`. The packages use the personal `@macmotp` scope; no npm organization or account conversion is needed. Record the verified release in a commit and push a `v0.1.0-alpha.3` Git tag for that commit before publishing.
+Confirm `npm whoami` reports `macmotp`. The packages use the personal `@macmotp` scope; no npm organization or account conversion is needed. Record the verified release in a commit and push a `v0.1.0-alpha.5` Git tag for that commit before publishing.
 
 After reviewing the pending changes on main, commit them and create the new annotated tag.
 
 ```sh
 git add .
 git diff --cached
-git commit -m "Rename npm packages and prepare 0.1.0-alpha.3"
+git commit -m "Prepare 0.1.0-alpha.5"
 git push origin main
-git tag -a v0.1.0-alpha.3 -m "SiriusUI 0.1.0-alpha.3"
-git push origin v0.1.0-alpha.3
+git tag -a v0.1.0-alpha.5 -m "SiriusUI 0.1.0-alpha.5"
+git push origin v0.1.0-alpha.5
 ```
 
-Publish each verified archive from the temporary directory printed by the package check, in dependency order. Replace the example directory below with the actual output directory.
+Run the following commands from the repository root in dependency order. Each workspace's `prepack` script rebuilds its distributable files and agent documentation. Run the commands separately and complete any npm authentication or staged-publish approvals before proceeding to dependent packages.
 
 ```sh
-cd /tmp/sirius-packages-EXAMPLE
-npm publish ./macmotp-sirius-ui-theme-0.1.0-alpha.3.tgz --access public --tag alpha
-npm publish ./macmotp-sirius-ui-vue-0.1.0-alpha.3.tgz --access public --tag alpha
-npm publish ./macmotp-sirius-ui-charts-0.1.0-alpha.3.tgz --access public --tag alpha
-npm publish ./macmotp-sirius-ui-dashboard-0.1.0-alpha.3.tgz --access public --tag alpha
-npm publish ./macmotp-sirius-ui-auth-0.1.0-alpha.3.tgz --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-theme --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-vue --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-charts --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-dashboard --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-auth --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-website --access public --tag alpha
+npm publish --workspace @macmotp/sirius-ui-hospitality --access public --tag alpha
 ```
 
-Publishing archives releases the bytes checked by the consumer test. Complete npm authentication as prompted. Verify each published version and its alpha tag, then install the alpha packages in the independent dashboard trial.
+Check that each package's `alpha` tag resolves to `0.1.0-alpha.5`. Then repeat the installation in an independent consumer.
 
-For subsequent releases, update all five library versions and their exact internal dependency versions together. Update the demo dependency versions through Yarn, regenerate the lockfile, refresh release instructions and versioned README links, then repeat verification with a matching Git tag.
+For subsequent releases, update all seven library versions and their exact internal dependency versions together. Update the demo dependency versions through Yarn, regenerate the lockfile, refresh release instructions and versioned README links, then repeat verification with a matching Git tag.
 
 [npm package metadata](https://docs.npmjs.com/cli/v11/configuring-npm/package-json/) and [npm pack](https://docs.npmjs.com/cli/v11/commands/npm-pack/) describe the manifest and archive controls used here.
 
 
 ## Package-name migration
 
-The prepared names are `@macmotp/sirius-ui-theme`, `@macmotp/sirius-ui-vue`, `@macmotp/sirius-ui-charts`, `@macmotp/sirius-ui-dashboard`, and `@macmotp/sirius-ui-auth`. Private website/hospitality previews use the same naming pattern. All source imports, CSS entries, Vite aliases/externals, internal dependencies, examples and packed-consumer checks use these names. The repository URL and SiriusUI component/token names stay the same.
+The prepared names are `@macmotp/sirius-ui-theme`, `@macmotp/sirius-ui-vue`, `@macmotp/sirius-ui-charts`, `@macmotp/sirius-ui-dashboard`, and `@macmotp/sirius-ui-auth`. Website and Hospitality use `@macmotp/sirius-ui-website` and `@macmotp/sirius-ui-hospitality`. All source imports, CSS entries, Vite aliases/externals, internal dependencies, examples and packed-consumer checks use these names. The repository URL and SiriusUI component/token names stay the same.
 
-After publication, install `@macmotp/sirius-ui-vue@alpha` and import components from `@macmotp/sirius-ui-vue`, with CSS from `@macmotp/sirius-ui-vue/style.css`. The theme Tailwind entry is `@macmotp/sirius-ui-theme/tailwind.css`. Private preview packages are not included in the publication commands.
+After publication, install `@macmotp/sirius-ui-vue@alpha` and import components from `@macmotp/sirius-ui-vue`, with CSS from `@macmotp/sirius-ui-vue/style.css`. The theme Tailwind entry is `@macmotp/sirius-ui-theme/tailwind.css`. Demo apps are private.
 
-Verify a publication with `npm view @macmotp/sirius-ui-vue@0.1.0-alpha.3 version` and `npm dist-tag ls @macmotp/sirius-ui-vue`, repeating for each published package. The alpha tag should resolve to `0.1.0-alpha.3`. Publish/tag commands here are release instructions, not actions performed by updating the repository.
+Verify a publication with `npm view @macmotp/sirius-ui-vue@0.1.0-alpha.5 version` and `npm dist-tag ls @macmotp/sirius-ui-vue`, repeating for each published package. The alpha tag should resolve to `0.1.0-alpha.5`. Publish/tag commands here are release instructions, not actions performed by updating the repository.

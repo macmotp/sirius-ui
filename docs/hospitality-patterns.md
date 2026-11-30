@@ -1,6 +1,6 @@
 # SiriusUI hospitality patterns
 
-Use the [agent guide](agent-guide.md), [website patterns](website-patterns.md), and [hospitality contracts](../packages/hospitality/readme.md). Hospitality is a private source-workspace preview. It supplies presentation components, not a property-management or booking engine.
+Use the [agent guide](agent-guide.md), [website patterns](website-patterns.md), and [hospitality contracts](../packages/hospitality/readme.md). Hospitality joins the npm alpha channel at `0.1.0-alpha.5`. It supplies presentation components, not a property-management or booking engine.
 
 ## Package composition
 
