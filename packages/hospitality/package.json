@@ -1,6 +1,6 @@
 {
   "name": "@macmotp/sirius-ui-hospitality",
-  "version": "0.1.0-alpha.5",
+  "version": "0.1.0-alpha.6",
   "license": "MIT",
   "description": "Reusable room, stay-search, amenity, and reservation presentation for SiriusUI.",
   "type": "module",
@@ -23,8 +23,8 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@macmotp/sirius-ui-theme": "0.1.0-alpha.5",
-    "@macmotp/sirius-ui-vue": "0.1.0-alpha.5"
+    "@macmotp/sirius-ui-theme": "0.1.0-alpha.6",
+    "@macmotp/sirius-ui-vue": "0.1.0-alpha.6"
   },
   "peerDependencies": {
     "vue": "^3.5.0"

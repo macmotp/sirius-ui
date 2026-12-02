@@ -66,6 +66,10 @@ const icons = createSiriusIcons({ close: heroicon(XMarkIcon) })
 | user | UserRound | UserCircleIcon |
 | inbox | Inbox | InboxIcon |
 | menu | Menu | Bars3Icon |
+| shoppingBag | ShoppingBag | ShoppingBagIcon |
+| truck | Truck | TruckIcon |
+| shieldCheck | ShieldCheck | ShieldCheckIcon |
+| refreshCw | RefreshCw | ArrowPathIcon |
 
 `SIconName` types these internal names. `SIconMap` accepts a partial map plus custom names for application icons. An unknown custom name without a mapping produces an empty SVG; it does not fetch an icon or load a library dynamically. Loading animation belongs to the control, rather than the supplied icon component.
 

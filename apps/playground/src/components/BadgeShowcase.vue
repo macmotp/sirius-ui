@@ -24,6 +24,7 @@ const variants: SBadgeVariant[] = ['soft', 'solid', 'outline']
         <SBadge color="warning" variant="outline"><template #leading><Clock /></template>Pending</SBadge>
         <SBadge color="danger" variant="soft" size="lg"><template #leading><CircleAlert /></template>Needs attention</SBadge>
         <SBadge variant="solid">12 items</SBadge>
+        <SBadge size="xs" variant="solid">4<span class="sr-only"> items</span></SBadge>
         <SBadge>Preview<template #trailing><Sparkles /></template></SBadge>
       </div>
       <p class="mt-5 text-xs leading-relaxed text-content-muted">Icons are decorative; the text carries the meaning. Badges are labels, so use SButton when an action is needed.</p>

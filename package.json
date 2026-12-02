@@ -21,15 +21,17 @@
     "check": "npm run build:packages && npm run typecheck && npm run build:apps && node --test packages/*/tests/*.test.mjs",
     "dev:dashboard": "npm run dev --workspace @macmotp/sirius-ui-dashboard-demo",
     "preview:dashboard": "npm run preview --workspace @macmotp/sirius-ui-dashboard-demo",
-    "build:packages": "npm run build --workspace @macmotp/sirius-ui-theme && npm run build --workspace @macmotp/sirius-ui-vue && npm run build --workspace @macmotp/sirius-ui-charts && npm run build --workspace @macmotp/sirius-ui-dashboard && npm run build --workspace @macmotp/sirius-ui-auth && npm run build --workspace @macmotp/sirius-ui-website && npm run build --workspace @macmotp/sirius-ui-hospitality",
-    "build:apps": "npm run build --workspace @macmotp/sirius-ui-playground && npm run build --workspace @macmotp/sirius-ui-dashboard-demo && npm run build --workspace @macmotp/sirius-ui-auth-demo && npm run build --workspace @macmotp/sirius-ui-website-demo && npm run build --workspace @macmotp/sirius-ui-hospitality-demo",
+    "build:packages": "npm run build --workspace @macmotp/sirius-ui-theme && npm run build --workspace @macmotp/sirius-ui-vue && npm run build --workspace @macmotp/sirius-ui-charts && npm run build --workspace @macmotp/sirius-ui-dashboard && npm run build --workspace @macmotp/sirius-ui-auth && npm run build --workspace @macmotp/sirius-ui-website && npm run build --workspace @macmotp/sirius-ui-hospitality && npm run build --workspace @macmotp/sirius-ui-ecommerce",
+    "build:apps": "npm run build --workspace @macmotp/sirius-ui-playground && npm run build --workspace @macmotp/sirius-ui-dashboard-demo && npm run build --workspace @macmotp/sirius-ui-auth-demo && npm run build --workspace @macmotp/sirius-ui-website-demo && npm run build --workspace @macmotp/sirius-ui-hospitality-demo && npm run build --workspace @macmotp/sirius-ui-ecommerce-demo",
     "check:packages": "npm run build:packages && node scripts/check-packages.mjs",
     "dev:auth": "npm run dev --workspace @macmotp/sirius-ui-auth-demo",
     "preview:auth": "npm run preview --workspace @macmotp/sirius-ui-auth-demo",
     "dev:website": "npm run dev --workspace @macmotp/sirius-ui-website-demo",
     "preview:website": "npm run preview --workspace @macmotp/sirius-ui-website-demo",
     "dev:hospitality": "npm run dev --workspace @macmotp/sirius-ui-hospitality-demo",
-    "preview:hospitality": "npm run preview --workspace @macmotp/sirius-ui-hospitality-demo"
+    "preview:hospitality": "npm run preview --workspace @macmotp/sirius-ui-hospitality-demo",
+    "dev:ecommerce": "npm run dev --workspace @macmotp/sirius-ui-ecommerce-demo",
+    "preview:ecommerce": "npm run preview --workspace @macmotp/sirius-ui-ecommerce-demo"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",

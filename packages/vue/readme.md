@@ -1,6 +1,6 @@
 # @macmotp/sirius-ui-vue
 
-For the published `0.1.0-alpha.5` release, install with `yarn add @macmotp/sirius-ui-vue@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
+Install with `yarn add @macmotp/sirius-ui-vue@alpha`. Vue components require Vue 3.5 or newer in the Vue 3 line.
 
 For agents using an installed package, start at `node_modules/@macmotp/sirius-ui-vue/dist/docs/readme.md`. It contains the component catalog, usage guides, and dashboard patterns for this version.
 
@@ -27,7 +27,7 @@ import '@macmotp/sirius-ui-vue/style.css'
 </template>
 ```
 
-The CSS export includes shared tokens and component utilities without a reset. Applications do not need Tailwind to use the compiled CSS. Applications own InterVariable font loading, palette selection, and appearance; see [the theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.5/packages/theme/readme.md).
+The CSS export includes shared tokens and component utilities without a reset. Applications do not need Tailwind to use the compiled CSS. Applications own InterVariable font loading, palette selection, and appearance; see [the theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.6/packages/theme/readme.md).
 
 The playground loads workspace sources and their CSS directly. The library build extracts the stylesheet into `dist/style.css`; consuming applications must import the CSS export explicitly. Vue remains a peer dependency and is excluded from the bundle.
 
@@ -46,6 +46,7 @@ An action button or link with full rounding and token-driven styling. It renders
 | `disabled` | Boolean | `false` |
 | `loading` | Boolean | `false` |
 | `fullWidth` | Boolean | `false` |
+| `iconOnly` | Boolean | `false` |
 
 Solid uses filled role colors with white labels (`text-on-solid`); soft uses subtle backgrounds; outline adds a visible boundary; ghost removes the idle background and border. Primary follows the accent; status colors stay fixed. Hover and active styles apply only when enabled.
 
@@ -60,7 +61,7 @@ Small, medium, and large sizes have minimum heights of 2rem, 2.5rem, and 3rem at
 | `trailing` slot | Decorative icon after the label |
 | `click` event | Emits the original `MouseEvent` once when enabled |
 
-Use SVG icons with a viewBox; slot wrappers size icons to the text. The wrappers are hidden from assistive technology, so meaningful action text must remain in the label. Icon-only buttons will be handled separately.
+Use SVG icons with a viewBox. The leading and trailing wrappers size icons to the text and hide them from assistive technology. For an icon-only action, set `icon-only`, place an `SIcon` or a brief symbol in the default slot, and provide an accessible name with `aria-label` or `aria-labelledby`. The selected size sets both dimensions. In icon-only mode the spinner replaces the artwork while loading and `full-width` has no effect.
 
 Native attributes such as `id`, `name`, `value`, `form`, `aria-label`, and `aria-describedby` pass to the button. Classes and styles are forwarded. The default `type="button"` avoids accidental form submission; set `type="submit"` or `type="reset"` explicitly when needed.
 
@@ -69,6 +70,7 @@ Native attributes such as `id`, `name`, `value`, `form`, `aria-label`, and `aria
   <SButton type="submit">Save changes</SButton>
   <SButton color="danger" variant="outline">Delete draft</SButton>
   <SButton variant="ghost" size="sm">Cancel</SButton>
+  <SButton variant="ghost" icon-only aria-label="Account"><SIcon name="user" /></SButton>
   <SButton loading>Saving changes</SButton>
   <SButton full-width>
     <template #leading>
@@ -449,7 +451,7 @@ npm run check
 
 The first command serves the playground with live updates. The second checks workspace types, builds the packages and playground, and runs theme and component tests.
 
-See [the contributor guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.5/CONTRIBUTING.md), [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.5/docs/architecture.md), and [theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.5/packages/theme/readme.md).
+See [the contributor guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.6/CONTRIBUTING.md), [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.6/docs/architecture.md), and [theme guide](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.6/packages/theme/readme.md).
 
 
 ## SGrid
@@ -490,7 +492,7 @@ The non-interactive overlay ring inherits all four radii and remains visible abo
 
 ## SBadge
 
-A non-interactive inline label for statuses and counts. Props: `color` (`primary`, `success`, `warning`, `danger`, default primary), `variant` (`soft`, `solid`, `outline`, default soft), and `size` (`sm`, `md`, `lg`, default md). Colors follow the existing theme roles; solid badges use the role's dark `on-*` foreground.
+A non-interactive inline label for statuses and counts. Props: `color` (`primary`, `success`, `warning`, `danger`, default primary), `variant` (`soft`, `solid`, `outline`, default soft), and `size` (`xs`, `sm`, `md`, `lg`, default md). Use `xs` for compact counts. Colors follow the existing theme roles. Solid badges use the role's dark `on-*` foreground.
 
 ```vue
 <script setup lang="ts">
@@ -835,7 +837,7 @@ Items have a unique string `value`, `label`, optional `content` and `disabled`. 
 
 ## Internal Vue conventions
 
-Components use Vue 3.5 template refs and shallow refs for primitive local state. Dialog and drawer share an internal native-modal lifecycle composable; their public props, events, slots and styles are unchanged. Lifecycle regression tests cover independent instances, reopening during exit and pending-timer cleanup on unmount. See [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.5/docs/architecture.md) and the installed Vue workflow for implementation guidance.
+Components use Vue 3.5 template refs and shallow refs for primitive local state. Dialog and drawer share an internal native-modal lifecycle composable; their public props, events, slots and styles are unchanged. Lifecycle regression tests cover independent instances, reopening during exit and pending-timer cleanup on unmount. See [architecture](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.6/docs/architecture.md) and the installed Vue workflow for implementation guidance.
 
 ## SBreadcrumbs
 
@@ -1136,7 +1138,7 @@ This frontend control can be used with a Laravel upload endpoint. Replacing a me
 
 ## Configurable icons
 
-The shared packages have no icon-library dependency. Use `createSiriusIcons` for app-wide mappings or `provideSiriusIcons` for reactive subtree overrides, with dependency-free control glyphs as fallbacks. Both playgrounds demonstrate Lucide and Heroicons; choose Icon set in the primitive header or dashboard Settings. See [icon configuration](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.5/docs/icons.md) for the complete semantic map, adapter examples, accessibility contract and installer guidance.
+The shared packages have no icon-library dependency. Use `createSiriusIcons` for app-wide mappings or `provideSiriusIcons` for reactive subtree overrides, with dependency-free control glyphs as fallbacks. Both playgrounds demonstrate Lucide and Heroicons; choose Icon set in the primitive header or dashboard Settings. See [icon configuration](https://github.com/macmotp/sirius-ui/blob/v0.1.0-alpha.6/docs/icons.md) for the complete semantic map, adapter examples, accessibility contract and installer guidance.
 
 ## SCopyButton
 

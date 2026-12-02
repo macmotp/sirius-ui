@@ -5,13 +5,12 @@ function element(type, text = '') {
   // Native DOM nodes are not reactive proxies; give mock nodes the same identity.
   const node = markRaw({ type, text, props: {}, style: {}, children: [], parent: null })
   if (type === 'input') node.setCustomValidity = message => { node.validationMessage = message }
-  // Vue's native select v-model directive uses these DOM APIs. Keep them local
-  // to select/option nodes so composition tests can exercise the actual directive.
+  // Vue's native v-model directives use these DOM APIs on form controls.
   if (type === 'option') Object.defineProperties(node, {
     value: { get: () => node.props.value ?? node.text },
     selected: { get: () => Boolean(node.props.selected), set: value => { node.props.selected = value } },
   })
-  if (type === 'select' || type === 'textarea') {
+  if (type === 'input' || type === 'select' || type === 'textarea') {
     node.listeners = {}
     node.addEventListener = (event, handler) => { node.listeners[event] = handler }
   }

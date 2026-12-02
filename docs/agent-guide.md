@@ -16,7 +16,7 @@ In an installed package, start at `node_modules/@macmotp/sirius-ui-<package>/dis
 ## Availability and authority
 
 - Read package.json and the installed declarations before using an export. The catalog describes this checkout; installed releases can contain fewer components or different contracts.
-- Theme, Vue, Charts, Dashboard, Auth, Website, and Hospitality share the same alpha release. Website and Hospitality join the npm alpha channel at `0.1.0-alpha.5`. Check the registry and installed exports for the version you are using.
+- Theme, Vue, Charts, Dashboard, Auth, Website, Hospitality, and Ecommerce share the same alpha release. Ecommerce joins the npm alpha channel at `0.1.0-alpha.6`. Check the registry and installed exports for the version you are using.
 - Import named exports and styles from public package entries. Treat `apps/*` and `apps/shared` as application examples, not installable libraries or supported deep imports.
 - A template name in the showcase is a composition, not necessarily a public export. For example, FAQ sections use SWebsiteSection with SAccordion; portfolio grids use SGrid with SProjectCard.
 - If a contract and implementation disagree, inspect the matching installed source/types or ask for the missing requirement. Do not guess a prop, event, slot, or component name.
@@ -35,7 +35,7 @@ Treat requests such as “build me a personal website” as requests to build an
 | Admin panel or customer workspace | Dashboard, with Vue primitives | SDashboardLayout + navigation + task-specific cards/forms/tables. Add charts only when the request includes useful quantitative data |
 | Login, recovery, or registration | Auth, with Vue primitives | SAuthLayout + the matching controlled auth form. The app/backend provides the authentication flow |
 | Property website or stay enquiry | Hospitality + website, with core controls | Use the [hospitality patterns](hospitality-patterns.md) for room cards, stay search, and summaries. Reuse Website for FAQ, policies, and general contact. The app/backend owns inventory, rates, and enquiry/booking state; the initial preview does not confirm bookings |
-| Storefront | Core + Website for public framing | Ecommerce is a planned separate collection. Compose the catalog and cart in the app until it ships |
+| Storefront | Ecommerce + Core + Website for public framing | Use [SCategoryPreview](../packages/ecommerce/readme.md#scategorypreview) for category navigation, [SProductList](../packages/ecommerce/readme.md#sproductlist) for collections, [SProductOverview](../packages/ecommerce/readme.md#sproductoverview) for product details, and [SShoppingCart](../packages/ecommerce/readme.md#sshoppingcart) or [SShoppingCartDrawer](../packages/ecommerce/readme.md#sshoppingcartdrawer) for the cart |
 | Public website plus private account area | Website and dashboard/auth on separate routes | Select one appropriate shell per route and share theme, branding, and app services |
 
 A request’s label is a clue, not a fixed page specification. A photographer’s personal site may emphasize work; a writer’s may emphasize articles; a consultant’s may emphasize services. Follow supplied requirements and actual content. Do not turn every personal site into the Acme agency demo or every application into a dashboard.

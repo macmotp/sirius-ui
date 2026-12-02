@@ -50,6 +50,11 @@ const sizes = {
   md: 'min-h-10 gap-2 px-4 py-2 text-sm',
   lg: 'min-h-12 gap-2.5 px-6 py-3 text-base',
 }
+const iconSizes = {
+  sm: 'size-8 text-xs',
+  md: 'size-10 text-sm',
+  lg: 'size-12 text-base',
+}
 const blocked = computed(() => props.disabled || props.loading)
 const element = computed(() => props.as ?? (props.href !== undefined ? 'a' : 'button'))
 const nativeButton = computed(() => element.value === 'button')
@@ -80,14 +85,14 @@ function onClick(event: MouseEvent) {
     :data-disabled="blocked"
     :aria-busy="loading || undefined"
     class="inline-flex max-w-full shrink-0 items-center justify-center rounded-control border border-solid font-sans font-medium leading-normal text-center no-underline transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus data-[disabled=false]:cursor-pointer data-[disabled=true]:cursor-not-allowed data-[disabled=true]:opacity-50 motion-reduce:transition-none"
-    :class="[colors[color][variant], sizes[size], { 'w-full': fullWidth }]"
+    :class="[colors[color][variant], iconOnly ? ['box-border p-0', iconSizes[size]] : sizes[size], { 'w-full': fullWidth && !iconOnly }]"
     @click="onClick"
   >
-    <span v-if="loading || $slots.leading" class="inline-flex size-[1em] shrink-0 items-center justify-center [&>svg]:size-full" aria-hidden="true">
+    <span v-if="loading || $slots.leading" class="inline-flex shrink-0 items-center justify-center [&>svg]:size-full" :class="iconOnly ? 'size-5' : 'size-[1em]'" aria-hidden="true">
       <LoaderCircle v-if="loading" class="motion-safe:animate-spin" focusable="false" />
       <slot v-else name="leading" />
     </span>
-    <span class="min-w-0 whitespace-normal break-words"><slot /></span>
+    <span v-if="!iconOnly || !loading" class="min-w-0" :class="iconOnly ? 'inline-flex items-center justify-center [&>svg]:size-5' : 'whitespace-normal break-words'"><slot /></span>
     <span v-if="$slots.trailing" class="inline-flex size-[1em] shrink-0 items-center justify-center [&>svg]:size-full" aria-hidden="true"><slot name="trailing" /></span>
   </component>
 </template>

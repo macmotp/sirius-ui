@@ -4,6 +4,7 @@ import type { SBadgeColor, SBadgeProps, SBadgeVariant } from './SBadge.types'
 withDefaults(defineProps<SBadgeProps>(), { color: 'primary', variant: 'soft', size: 'md' })
 defineSlots<{ default?(): unknown; leading?(): unknown; trailing?(): unknown }>()
 const sizes = {
+  xs: 'min-w-4 justify-center gap-0.5 px-1 text-[0.625rem] leading-4',
   sm: 'gap-1 px-2 py-0.5 text-xs leading-4',
   md: 'gap-1.5 px-2.5 py-1 text-xs leading-4',
   lg: 'gap-1.5 px-3 py-1 text-sm leading-5',

@@ -98,6 +98,23 @@ test('the built CSS export includes component utilities and tokens without Prefl
   assert.doesNotMatch(css, /(?:^|[{}])[^{}]*\*[^{}]*\{[^{}]*box-sizing:border-box/)
 })
 
+test('icon-only buttons keep their round footprint and accessible name while loading', async () => {
+  const props = { iconOnly: true, size: 'sm', fullWidth: true, 'aria-label': 'Shopping bag' }
+  const view = mount(props, { default: () => h('svg', { 'data-icon': 'bag' }) })
+  try {
+    assert.match(view.button.props.class, /\bsize-8\b/)
+    assert.doesNotMatch(view.button.props.class, /(?:^| )w-full(?: |$)/)
+    assert.ok(find(view.button, (node) => node.props['data-icon'] === 'bag'))
+    view.state.value = { ...props, loading: true }
+    await nextTick()
+    assert.match(view.button.props.class, /\bsize-8\b/)
+    assert.equal(view.button.props['aria-label'], 'Shopping bag')
+    assert.equal(view.button.props.disabled, true)
+    assert.equal(find(view.button, (node) => node.props['data-icon'] === 'bag'), undefined)
+    assert.ok(find(view.button, (node) => node.type === 'svg' && node.props.class?.includes('motion-safe:animate-spin')))
+  } finally { view.unmount() }
+})
+
 test('all solid button colors use the shared white-label token', () => {
   for (const color of ['primary', 'success', 'warning', 'danger']) {
     const view = mount({ color, variant: 'solid' })

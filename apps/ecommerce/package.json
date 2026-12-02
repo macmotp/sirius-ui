@@ -1,0 +1,20 @@
+{
+  "name": "@macmotp/sirius-ui-ecommerce-demo",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5400",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4400",
+    "typecheck": "vue-tsc --noEmit --project tsconfig.json"
+  },
+  "dependencies": {
+    "@macmotp/sirius-ui-theme": "0.1.0-alpha.6",
+    "vue": "^3.5.44",
+    "@macmotp/sirius-ui-auth": "0.1.0-alpha.6",
+    "@macmotp/sirius-ui-ecommerce": "0.1.0-alpha.6",
+    "@macmotp/sirius-ui-vue": "0.1.0-alpha.6"
+  }
+}

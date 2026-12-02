@@ -10,6 +10,7 @@
 [![Auth monthly npm downloads](https://img.shields.io/npm/dm/@macmotp%2Fsirius-ui-auth?label=auth%20downloads)](https://www.npmjs.com/package/@macmotp/sirius-ui-auth)
 [![Website monthly npm downloads](https://img.shields.io/npm/dm/@macmotp%2Fsirius-ui-website?label=website%20downloads)](https://www.npmjs.com/package/@macmotp/sirius-ui-website)
 [![Hospitality monthly npm downloads](https://img.shields.io/npm/dm/@macmotp%2Fsirius-ui-hospitality?label=hospitality%20downloads)](https://www.npmjs.com/package/@macmotp/sirius-ui-hospitality)
+[![Ecommerce monthly npm downloads](https://img.shields.io/npm/dm/@macmotp%2Fsirius-ui-ecommerce?label=ecommerce%20downloads)](https://www.npmjs.com/package/@macmotp/sirius-ui-ecommerce)
 
 Reusable Vue 3 components, CSS tokens, optional charts, and dashboard compositions for building interfaces with AI agents.
 
@@ -21,7 +22,7 @@ Use the [package map](docs/package-map.md) to find the collection that matches y
 
 ## Installation
 
-Install the published packages from the `alpha` channel. The next release is `0.1.0-alpha.5`, including the first npm versions of Website and Hospitality. Vue components require Vue `^3.5.0`.
+Install the published packages from the `alpha` channel. Release `0.1.0-alpha.6` includes the first npm version of Ecommerce. Vue components require Vue `^3.5.0`.
 
 ```sh
 yarn add @macmotp/sirius-ui-vue@alpha
@@ -41,10 +42,16 @@ For authentication layouts and controlled forms, add the auth package.
 yarn add @macmotp/sirius-ui-auth@alpha
 ```
 
-For a property site, install Website for public pages and Hospitality for the guest journey after `0.1.0-alpha.5` is published. You can also use Website by itself for a general public site.
+For a property site, install Website for public pages and Hospitality for the guest journey. You can also use Website by itself for a general public site.
 
 ```sh
 npm install @macmotp/sirius-ui-website@alpha @macmotp/sirius-ui-hospitality@alpha
+```
+
+For a storefront, add Ecommerce for product, cart, and order components.
+
+```sh
+yarn add @macmotp/sirius-ui-ecommerce@alpha
 ```
 
 Import the styles for the packages you use once in your application entry.
@@ -56,6 +63,7 @@ import '@macmotp/sirius-ui-charts/style.css'
 import '@macmotp/sirius-ui-auth/style.css'
 import '@macmotp/sirius-ui-website/style.css'
 import '@macmotp/sirius-ui-hospitality/style.css'
+import '@macmotp/sirius-ui-ecommerce/style.css'
 ```
 
 Compiled CSS includes theme tokens and component styles. Your application can use its own CSS or Tailwind to style slot content. The application owns resets, font loading, appearance, and its preferred icon set. See [icon configuration](docs/icons.md).
@@ -79,7 +87,7 @@ The theme is installed through the component packages' dependencies. Install `@m
 
 The [agent guide](docs/agent-guide.md) defines how to translate generic requests into suitable page compositions, how components fit together, which adaptations belong in the app, and how to verify the result. Use [hospitality patterns](docs/hospitality-patterns.md) for property/guest journeys, [website patterns](docs/website-patterns.md) for public-facing pages and [dashboard patterns](docs/dashboard-patterns.md) for application shells.
 
-Each prepared library includes a documentation bundle at `node_modules/@macmotp/sirius-ui-<package>/dist/docs/readme.md`. Follow that entry to the package map and component catalog, then read the relevant contracts. The bundle contains all package guides, including Website and Hospitality, so agents can choose components before adding an optional package. Check the registry for release availability and the installed package for its exports. Source and working-example links point to the corresponding Git release tag.
+Each prepared library includes a documentation bundle at `node_modules/@macmotp/sirius-ui-<package>/dist/docs/readme.md`. Follow that entry to the package map and component catalog, then read the relevant contracts. The bundle contains all package guides, so agents can choose components before adding an optional package. Check the registry for release availability and the installed package for its exports. Source and working-example links point to the corresponding Git release tag.
 
 ## Getting started
 
@@ -92,9 +100,12 @@ npm run dev:dashboard
 npm run dev:auth
 npm run dev:website
 npm run dev:hospitality
+npm run dev:ecommerce
 ```
 
 The primitive playground normally runs at http://127.0.0.1:5173, the Acme dashboard at http://127.0.0.1:5180, the auth preview at http://127.0.0.1:5190, the website preview at http://127.0.0.1:5200, and the hospitality preview at http://127.0.0.1:5300. Acme Studio includes Home, About, Projects, Project detail, Contact, Services, Service detail, Pricing, FAQ, Blog, and Article.
+
+The ecommerce preview runs at http://127.0.0.1:5400. Acme Shop is a fictional storefront. Its Templates page demonstrates [Product Overview](packages/ecommerce/readme.md#sproductoverview), [Product Lists](packages/ecommerce/readme.md#sproductlist), [Category Preview](packages/ecommerce/readme.md#scategorypreview), [Shopping Cart](packages/ecommerce/readme.md#sshoppingcart), [Category Filters](packages/ecommerce/readme.md#scategoryfilters), [Product Quickview](packages/ecommerce/readme.md#sproductquickview), and [Product Features](packages/ecommerce/readme.md#sproductfeatures).
 
 ```sh
 npm run check

@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const directory = await mkdtemp(join(tmpdir(), 'sirius-packages-'))
-const packages = ['theme', 'vue', 'charts', 'dashboard', 'auth', 'website', 'hospitality']
+const packages = ['theme', 'vue', 'charts', 'dashboard', 'auth', 'website', 'hospitality', 'ecommerce']
 const dependencies = {}
 const { version: releaseVersion } = JSON.parse(await readFile(join(root, 'packages/theme/package.json'), 'utf8'))
 const license = await readFile(join(root, 'LICENSE'), 'utf8')
@@ -69,6 +69,7 @@ import '@macmotp/sirius-ui-charts/style.css'
 import '@macmotp/sirius-ui-auth/style.css'
 import '@macmotp/sirius-ui-website/style.css'
 import '@macmotp/sirius-ui-hospitality/style.css'
+import '@macmotp/sirius-ui-ecommerce/style.css'
 import App from './App.vue'
 createApp(App).mount('#app')
 `)
@@ -82,7 +83,10 @@ import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
 import { SWebsiteLayout, SWebsiteHero } from '@macmotp/sirius-ui-website'
 import { SRoomCard } from '@macmotp/sirius-ui-hospitality'
 import type { SLoginValue } from '@macmotp/sirius-ui-auth'
-const surface = shallowRef<'auth' | 'website' | 'dashboard'>('website')
+import { SOrderHistory, SProductList } from '@macmotp/sirius-ui-ecommerce'
+import type { SOrderHistoryEntry } from '@macmotp/sirius-ui-ecommerce'
+const surface = shallowRef<'auth' | 'website' | 'dashboard' | 'storefront'>('storefront')
+const orders: SOrderHistoryEntry[] = []
 const credentials = shallowRef<SLoginValue>({ email: '', password: '', remember: false })
 const title = shallowRef('')
 const columns: STableColumn<{ id: number }>[] = [{ key: 'id', label: 'Order' }]
@@ -96,6 +100,10 @@ const pagination: SPaginationData = { current_page: 1, last_page: 1, total: 1 }
     <SWebsiteHero title="Acme House" title-id="stay-title" />
     <SRoomCard title="Garden room" href="/rooms/garden" />
   </SWebsiteLayout>
+  <main v-else-if="surface === 'storefront'">
+    <SProductList title="Trail gear" :products="[]" />
+    <SOrderHistory :orders="orders" />
+  </main>
   <SDashboardLayout v-else main-labelledby="page-title">
     <template #brand>Acme</template>
     <template #navigation><a href="/">Overview</a></template>
@@ -130,6 +138,7 @@ import { SLineChart } from '@macmotp/sirius-ui-charts'
 import { SAuthLayout, SLoginForm } from '@macmotp/sirius-ui-auth'
 import { SWebsiteLayout, SWebsiteHero } from '@macmotp/sirius-ui-website'
 import { SRoomCard } from '@macmotp/sirius-ui-hospitality'
+import { SIncentives, SOrderDetails } from '@macmotp/sirius-ui-ecommerce'
 assert.match(await renderToString(h(SWebsiteLayout, { mainLabelledby: 'stay-title' }, {
   default: () => [
     h(SWebsiteHero, { title: 'Acme House', titleId: 'stay-title' }),
@@ -142,6 +151,17 @@ assert.match(await renderToString(h(SLineChart, { title: 'Orders over time', dat
 assert.match(await renderToString(h(SAuthLayout, { title: 'Welcome back' }, {
   default: () => h(SLoginForm, { modelValue: { email: '', password: '', remember: false } }),
 })), /autocomplete="current-password"/)
+const orderHtml = await renderToString(h(SOrderDetails, {
+  orderNumber: 'AC-1048',
+  placedAt: { label: 'Dec 1, 2026', datetime: '2026-12-01' },
+  items: [],
+  delivery: { status: 'shipped' },
+  summary: { subtotal: '$24', total: '$24' },
+}))
+assert.equal(orderHtml.match(/role="progressbar"/g)?.length, 1)
+assert.match(await renderToString(h(SIncentives, {
+  items: [{ id: 'delivery', title: 'Flexible delivery', icon: 'truck' }],
+})), /<svg[^>]*aria-hidden="true"[^>]*>.*<path[^>]*d=/s)
 `)
 run('node', ['render.mjs'])
 

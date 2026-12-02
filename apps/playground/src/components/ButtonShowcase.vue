@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref } from 'vue'
 import { ChevronRight, Download, Plus } from '../../../shared/icons'
-import { SButton, SSelect } from '@macmotp/sirius-ui-vue'
+import { SButton, SIcon, SSelect } from '@macmotp/sirius-ui-vue'
 import DemoLink from './DemoLink.vue'
 import type { SButtonColor, SButtonSize, SButtonVariant } from '@macmotp/sirius-ui-vue'
 
@@ -101,6 +101,7 @@ const example = computed(() => `<SButton color="${color.value}" variant="${varia
         <div class="mt-5 flex flex-wrap gap-3">
           <SButton @click="clicks++"><template #leading><Plus focusable="false" /></template>Create project</SButton>
           <SButton variant="outline" @click="clicks++">Next step<template #trailing><ChevronRight focusable="false" /></template></SButton>
+          <SButton variant="ghost" icon-only aria-label="Account" @click="clicks++"><SIcon name="user" /></SButton>
         </div>
       </div>
       <div class="rounded bg-surface ring-1 ring-inset ring-line p-5 sm:p-7">

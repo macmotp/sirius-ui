@@ -16,6 +16,7 @@ Published packages use the `alpha` tag. See the [package map](package-map.md) to
 | Vue primitives | `@macmotp/sirius-ui-vue/style.css` |
 | Dashboard components | `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-dashboard/style.css` |
 | Optional charts | `@macmotp/sirius-ui-charts/style.css` |
+| Ecommerce | `@macmotp/sirius-ui-vue/style.css` and `@macmotp/sirius-ui-ecommerce/style.css` |
 | Theme tokens alone | `@macmotp/sirius-ui-theme` |
 
 The compiled component CSS works with Vue 3.5 without Tailwind. Use your app's CSS or the [Tailwind 4 token mapping](../packages/theme/readme.md#setup) to style custom content. The application sets `data-theme`, `data-sirius-color`, and `data-sirius-background`. For icon libraries, configure the app's preferred set through [semantic icon mappings](icons.md).
@@ -167,3 +168,23 @@ Use this optional collection alongside the existing website or dashboard shell. 
 | `SPropertyLocation` | Property address/details with an optional provider-independent map slot | [Guide](../packages/hospitality/readme.md#spropertylocation) · [Source](../packages/hospitality/src/components/SPropertyLocation.vue) | [Location page](../apps/hospitality/src/pages/HouseLocation.vue) |
 
 Date-only helpers `stayDateValue` and `stayNights` are also exported. Their contract excludes property policies and inventory decisions. The Acme House preview is enquiry-led and uses explicitly illustrative local estimates, with no outbound booking requests.
+
+## `@macmotp/sirius-ui-ecommerce`
+
+| Export | Use for | Contract | Working example |
+| --- | --- | --- | --- |
+| `SProductOverview` | Product details with a gallery, ratings, pricing, variant options, and an add-to-cart action | [Guide](../packages/ecommerce/readme.md) | [Acme Shop](../apps/ecommerce/src/examples/DemoProductOverview.vue) |
+| `SProductReviews` | Customer review list with avatars, dates, star ratings, and review text | [Guide](../packages/ecommerce/readme.md#sproductreviews) | [Acme Shop](../apps/ecommerce/src/examples/DemoProductOverview.vue) |
+| `SProductList` | Product collections in inline, tall-image, compact, or detailed layouts | [Guide](../packages/ecommerce/readme.md#sproductlist) | [Acme Shop](../apps/ecommerce/src/examples/DemoProductLists.vue) |
+| `SCategoryPreview` | Linked category imagery in a background grid, featured overlay, inline row, or large split | [Guide](../packages/ecommerce/readme.md#scategorypreview) | [Acme Shop](../apps/ecommerce/src/examples/DemoCategoryPreview.vue) |
+| `SShoppingCart` | Cart page content with editable line items and an order summary | [Guide](../packages/ecommerce/readme.md#sshoppingcart) | [Acme Shop](../apps/ecommerce/src/App.vue) |
+| `SShoppingCartDrawer` | Right-side cart panel with a controlled open model and checkout action | [Guide](../packages/ecommerce/readme.md#sshoppingcartdrawer) | [Acme Shop](../apps/ecommerce/src/App.vue) |
+| `SCheckoutSummary` | Checkout sidebar with editable cart items, totals, and an actions slot | [Guide](../packages/ecommerce/readme.md#scheckoutsummary) | [Acme Shop](../apps/ecommerce/src/pages/DemoCheckout.vue) |
+| `SOrderDetails` | Order-wide delivery progress, a read-only items list, and billing summary | [Guide](../packages/ecommerce/readme.md#sorderdetails) | [Acme Shop](../apps/ecommerce/src/App.vue) |
+| `SOrderHistory` | Customer order cards with purchases, status badges, receipt links, and reorder actions | [Guide](../packages/ecommerce/readme.md#sorderhistory) | [Acme Shop](../apps/ecommerce/src/App.vue) |
+| `SCategoryFilters` | Responsive catalog filters with grouped selections and removable applied filters | [Guide](../packages/ecommerce/readme.md#scategoryfilters) | [Acme Shop](../apps/ecommerce/src/examples/DemoCategoryFilters.vue) |
+| `SProductQuickview` | Product preview dialog with pricing, rating, options, and an add-to-cart action | [Guide](../packages/ecommerce/readme.md#sproductquickview) | [Acme Shop](../apps/ecommerce/src/examples/DemoProductQuickview.vue) |
+| `SProductFeatures` | Illustrated features, technical specifications, wide detail rows, or tabbed product content | [Guide](../packages/ecommerce/readme.md#sproductfeatures) | [Acme Shop](../apps/ecommerce/src/examples/DemoProductFeatures.vue) |
+| `SPromoSection` | Four storefront promotion layouts with optional testimonials, collections, or offers | [Guide](../packages/ecommerce/readme.md#spromosection) | [Acme Shop](../apps/ecommerce/src/examples/DemoPromoSections.vue) |
+| `SIncentives` | Icon-led shopping benefits in a photo section, cards below a heading, or a compact strip | [Guide](../packages/ecommerce/readme.md#sincentives) | [Acme Shop](../apps/ecommerce/src/examples/DemoIncentives.vue) |
+| `SStoreNavigation` | Full-width collection flyouts, a tabbed mobile menu, and storefront actions | [Guide](../packages/ecommerce/readme.md#sstorenavigation) | [Acme Shop](../apps/ecommerce/src/examples/DemoStoreNavigation.vue) |

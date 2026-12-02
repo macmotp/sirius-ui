@@ -19,6 +19,7 @@ const files = [
   'packages/auth/readme.md',
   'packages/website/readme.md',
   'packages/hospitality/readme.md',
+  'packages/ecommerce/readme.md',
   'packages/charts/readme.md',
   'packages/charts/bar-chart.md',
   'packages/charts/donut-chart.md',

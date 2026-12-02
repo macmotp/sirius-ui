@@ -16,4 +16,5 @@ export interface SButtonProps {
   disabled?: boolean
   loading?: boolean
   fullWidth?: boolean
+  iconOnly?: boolean
 }
